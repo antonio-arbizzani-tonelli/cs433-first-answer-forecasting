@@ -1,0 +1,3114 @@
+{
+  "families_completed": [
+    "very_basic_baselines",
+    "bkt",
+    "rasch",
+    "afm",
+    "pfa",
+    "logistic",
+    "matrix_factorization",
+    "hierarchical",
+    "boosted_trees",
+    "mlp",
+    "dkt",
+    "sakt",
+    "simplekt",
+    "akt",
+    "eernn",
+    "ekt",
+    "smollm2_360m",
+    "qwen2_5_0_5b",
+    "llama_3_2_1b",
+    "average_of_two"
+  ],
+  "nested": {
+    "chosen_in_each_outer_fold": {
+      "outer_fold_1": "logistic",
+      "outer_fold_2": "logistic",
+      "outer_fold_3": "average_of_two",
+      "outer_fold_4": "logistic",
+      "outer_fold_5": "logistic"
+    },
+    "times_chosen": {
+      "logistic": 4,
+      "average_of_two": 1
+    },
+    "procedure_outer_scores": {
+      "new_wording": {
+        "answers": 5430,
+        "learners": 569,
+        "log_loss": 0.65167,
+        "auc": 0.65585,
+        "rmse": 0.47952,
+        "accuracy": 0.61639,
+        "calibration_error": 0.02245,
+        "per_learner_log_loss": 0.67222
+      },
+      "near_matches": {
+        "answers": 1295,
+        "learners": 130,
+        "log_loss": 0.50093,
+        "auc": 0.82579,
+        "rmse": 0.40531,
+        "accuracy": 0.76988,
+        "calibration_error": 0.02729,
+        "per_learner_log_loss": 0.51069
+      },
+      "all_activities": {
+        "answers": 6725,
+        "learners": 571,
+        "log_loss": 0.62264,
+        "auc": 0.70318,
+        "rmse": 0.46615,
+        "accuracy": 0.64595,
+        "calibration_error": 0.01789,
+        "per_learner_log_loss": 0.64458
+      }
+    },
+    "rule_in_each_outer_fold": {
+      "outer_fold_1": [
+        {
+          "model": "bkt",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.00682,
+            "interval_95": [
+              -0.01884,
+              0.00226
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00969,
+            "interval_95": [
+              -0.01941,
+              -0.00165
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "rasch",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": 0.00636,
+            "interval_95": [
+              -0.01146,
+              0.02028
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00021,
+            "interval_95": [
+              -0.01522,
+              0.01226
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "afm",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.01492,
+            "interval_95": [
+              -0.03001,
+              -0.00475
+            ]
+          },
+          "all_activities": {
+            "difference": -0.01548,
+            "interval_95": [
+              -0.02792,
+              -0.00686
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "pfa",
+          "current_choice": "afm",
+          "new_wording": {
+            "difference": 0.00449,
+            "interval_95": [
+              0.00071,
+              0.00812
+            ]
+          },
+          "all_activities": {
+            "difference": 0.0039,
+            "interval_95": [
+              0.00037,
+              0.00716
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "logistic",
+          "current_choice": "afm",
+          "new_wording": {
+            "difference": -0.00948,
+            "interval_95": [
+              -0.01632,
+              -0.00258
+            ]
+          },
+          "all_activities": {
+            "difference": -0.02404,
+            "interval_95": [
+              -0.03132,
+              -0.01641
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "matrix_factorization",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02654,
+            "interval_95": [
+              0.01619,
+              0.03651
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02262,
+            "interval_95": [
+              0.01279,
+              0.03155
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "hierarchical",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00486,
+            "interval_95": [
+              -0.00121,
+              0.01125
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00107,
+            "interval_95": [
+              -0.00426,
+              0.00661
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "boosted_trees",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.0033,
+            "interval_95": [
+              -0.00228,
+              0.00861
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01559,
+            "interval_95": [
+              0.00884,
+              0.02186
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "mlp",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00023,
+            "interval_95": [
+              -0.00087,
+              0.00043
+            ]
+          },
+          "all_activities": {
+            "difference": -7e-05,
+            "interval_95": [
+              -0.00082,
+              0.00068
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "dkt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00789,
+            "interval_95": [
+              -8e-05,
+              0.01519
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02278,
+            "interval_95": [
+              0.0145,
+              0.03048
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "sakt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01313,
+            "interval_95": [
+              0.00593,
+              0.02007
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02738,
+            "interval_95": [
+              0.01967,
+              0.03508
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "simplekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01317,
+            "interval_95": [
+              0.00521,
+              0.02147
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02511,
+            "interval_95": [
+              0.01704,
+              0.03271
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "akt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01599,
+            "interval_95": [
+              0.00719,
+              0.02482
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02764,
+            "interval_95": [
+              0.01893,
+              0.03597
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "eernn",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.0091,
+            "interval_95": [
+              0.00124,
+              0.01722
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01351,
+            "interval_95": [
+              0.00622,
+              0.0211
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "ekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00933,
+            "interval_95": [
+              0.00224,
+              0.01676
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01407,
+            "interval_95": [
+              0.00804,
+              0.02078
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "smollm2_360m",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.03769,
+            "interval_95": [
+              0.02711,
+              0.04686
+            ]
+          },
+          "all_activities": {
+            "difference": 0.05255,
+            "interval_95": [
+              0.04281,
+              0.06181
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "qwen2_5_0_5b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.03166,
+            "interval_95": [
+              0.01924,
+              0.04494
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02843,
+            "interval_95": [
+              0.0179,
+              0.04047
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "llama_3_2_1b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02576,
+            "interval_95": [
+              0.01696,
+              0.03369
+            ]
+          },
+          "all_activities": {
+            "difference": 0.03423,
+            "interval_95": [
+              0.02596,
+              0.04281
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "average_of_two",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00021,
+            "interval_95": [
+              -0.00053,
+              0.00011
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00014,
+            "interval_95": [
+              -0.00051,
+              0.00023
+            ]
+          },
+          "replaces": false
+        }
+      ],
+      "outer_fold_2": [
+        {
+          "model": "bkt",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.00644,
+            "interval_95": [
+              -0.0146,
+              0.00101
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00946,
+            "interval_95": [
+              -0.01639,
+              -0.00288
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "rasch",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": 0.00457,
+            "interval_95": [
+              -0.01146,
+              0.01904
+            ]
+          },
+          "all_activities": {
+            "difference": -0.02229,
+            "interval_95": [
+              -0.0384,
+              -0.00787
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "afm",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.01457,
+            "interval_95": [
+              -0.02866,
+              -0.00325
+            ]
+          },
+          "all_activities": {
+            "difference": -0.02046,
+            "interval_95": [
+              -0.0331,
+              -0.00961
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "pfa",
+          "current_choice": "afm",
+          "new_wording": {
+            "difference": 0.008,
+            "interval_95": [
+              -0.00154,
+              0.01831
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01175,
+            "interval_95": [
+              0.00331,
+              0.0211
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "logistic",
+          "current_choice": "afm",
+          "new_wording": {
+            "difference": -0.01025,
+            "interval_95": [
+              -0.01865,
+              -0.00206
+            ]
+          },
+          "all_activities": {
+            "difference": -0.01905,
+            "interval_95": [
+              -0.02725,
+              -0.01132
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "matrix_factorization",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02931,
+            "interval_95": [
+              0.01911,
+              0.03978
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02044,
+            "interval_95": [
+              0.01105,
+              0.02989
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "hierarchical",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01937,
+            "interval_95": [
+              0.01096,
+              0.02861
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02003,
+            "interval_95": [
+              0.01264,
+              0.02785
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "boosted_trees",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00169,
+            "interval_95": [
+              -0.00377,
+              0.00719
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00118,
+            "interval_95": [
+              -0.00339,
+              0.00591
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "mlp",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00057,
+            "interval_95": [
+              -0.00246,
+              0.00095
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00017,
+            "interval_95": [
+              -0.00176,
+              0.00106
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "dkt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00684,
+            "interval_95": [
+              3e-05,
+              0.01413
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01895,
+            "interval_95": [
+              0.01207,
+              0.02634
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "sakt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01408,
+            "interval_95": [
+              0.00528,
+              0.02298
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02658,
+            "interval_95": [
+              0.01864,
+              0.0349
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "simplekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01152,
+            "interval_95": [
+              0.00193,
+              0.02164
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02495,
+            "interval_95": [
+              0.01639,
+              0.03451
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "akt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01801,
+            "interval_95": [
+              0.00961,
+              0.02679
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02587,
+            "interval_95": [
+              0.01843,
+              0.03411
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "eernn",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00619,
+            "interval_95": [
+              -0.00118,
+              0.01439
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01615,
+            "interval_95": [
+              0.00929,
+              0.02382
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "ekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01253,
+            "interval_95": [
+              0.00512,
+              0.02057
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02178,
+            "interval_95": [
+              0.01434,
+              0.03026
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "smollm2_360m",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.03878,
+            "interval_95": [
+              0.02775,
+              0.04911
+            ]
+          },
+          "all_activities": {
+            "difference": 0.0528,
+            "interval_95": [
+              0.04311,
+              0.06278
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "qwen2_5_0_5b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02728,
+            "interval_95": [
+              0.01399,
+              0.04189
+            ]
+          },
+          "all_activities": {
+            "difference": 0.0237,
+            "interval_95": [
+              0.01204,
+              0.03656
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "llama_3_2_1b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02715,
+            "interval_95": [
+              0.01765,
+              0.03725
+            ]
+          },
+          "all_activities": {
+            "difference": 0.03357,
+            "interval_95": [
+              0.02527,
+              0.04255
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "average_of_two",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00039,
+            "interval_95": [
+              -0.00141,
+              0.0004
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00019,
+            "interval_95": [
+              -0.00103,
+              0.00045
+            ]
+          },
+          "replaces": false
+        }
+      ],
+      "outer_fold_3": [
+        {
+          "model": "bkt",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.00989,
+            "interval_95": [
+              -0.02099,
+              -0.00016
+            ]
+          },
+          "all_activities": {
+            "difference": -0.01275,
+            "interval_95": [
+              -0.02259,
+              -0.00427
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "rasch",
+          "current_choice": "bkt",
+          "new_wording": {
+            "difference": 0.01527,
+            "interval_95": [
+              0.00474,
+              0.02561
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01072,
+            "interval_95": [
+              0.00132,
+              0.02004
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "afm",
+          "current_choice": "bkt",
+          "new_wording": {
+            "difference": -0.00685,
+            "interval_95": [
+              -0.01871,
+              0.00414
+            ]
+          },
+          "all_activities": {
+            "difference": -0.01026,
+            "interval_95": [
+              -0.02088,
+              -0.00045
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "pfa",
+          "current_choice": "bkt",
+          "new_wording": {
+            "difference": -2e-05,
+            "interval_95": [
+              -0.00694,
+              0.00666
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00138,
+            "interval_95": [
+              -0.00412,
+              0.00734
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "logistic",
+          "current_choice": "bkt",
+          "new_wording": {
+            "difference": -0.01475,
+            "interval_95": [
+              -0.02259,
+              -0.00688
+            ]
+          },
+          "all_activities": {
+            "difference": -0.03109,
+            "interval_95": [
+              -0.0394,
+              -0.02294
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "matrix_factorization",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02659,
+            "interval_95": [
+              0.0168,
+              0.03599
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02271,
+            "interval_95": [
+              0.01465,
+              0.03025
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "hierarchical",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00618,
+            "interval_95": [
+              0.00032,
+              0.01214
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00309,
+            "interval_95": [
+              -0.00203,
+              0.00828
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "boosted_trees",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00209,
+            "interval_95": [
+              -0.00657,
+              0.00208
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00136,
+            "interval_95": [
+              -0.0053,
+              0.00261
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "mlp",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00027,
+            "interval_95": [
+              -0.001,
+              0.00046
+            ]
+          },
+          "all_activities": {
+            "difference": -4e-05,
+            "interval_95": [
+              -0.00077,
+              0.00065
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "dkt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00729,
+            "interval_95": [
+              -0.00013,
+              0.0152
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02363,
+            "interval_95": [
+              0.01581,
+              0.03153
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "sakt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00999,
+            "interval_95": [
+              0.00187,
+              0.01787
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02564,
+            "interval_95": [
+              0.01789,
+              0.0335
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "simplekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01297,
+            "interval_95": [
+              0.00433,
+              0.02133
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02612,
+            "interval_95": [
+              0.01796,
+              0.03454
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "akt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01743,
+            "interval_95": [
+              0.00628,
+              0.02968
+            ]
+          },
+          "all_activities": {
+            "difference": 0.03763,
+            "interval_95": [
+              0.02669,
+              0.04937
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "eernn",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00616,
+            "interval_95": [
+              -0.00199,
+              0.0144
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01016,
+            "interval_95": [
+              0.00316,
+              0.0176
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "ekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01158,
+            "interval_95": [
+              0.00323,
+              0.01975
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02963,
+            "interval_95": [
+              0.02146,
+              0.03822
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "smollm2_360m",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.03913,
+            "interval_95": [
+              0.02926,
+              0.04874
+            ]
+          },
+          "all_activities": {
+            "difference": 0.05697,
+            "interval_95": [
+              0.04721,
+              0.06712
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "qwen2_5_0_5b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02406,
+            "interval_95": [
+              0.01062,
+              0.03789
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02631,
+            "interval_95": [
+              0.01469,
+              0.03811
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "llama_3_2_1b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02538,
+            "interval_95": [
+              0.01649,
+              0.03398
+            ]
+          },
+          "all_activities": {
+            "difference": 0.03747,
+            "interval_95": [
+              0.02886,
+              0.0461
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "average_of_two",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00339,
+            "interval_95": [
+              -0.00565,
+              -0.00132
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00304,
+            "interval_95": [
+              -0.00506,
+              -0.00104
+            ]
+          },
+          "replaces": true
+        }
+      ],
+      "outer_fold_4": [
+        {
+          "model": "bkt",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.00305,
+            "interval_95": [
+              -0.01464,
+              0.00597
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00689,
+            "interval_95": [
+              -0.0163,
+              0.00107
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "rasch",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": 0.00387,
+            "interval_95": [
+              -0.01574,
+              0.01802
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00293,
+            "interval_95": [
+              -0.01835,
+              0.00938
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "afm",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.01497,
+            "interval_95": [
+              -0.03117,
+              -0.00502
+            ]
+          },
+          "all_activities": {
+            "difference": -0.01615,
+            "interval_95": [
+              -0.02887,
+              -0.00784
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "pfa",
+          "current_choice": "afm",
+          "new_wording": {
+            "difference": 0.00787,
+            "interval_95": [
+              0.00306,
+              0.01232
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01135,
+            "interval_95": [
+              0.00755,
+              0.01512
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "logistic",
+          "current_choice": "afm",
+          "new_wording": {
+            "difference": -0.01164,
+            "interval_95": [
+              -0.01795,
+              -0.00608
+            ]
+          },
+          "all_activities": {
+            "difference": -0.01482,
+            "interval_95": [
+              -0.02124,
+              -0.00903
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "matrix_factorization",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.0304,
+            "interval_95": [
+              0.0218,
+              0.03888
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02797,
+            "interval_95": [
+              0.01988,
+              0.03609
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "hierarchical",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02231,
+            "interval_95": [
+              0.01257,
+              0.03147
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00498,
+            "interval_95": [
+              -0.00462,
+              0.01417
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "boosted_trees",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00335,
+            "interval_95": [
+              -0.00075,
+              0.00747
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00506,
+            "interval_95": [
+              -0.0091,
+              -0.00113
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "mlp",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -5e-05,
+            "interval_95": [
+              -0.00089,
+              0.00075
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00023,
+            "interval_95": [
+              -0.00047,
+              0.00091
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "dkt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01072,
+            "interval_95": [
+              0.00521,
+              0.01655
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01341,
+            "interval_95": [
+              0.00768,
+              0.01962
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "sakt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01653,
+            "interval_95": [
+              0.00645,
+              0.02832
+            ]
+          },
+          "all_activities": {
+            "difference": 0.0194,
+            "interval_95": [
+              0.01054,
+              0.02991
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "simplekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.0182,
+            "interval_95": [
+              0.00982,
+              0.02778
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01511,
+            "interval_95": [
+              0.00747,
+              0.0234
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "akt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01972,
+            "interval_95": [
+              0.00768,
+              0.03329
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00959,
+            "interval_95": [
+              -0.00166,
+              0.02138
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "eernn",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00835,
+            "interval_95": [
+              0.0013,
+              0.01567
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00639,
+            "interval_95": [
+              0.00051,
+              0.01292
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "ekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01326,
+            "interval_95": [
+              0.00649,
+              0.02049
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00842,
+            "interval_95": [
+              0.00121,
+              0.01599
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "smollm2_360m",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.04256,
+            "interval_95": [
+              0.0324,
+              0.05212
+            ]
+          },
+          "all_activities": {
+            "difference": 0.04528,
+            "interval_95": [
+              0.03597,
+              0.05416
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "qwen2_5_0_5b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.03554,
+            "interval_95": [
+              0.0212,
+              0.05041
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02039,
+            "interval_95": [
+              0.00589,
+              0.03476
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "llama_3_2_1b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.03389,
+            "interval_95": [
+              0.02437,
+              0.04297
+            ]
+          },
+          "all_activities": {
+            "difference": 0.03302,
+            "interval_95": [
+              0.02448,
+              0.04186
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "average_of_two",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00011,
+            "interval_95": [
+              -0.00054,
+              0.00031
+            ]
+          },
+          "all_activities": {
+            "difference": 4e-05,
+            "interval_95": [
+              -0.00032,
+              0.00038
+            ]
+          },
+          "replaces": false
+        }
+      ],
+      "outer_fold_5": [
+        {
+          "model": "bkt",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.00493,
+            "interval_95": [
+              -0.01511,
+              0.00346
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00838,
+            "interval_95": [
+              -0.01659,
+              -0.00141
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "rasch",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": 0.0022,
+            "interval_95": [
+              -0.017,
+              0.01776
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00619,
+            "interval_95": [
+              -0.0217,
+              0.00682
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "afm",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.0169,
+            "interval_95": [
+              -0.04024,
+              0.00125
+            ]
+          },
+          "all_activities": {
+            "difference": -0.02356,
+            "interval_95": [
+              -0.04294,
+              -0.00691
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "pfa",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.01057,
+            "interval_95": [
+              -0.0259,
+              0.0004
+            ]
+          },
+          "all_activities": {
+            "difference": -0.01191,
+            "interval_95": [
+              -0.02422,
+              -0.00251
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "logistic",
+          "current_choice": "very_basic_baselines",
+          "new_wording": {
+            "difference": -0.02721,
+            "interval_95": [
+              -0.04535,
+              -0.01218
+            ]
+          },
+          "all_activities": {
+            "difference": -0.04566,
+            "interval_95": [
+              -0.06062,
+              -0.03168
+            ]
+          },
+          "replaces": true
+        },
+        {
+          "model": "matrix_factorization",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02456,
+            "interval_95": [
+              0.0142,
+              0.03427
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01753,
+            "interval_95": [
+              0.00824,
+              0.02642
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "hierarchical",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00329,
+            "interval_95": [
+              -0.00279,
+              0.00919
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00029,
+            "interval_95": [
+              -0.00548,
+              0.00467
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "boosted_trees",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00232,
+            "interval_95": [
+              -0.00276,
+              0.00705
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00049,
+            "interval_95": [
+              -0.00405,
+              0.00458
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "mlp",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00065,
+            "interval_95": [
+              -0.00213,
+              0.00088
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00043,
+            "interval_95": [
+              -0.00101,
+              0.00193
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "dkt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00908,
+            "interval_95": [
+              0.00276,
+              0.01535
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02571,
+            "interval_95": [
+              0.01826,
+              0.03381
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "sakt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01274,
+            "interval_95": [
+              0.00553,
+              0.02013
+            ]
+          },
+          "all_activities": {
+            "difference": 0.03029,
+            "interval_95": [
+              0.02207,
+              0.03848
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "simplekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01346,
+            "interval_95": [
+              0.00616,
+              0.02075
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02614,
+            "interval_95": [
+              0.01857,
+              0.03393
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "akt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01622,
+            "interval_95": [
+              0.00793,
+              0.0237
+            ]
+          },
+          "all_activities": {
+            "difference": 0.03001,
+            "interval_95": [
+              0.02226,
+              0.0381
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "eernn",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.00823,
+            "interval_95": [
+              0.00177,
+              0.01491
+            ]
+          },
+          "all_activities": {
+            "difference": 0.00945,
+            "interval_95": [
+              0.0035,
+              0.01582
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "ekt",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.01297,
+            "interval_95": [
+              0.00412,
+              0.02261
+            ]
+          },
+          "all_activities": {
+            "difference": 0.01894,
+            "interval_95": [
+              0.011,
+              0.02692
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "smollm2_360m",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.04277,
+            "interval_95": [
+              0.03202,
+              0.05295
+            ]
+          },
+          "all_activities": {
+            "difference": 0.05925,
+            "interval_95": [
+              0.04896,
+              0.06977
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "qwen2_5_0_5b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.02932,
+            "interval_95": [
+              0.01627,
+              0.04424
+            ]
+          },
+          "all_activities": {
+            "difference": 0.02851,
+            "interval_95": [
+              0.01678,
+              0.04117
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "llama_3_2_1b",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": 0.03044,
+            "interval_95": [
+              0.02176,
+              0.03914
+            ]
+          },
+          "all_activities": {
+            "difference": 0.0413,
+            "interval_95": [
+              0.03318,
+              0.04968
+            ]
+          },
+          "replaces": false
+        },
+        {
+          "model": "average_of_two",
+          "current_choice": "logistic",
+          "new_wording": {
+            "difference": -0.00064,
+            "interval_95": [
+              -0.0014,
+              0.00014
+            ]
+          },
+          "all_activities": {
+            "difference": -0.00016,
+            "interval_95": [
+              -0.00088,
+              0.00059
+            ]
+          },
+          "replaces": false
+        }
+      ]
+    }
+  },
+  "against_the_procedure": {
+    "very_basic_baselines": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.02098,
+        "interval_95": [
+          0.00948,
+          0.03508
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.09802,
+        "interval_95": [
+          0.07397,
+          0.12299
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.03581,
+        "interval_95": [
+          0.02466,
+          0.04861
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "bkt": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01454,
+        "interval_95": [
+          0.00768,
+          0.02091
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.07481,
+        "interval_95": [
+          0.0547,
+          0.09629
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.02615,
+        "interval_95": [
+          0.01913,
+          0.03289
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "rasch": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.02749,
+        "interval_95": [
+          0.01914,
+          0.0354
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.02945,
+        "interval_95": [
+          0.0094,
+          0.05072
+        ],
+        "folds_lower_than_compared": 2,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.02787,
+        "interval_95": [
+          0.01972,
+          0.03544
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "afm": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.00736,
+        "interval_95": [
+          -8e-05,
+          0.01402
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 5430,
+        "p_value": 0.0419,
+        "p_value_holm": 0.41898
+      },
+      "near_matches": {
+        "difference": 0.06393,
+        "interval_95": [
+          0.0434,
+          0.08573
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.01825,
+        "interval_95": [
+          0.01061,
+          0.02561
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "pfa": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01232,
+        "interval_95": [
+          0.00571,
+          0.01853
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0002,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.08208,
+        "interval_95": [
+          0.06132,
+          0.10362
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.02575,
+        "interval_95": [
+          0.01872,
+          0.03286
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "logistic": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": -0.00044,
+        "interval_95": [
+          -0.00128,
+          0.00033
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 5430,
+        "p_value": 0.26829,
+        "p_value_holm": 1.0
+      },
+      "near_matches": {
+        "difference": -0.00032,
+        "interval_95": [
+          -0.00231,
+          0.00144
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": -0.00042,
+        "interval_95": [
+          -0.00117,
+          0.00028
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 6725,
+        "p_value": 0.26209,
+        "p_value_holm": 1.0
+      }
+    },
+    "matrix_factorization": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.02535,
+        "interval_95": [
+          0.01648,
+          0.0334
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": -0.01578,
+        "interval_95": [
+          -0.03174,
+          0.00082
+        ],
+        "folds_lower_than_compared": 4,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.01743,
+        "interval_95": [
+          0.00976,
+          0.02494
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "hierarchical": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01113,
+        "interval_95": [
+          0.0049,
+          0.01709
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0005,
+        "p_value_holm": 0.007
+      },
+      "near_matches": {
+        "difference": -0.02355,
+        "interval_95": [
+          -0.03701,
+          -0.01058
+        ],
+        "folds_lower_than_compared": 4,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.00445,
+        "interval_95": [
+          -0.00132,
+          0.01015
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 6725,
+        "p_value": 0.13199,
+        "p_value_holm": 1.0
+      }
+    },
+    "boosted_trees": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.00189,
+        "interval_95": [
+          -0.00199,
+          0.00555
+        ],
+        "folds_lower_than_compared": 2,
+        "answers": 5430,
+        "p_value": 0.32898,
+        "p_value_holm": 1.0
+      },
+      "near_matches": {
+        "difference": 0.00684,
+        "interval_95": [
+          -0.00529,
+          0.02027
+        ],
+        "folds_lower_than_compared": 3,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.00284,
+        "interval_95": [
+          -0.00117,
+          0.00683
+        ],
+        "folds_lower_than_compared": 3,
+        "answers": 6725,
+        "p_value": 0.16569,
+        "p_value_holm": 1.0
+      }
+    },
+    "mlp": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": -0.00026,
+        "interval_95": [
+          -0.00166,
+          0.00116
+        ],
+        "folds_lower_than_compared": 3,
+        "answers": 5430,
+        "p_value": 0.73536,
+        "p_value_holm": 1.0
+      },
+      "near_matches": {
+        "difference": -0.00174,
+        "interval_95": [
+          -0.00455,
+          0.00103
+        ],
+        "folds_lower_than_compared": 3,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": -0.00054,
+        "interval_95": [
+          -0.00182,
+          0.00071
+        ],
+        "folds_lower_than_compared": 4,
+        "answers": 6725,
+        "p_value": 0.40638,
+        "p_value_holm": 1.0
+      }
+    },
+    "dkt": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01007,
+        "interval_95": [
+          0.00309,
+          0.01623
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0029,
+        "p_value_holm": 0.0377
+      },
+      "near_matches": {
+        "difference": 0.06558,
+        "interval_95": [
+          0.04557,
+          0.08701
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.02076,
+        "interval_95": [
+          0.01403,
+          0.02749
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "sakt": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01685,
+        "interval_95": [
+          0.00828,
+          0.02508
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.07363,
+        "interval_95": [
+          0.05443,
+          0.09435
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.02778,
+        "interval_95": [
+          0.0201,
+          0.03538
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "simplekt": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01376,
+        "interval_95": [
+          0.00721,
+          0.02019
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.04255,
+        "interval_95": [
+          0.0234,
+          0.06295
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.0193,
+        "interval_95": [
+          0.01317,
+          0.02552
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "akt": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01911,
+        "interval_95": [
+          0.01047,
+          0.02891
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.04583,
+        "interval_95": [
+          0.02188,
+          0.07002
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.02426,
+        "interval_95": [
+          0.01596,
+          0.03355
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "eernn": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01295,
+        "interval_95": [
+          0.00736,
+          0.01838
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.02551,
+        "interval_95": [
+          0.01071,
+          0.04023
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.01537,
+        "interval_95": [
+          0.00982,
+          0.02072
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "ekt": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01841,
+        "interval_95": [
+          0.00952,
+          0.0293
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.04169,
+        "interval_95": [
+          0.0232,
+          0.06051
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.02289,
+        "interval_95": [
+          0.01496,
+          0.03257
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "smollm2_360m": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.02976,
+        "interval_95": [
+          0.02059,
+          0.03839
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      },
+      "near_matches": {
+        "difference": 0.0777,
+        "interval_95": [
+          0.05863,
+          0.09694
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.03899,
+        "interval_95": [
+          0.03052,
+          0.04697
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "qwen2_5_0_5b": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01509,
+        "interval_95": [
+          0.00501,
+          0.02519
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.003,
+        "p_value_holm": 0.0377
+      },
+      "near_matches": {
+        "difference": -0.00313,
+        "interval_95": [
+          -0.02425,
+          0.01769
+        ],
+        "folds_lower_than_compared": 2,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.01158,
+        "interval_95": [
+          0.0023,
+          0.02175
+        ],
+        "folds_lower_than_compared": 1,
+        "answers": 6725,
+        "p_value": 0.0179,
+        "p_value_holm": 0.19689
+      }
+    },
+    "llama_3_2_1b": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": 0.01467,
+        "interval_95": [
+          0.00679,
+          0.02208
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 5430,
+        "p_value": 0.0004,
+        "p_value_holm": 0.006
+      },
+      "near_matches": {
+        "difference": 0.01905,
+        "interval_95": [
+          0.0019,
+          0.0361
+        ],
+        "folds_lower_than_compared": 2,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": 0.01551,
+        "interval_95": [
+          0.00839,
+          0.02282
+        ],
+        "folds_lower_than_compared": 0,
+        "answers": 6725,
+        "p_value": 0.0001,
+        "p_value_holm": 0.004
+      }
+    },
+    "average_of_two": {
+      "compared_with": "procedure",
+      "new_wording": {
+        "difference": -0.0001,
+        "interval_95": [
+          -0.00066,
+          0.00049
+        ],
+        "folds_lower_than_compared": 3,
+        "answers": 5430,
+        "p_value": 0.74436,
+        "p_value_holm": 1.0
+      },
+      "near_matches": {
+        "difference": -0.00122,
+        "interval_95": [
+          -0.00219,
+          -0.00022
+        ],
+        "folds_lower_than_compared": 3,
+        "answers": 1295
+      },
+      "all_activities": {
+        "difference": -0.00031,
+        "interval_95": [
+          -0.00083,
+          0.0002
+        ],
+        "folds_lower_than_compared": 3,
+        "answers": 6725,
+        "p_value": 0.22089,
+        "p_value_holm": 1.0
+      }
+    }
+  },
+  "ranking_by_nested_outer_score": {
+    "logistic": 0.65122,
+    "mlp": 0.65141,
+    "average_of_two": 0.65157,
+    "boosted_trees": 0.65355,
+    "afm": 0.65903,
+    "dkt": 0.66173,
+    "hierarchical": 0.6628,
+    "pfa": 0.66398,
+    "eernn": 0.66462,
+    "simplekt": 0.66542,
+    "bkt": 0.66621,
+    "llama_3_2_1b": 0.66634,
+    "qwen2_5_0_5b": 0.66676,
+    "sakt": 0.66851,
+    "ekt": 0.67008,
+    "akt": 0.67078,
+    "very_basic_baselines": 0.67264,
+    "matrix_factorization": 0.67701,
+    "rasch": 0.67916,
+    "smollm2_360m": 0.68143
+  },
+  "final": {
+    "chosen": "logistic",
+    "setting": {
+      "input_set": "H+S+T+R",
+      "text_encoder": "e5",
+      "text_fields": "three_fields",
+      "components_per_field": 4,
+      "neighbours_k": 20,
+      "neighbour_weight_power": 4,
+      "C": 0.01
+    },
+    "rule": [
+      {
+        "model": "bkt",
+        "current_choice": "very_basic_baselines",
+        "new_wording": {
+          "difference": -0.00643,
+          "interval_95": [
+            -0.01588,
+            0.00159
+          ]
+        },
+        "all_activities": {
+          "difference": -0.00966,
+          "interval_95": [
+            -0.0176,
+            -0.00301
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "rasch",
+        "current_choice": "very_basic_baselines",
+        "new_wording": {
+          "difference": 0.00517,
+          "interval_95": [
+            -0.00971,
+            0.01761
+          ]
+        },
+        "all_activities": {
+          "difference": -0.00561,
+          "interval_95": [
+            -0.01804,
+            0.00502
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "afm",
+        "current_choice": "very_basic_baselines",
+        "new_wording": {
+          "difference": -0.01562,
+          "interval_95": [
+            -0.03455,
+            -0.00151
+          ]
+        },
+        "all_activities": {
+          "difference": -0.02185,
+          "interval_95": [
+            -0.03767,
+            -0.00934
+          ]
+        },
+        "replaces": true
+      },
+      {
+        "model": "pfa",
+        "current_choice": "afm",
+        "new_wording": {
+          "difference": 0.00616,
+          "interval_95": [
+            -0.00198,
+            0.01525
+          ]
+        },
+        "all_activities": {
+          "difference": 0.01073,
+          "interval_95": [
+            0.00315,
+            0.01866
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "logistic",
+        "current_choice": "afm",
+        "new_wording": {
+          "difference": -0.00987,
+          "interval_95": [
+            -0.01654,
+            -0.00212
+          ]
+        },
+        "all_activities": {
+          "difference": -0.02207,
+          "interval_95": [
+            -0.02934,
+            -0.01418
+          ]
+        },
+        "replaces": true
+      },
+      {
+        "model": "matrix_factorization",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.02759,
+          "interval_95": [
+            0.01818,
+            0.03617
+          ]
+        },
+        "all_activities": {
+          "difference": 0.02197,
+          "interval_95": [
+            0.01416,
+            0.02964
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "hierarchical",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.00709,
+          "interval_95": [
+            0.00128,
+            0.01275
+          ]
+        },
+        "all_activities": {
+          "difference": 0.00333,
+          "interval_95": [
+            -0.00204,
+            0.00815
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "boosted_trees",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.001,
+          "interval_95": [
+            -0.00298,
+            0.00465
+          ]
+        },
+        "all_activities": {
+          "difference": 0.00019,
+          "interval_95": [
+            -0.00328,
+            0.00349
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "mlp",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": -0.0008,
+          "interval_95": [
+            -0.00196,
+            0.00032
+          ]
+        },
+        "all_activities": {
+          "difference": -0.00066,
+          "interval_95": [
+            -0.00166,
+            0.00033
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "dkt",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.01098,
+          "interval_95": [
+            0.00425,
+            0.01793
+          ]
+        },
+        "all_activities": {
+          "difference": 0.02745,
+          "interval_95": [
+            0.02031,
+            0.03419
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "sakt",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.01498,
+          "interval_95": [
+            0.00648,
+            0.02328
+          ]
+        },
+        "all_activities": {
+          "difference": 0.03039,
+          "interval_95": [
+            0.02267,
+            0.03813
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "simplekt",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.01278,
+          "interval_95": [
+            0.00551,
+            0.02065
+          ]
+        },
+        "all_activities": {
+          "difference": 0.02622,
+          "interval_95": [
+            0.01909,
+            0.03352
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "akt",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.01686,
+          "interval_95": [
+            0.00948,
+            0.02443
+          ]
+        },
+        "all_activities": {
+          "difference": 0.01658,
+          "interval_95": [
+            0.0102,
+            0.02315
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "eernn",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.00899,
+          "interval_95": [
+            0.00349,
+            0.01443
+          ]
+        },
+        "all_activities": {
+          "difference": 0.0142,
+          "interval_95": [
+            0.00915,
+            0.01946
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "ekt",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.01231,
+          "interval_95": [
+            0.00563,
+            0.01888
+          ]
+        },
+        "all_activities": {
+          "difference": 0.02272,
+          "interval_95": [
+            0.01666,
+            0.02866
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "smollm2_360m",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.03427,
+          "interval_95": [
+            0.0254,
+            0.04313
+          ]
+        },
+        "all_activities": {
+          "difference": 0.04711,
+          "interval_95": [
+            0.03861,
+            0.05523
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "qwen2_5_0_5b",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.0196,
+          "interval_95": [
+            0.00947,
+            0.02959
+          ]
+        },
+        "all_activities": {
+          "difference": 0.0197,
+          "interval_95": [
+            0.01027,
+            0.0297
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "llama_3_2_1b",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": 0.01918,
+          "interval_95": [
+            0.01128,
+            0.02649
+          ]
+        },
+        "all_activities": {
+          "difference": 0.02363,
+          "interval_95": [
+            0.01656,
+            0.03068
+          ]
+        },
+        "replaces": false
+      },
+      {
+        "model": "average_of_two",
+        "current_choice": "logistic",
+        "new_wording": {
+          "difference": -0.0006,
+          "interval_95": [
+            -0.00118,
+            -4e-05
+          ]
+        },
+        "all_activities": {
+          "difference": -0.00052,
+          "interval_95": [
+            -0.00102,
+            -3e-05
+          ]
+        },
+        "replaces": false
+      }
+    ],
+    "chosen_without_margins": "average_of_two",
+    "best_other_family": "mlp",
+    "log_loss_on_new_wording": {
+      "very_basic_baselines": 0.67264,
+      "bkt": 0.66621,
+      "rasch": 0.67782,
+      "afm": 0.65702,
+      "pfa": 0.66318,
+      "logistic": 0.64715,
+      "matrix_factorization": 0.67474,
+      "hierarchical": 0.65424,
+      "boosted_trees": 0.64816,
+      "mlp": 0.64635,
+      "dkt": 0.65814,
+      "sakt": 0.66213,
+      "simplekt": 0.65993,
+      "akt": 0.66402,
+      "eernn": 0.65614,
+      "ekt": 0.65946,
+      "smollm2_360m": 0.68143,
+      "qwen2_5_0_5b": 0.66676,
+      "llama_3_2_1b": 0.66634,
+      "average_of_two": 0.64656
+    },
+    "settings_of_every_family": {
+      "very_basic_baselines": {
+        "baseline": "format_rate"
+      },
+      "bkt": {
+        "skill": "format"
+      },
+      "rasch": {
+        "C": 0.1
+      },
+      "afm": {
+        "C": 1.0
+      },
+      "pfa": {
+        "C": 0.1
+      },
+      "logistic": {
+        "input_set": "H+S+T+R",
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4,
+        "neighbours_k": 20,
+        "neighbour_weight_power": 4,
+        "C": 0.01
+      },
+      "matrix_factorization": {
+        "factors": 1,
+        "penalty": 1.0,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4
+      },
+      "hierarchical": {
+        "tau_ability": 0.562,
+        "tau_item": 1.0,
+        "text_components": 8,
+        "tau_text": 0.1,
+        "text_encoder": "e5",
+        "text_fields": "three_fields"
+      },
+      "boosted_trees": {
+        "input_set": "H+S+T+R",
+        "leaves": 2,
+        "iterations": 300,
+        "learning_rate": 0.1,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4,
+        "neighbours_k": 20,
+        "neighbour_weight_power": 4
+      },
+      "mlp": {
+        "input_set": "H+S+T+R",
+        "width": 4,
+        "alpha": 100.0,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4,
+        "neighbours_k": 20,
+        "neighbour_weight_power": 4
+      },
+      "dkt": {
+        "width": 16,
+        "weight_decay": 1.0,
+        "epochs": 2,
+        "exercise_features": false,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4
+      },
+      "sakt": {
+        "width": 16,
+        "weight_decay": 0.001,
+        "epochs": 2,
+        "exercise_features": false,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4
+      },
+      "simplekt": {
+        "width": 32,
+        "weight_decay": 1.0,
+        "epochs": 2,
+        "exercise_features": false,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4
+      },
+      "akt": {
+        "width": 16,
+        "weight_decay": 0.01,
+        "epochs": 3,
+        "exercise_features": true,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4
+      },
+      "eernn": {
+        "width": 8,
+        "weight_decay": 0.1,
+        "epochs": 6,
+        "exercise_features": false,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4
+      },
+      "ekt": {
+        "width": 8,
+        "weight_decay": 1.0,
+        "epochs": 6,
+        "exercise_features": false,
+        "text_encoder": "e5",
+        "text_fields": "three_fields",
+        "components_per_field": 4
+      },
+      "smollm2_360m": "fixed recipe",
+      "qwen2_5_0_5b": "fixed recipe",
+      "llama_3_2_1b": "fixed recipe",
+      "average_of_two": {
+        "families": [
+          "mlp",
+          "logistic"
+        ]
+      }
+    }
+  }
+}

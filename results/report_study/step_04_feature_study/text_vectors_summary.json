@@ -1,0 +1,30 @@
+{
+  "distinct_texts": 24088,
+  "e5": {
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "prefix": "query: ",
+    "pooling": "mean of the last hidden states over the text's tokens",
+    "unit_length": true,
+    "dimensions": 384,
+    "median_tokens": 27.0,
+    "max_tokens": 411,
+    "truncated_texts": 0
+  },
+  "azure": {
+    "model": "text-embedding-3-small",
+    "dimensions": 256,
+    "texts_without_vector": 0
+  },
+  "frozen_qwen": {
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "prefix": "",
+    "pooling": "mean of the last hidden states over the text's tokens",
+    "unit_length": false,
+    "dimensions": 896,
+    "median_tokens": 19.0,
+    "max_tokens": 417,
+    "truncated_texts": 0
+  }
+}

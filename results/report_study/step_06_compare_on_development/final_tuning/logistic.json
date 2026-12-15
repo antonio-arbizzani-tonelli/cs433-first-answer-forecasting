@@ -1,0 +1,1840 @@
+{
+ "all_development_folds": {
+  "chosen": {
+   "input_set": "H+S+T+R",
+   "text_encoder": "e5",
+   "text_fields": "three_fields",
+   "components_per_field": 4,
+   "neighbours_k": 20,
+   "neighbour_weight_power": 4,
+   "C": 0.01
+  },
+  "inner_log_loss_on_new_wording": 0.64715,
+  "widenings": {},
+  "final_grid": {
+   "input_set": [
+    "H",
+    "H+S",
+    "H+S+T",
+    "H+S+T+R",
+    "H+S+T+R+L"
+   ],
+   "text_encoder": [
+    "tfidf",
+    "e5",
+    "azure",
+    "frozen_qwen"
+   ],
+   "text_fields": [
+    "whole_exercise",
+    "stem",
+    "three_fields"
+   ],
+   "components_per_field": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "neighbours_k": [
+    10,
+    20,
+    40,
+    80,
+    160
+   ],
+   "neighbour_weight_power": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+   ],
+   "C": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+   ]
+  },
+  "settings_evaluated": 147,
+  "inner_losses": [
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "three_fields"
+    },
+    0.64631
+   ],
+   [
+    {
+     "C": 0.03,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64665
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64674
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64675
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64679
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64685
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64686
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64686
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64688
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64691
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64692
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64695
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64696
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64697
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64713
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64715
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64716
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64716
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64717
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "tfidf",
+     "text_fields": "stem"
+    },
+    0.64719
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64719
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.6472
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6472
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64722
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64725
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "tfidf",
+     "text_fields": "three_fields"
+    },
+    0.64725
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64726
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64726
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64727
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.6473
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64737
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64738
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64739
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "stem"
+    },
+    0.64743
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64748
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64749
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64749
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 16,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64749
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 8,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6475
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 6,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64752
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 16,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64754
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64755
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64756
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64756
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64756
+   ],
+   [
+    {
+     "C": 0.03,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64758
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64758
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6476
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64761
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64763
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64764
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64764
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6477
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 12,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64771
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64773
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64773
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "tfidf",
+     "text_fields": "stem"
+    },
+    0.64774
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64775
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64776
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64776
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64778
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64779
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.6478
+   ],
+   [
+    {
+     "C": 0.3,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64784
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "frozen_qwen",
+     "text_fields": "stem"
+    },
+    0.64786
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 16,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64794
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "whole_exercise"
+    },
+    0.64796
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64797
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64797
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64797
+   ],
+   [
+    {
+     "C": 0.003,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64797
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64797
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64799
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "three_fields"
+    },
+    0.64802
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64803
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64804
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64807
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64811
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64814
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64814
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "stem"
+    },
+    0.64815
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64815
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64817
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64817
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64818
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 2,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6482
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64825
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 24,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64827
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64827
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "tfidf",
+     "text_fields": "three_fields"
+    },
+    0.64828
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64832
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64838
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64839
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "whole_exercise"
+    },
+    0.64842
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64843
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "whole_exercise"
+    },
+    0.64844
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 2,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.6485
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64852
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 3,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64854
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "frozen_qwen",
+     "text_fields": "three_fields"
+    },
+    0.64855
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64855
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64862
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64869
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "frozen_qwen",
+     "text_fields": "stem"
+    },
+    0.64872
+   ],
+   [
+    {
+     "C": 1.0,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64876
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64877
+   ],
+   [
+    {
+     "C": 0.003,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64879
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "tfidf",
+     "text_fields": "whole_exercise"
+    },
+    0.64879
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64881
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 160,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64893
+   ],
+   [
+    {
+     "C": 0.3,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64897
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "whole_exercise"
+    },
+    0.649
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 32,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64903
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64907
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "frozen_qwen",
+     "text_fields": "whole_exercise"
+    },
+    0.64911
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64914
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 160,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64917
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 40,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64921
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64928
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 10,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64933
+   ],
+   [
+    {
+     "C": 3.0,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64936
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6494
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 2,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64946
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "tfidf",
+     "text_fields": "whole_exercise"
+    },
+    0.64952
+   ],
+   [
+    {
+     "C": 10.0,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64956
+   ],
+   [
+    {
+     "C": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64983
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 40,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.64984
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 80,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.64984
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "frozen_qwen",
+     "text_fields": "whole_exercise"
+    },
+    0.64991
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.6501
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "frozen_qwen",
+     "text_fields": "three_fields"
+    },
+    0.65014
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 10,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65019
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 1,
+     "neighbours_k": 80,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65035
+   ],
+   [
+    {
+     "C": 3.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65055
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 32,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65065
+   ],
+   [
+    {
+     "C": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65092
+   ],
+   [
+    {
+     "C": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65208
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6521
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65212
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65257
+   ],
+   [
+    {
+     "C": 0.001,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.65393
+   ],
+   [
+    {
+     "C": 0.0003,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66262
+   ],
+   [
+    {
+     "C": 0.0003,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.66436
+   ],
+   [
+    {
+     "C": 0.01,
+     "components_per_field": 8,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.66706
+   ],
+   [
+    {
+     "C": 0.1,
+     "components_per_field": 8,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66754
+   ],
+   [
+    {
+     "C": 0.0001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67489
+   ],
+   [
+    {
+     "C": 0.0001,
+     "components_per_field": 8,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "azure",
+     "text_fields": "stem"
+    },
+    0.67587
+   ]
+  ]
+ }
+}

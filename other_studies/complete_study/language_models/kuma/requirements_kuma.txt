@@ -1,0 +1,7 @@
+# The libraries of the small language models' runs on Kuma.
+torch==2.8.0  # with CUDA 12.6, as the run logs record
+transformers==4.57.6
+peft==0.17.1
+cryptography
+numpy
+huggingface_hub

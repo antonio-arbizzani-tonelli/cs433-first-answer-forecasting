@@ -1,0 +1,212 @@
+{
+ "outer_fold_1": {
+  "chosen": {
+   "baseline": "format_rate"
+  },
+  "inner_log_loss_on_new_wording": 0.67073,
+  "widenings": {},
+  "final_grid": {
+   "baseline": [
+    "base_rate",
+    "format_rate",
+    "learner_rate",
+    "exercise_rate"
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "baseline": "format_rate"
+    },
+    0.67073
+   ],
+   [
+    {
+     "baseline": "learner_rate"
+    },
+    0.68308
+   ],
+   [
+    {
+     "baseline": "base_rate"
+    },
+    0.69101
+   ],
+   [
+    {
+     "baseline": "exercise_rate"
+    },
+    0.69101
+   ]
+  ]
+ },
+ "outer_fold_2": {
+  "chosen": {
+   "baseline": "format_rate"
+  },
+  "inner_log_loss_on_new_wording": 0.67569,
+  "widenings": {},
+  "final_grid": {
+   "baseline": [
+    "base_rate",
+    "format_rate",
+    "learner_rate",
+    "exercise_rate"
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "baseline": "format_rate"
+    },
+    0.67569
+   ],
+   [
+    {
+     "baseline": "learner_rate"
+    },
+    0.68525
+   ],
+   [
+    {
+     "baseline": "base_rate"
+    },
+    0.69229
+   ],
+   [
+    {
+     "baseline": "exercise_rate"
+    },
+    0.69229
+   ]
+  ]
+ },
+ "outer_fold_3": {
+  "chosen": {
+   "baseline": "format_rate"
+  },
+  "inner_log_loss_on_new_wording": 0.67067,
+  "widenings": {},
+  "final_grid": {
+   "baseline": [
+    "base_rate",
+    "format_rate",
+    "learner_rate",
+    "exercise_rate"
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "baseline": "format_rate"
+    },
+    0.67067
+   ],
+   [
+    {
+     "baseline": "learner_rate"
+    },
+    0.68293
+   ],
+   [
+    {
+     "baseline": "base_rate"
+    },
+    0.68972
+   ],
+   [
+    {
+     "baseline": "exercise_rate"
+    },
+    0.68972
+   ]
+  ]
+ },
+ "outer_fold_4": {
+  "chosen": {
+   "baseline": "format_rate"
+  },
+  "inner_log_loss_on_new_wording": 0.67455,
+  "widenings": {},
+  "final_grid": {
+   "baseline": [
+    "base_rate",
+    "format_rate",
+    "learner_rate",
+    "exercise_rate"
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "baseline": "format_rate"
+    },
+    0.67455
+   ],
+   [
+    {
+     "baseline": "learner_rate"
+    },
+    0.68617
+   ],
+   [
+    {
+     "baseline": "base_rate"
+    },
+    0.691
+   ],
+   [
+    {
+     "baseline": "exercise_rate"
+    },
+    0.691
+   ]
+  ]
+ },
+ "outer_fold_5": {
+  "chosen": {
+   "baseline": "format_rate"
+  },
+  "inner_log_loss_on_new_wording": 0.67442,
+  "widenings": {},
+  "final_grid": {
+   "baseline": [
+    "base_rate",
+    "format_rate",
+    "learner_rate",
+    "exercise_rate"
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "baseline": "format_rate"
+    },
+    0.67442
+   ],
+   [
+    {
+     "baseline": "learner_rate"
+    },
+    0.6833
+   ],
+   [
+    {
+     "baseline": "base_rate"
+    },
+    0.6919
+   ],
+   [
+    {
+     "baseline": "exercise_rate"
+    },
+    0.6919
+   ]
+  ]
+ }
+}

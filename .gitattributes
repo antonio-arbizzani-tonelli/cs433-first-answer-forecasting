@@ -1,0 +1,2 @@
+# Keep the result files byte for byte as the scripts wrote them (no line-ending conversion).
+results/** -text

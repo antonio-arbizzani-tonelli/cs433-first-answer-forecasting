@@ -1,0 +1,54 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B",
+ "revisions": {
+  "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+ },
+ "seconds": {
+  "trained/outer_fold_1": 85,
+  "trained/outer_fold_1_inner_fold_2": 62,
+  "trained/outer_fold_1_inner_fold_3": 65,
+  "trained/outer_fold_1_inner_fold_4": 62,
+  "trained/outer_fold_1_inner_fold_5": 63,
+  "trained/outer_fold_2": 79,
+  "trained/outer_fold_2_inner_fold_1": 67,
+  "trained/outer_fold_2_inner_fold_3": 61,
+  "trained/outer_fold_2_inner_fold_4": 59,
+  "trained/outer_fold_2_inner_fold_5": 60,
+  "trained/outer_fold_3": 84,
+  "trained/outer_fold_3_inner_fold_1": 65,
+  "trained/outer_fold_3_inner_fold_2": 63,
+  "trained/outer_fold_3_inner_fold_4": 62,
+  "trained/outer_fold_3_inner_fold_5": 63,
+  "trained/outer_fold_4": 79,
+  "trained/outer_fold_4_inner_fold_1": 61,
+  "trained/outer_fold_4_inner_fold_2": 61,
+  "trained/outer_fold_4_inner_fold_3": 61,
+  "trained/outer_fold_4_inner_fold_5": 60,
+  "trained/outer_fold_5": 82,
+  "trained/outer_fold_5_inner_fold_1": 62,
+  "trained/outer_fold_5_inner_fold_2": 60,
+  "trained/outer_fold_5_inner_fold_3": 62,
+  "trained/outer_fold_5_inner_fold_4": 60,
+  "shuffled_texts/outer_fold_1": 81,
+  "shuffled_texts/outer_fold_2": 79,
+  "shuffled_texts/outer_fold_3": 81,
+  "shuffled_texts/outer_fold_4": 79,
+  "shuffled_texts/outer_fold_5": 79,
+  "zero_shot/outer_fold_1": 6,
+  "zero_shot/outer_fold_2": 8,
+  "zero_shot/outer_fold_3": 6,
+  "zero_shot/outer_fold_4": 7,
+  "zero_shot/outer_fold_5": 7
+ },
+ "gpus": [
+  "NVIDIA L40S"
+ ],
+ "versions": [
+  {
+   "python": "3.11.7",
+   "torch": "2.8.0+cu126",
+   "transformers": "4.57.6",
+   "peft": "0.17.1"
+  }
+ ]
+}

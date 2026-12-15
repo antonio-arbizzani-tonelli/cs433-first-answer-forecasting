@@ -1,0 +1,20 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B",
+ "revisions": {
+  "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+ },
+ "seconds": {
+  "trained/test": 111
+ },
+ "gpus": [
+  "NVIDIA A100-SXM4-40GB"
+ ],
+ "versions": [
+  {
+   "python": "3.11.16",
+   "torch": "2.8.0+cu126",
+   "transformers": "4.57.6",
+   "peft": "0.17.1"
+  }
+ ]
+}

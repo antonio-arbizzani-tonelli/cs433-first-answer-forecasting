@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B",
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "loading": "4bit",
+  "contexts": {
+    "512": {"micro_batch": 8, "estimated_inner_grid_hours_per_learning_rate": 12.0},
+    "2048": {"micro_batch": 4, "estimated_inner_grid_hours_per_learning_rate": 47.9}
+  },
+  "sha256": {
+    "train_language_model.py": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "language_model_inputs.bin": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b"
+  },
+  "kernels": [
+    {"repository": "kernels-community/activation", "version": "v2", "revision": "4f0a0db9ca95992e611290b1c22809ff9e261117", "variant": "torch-stable-abi210-cu126-x86_64-linux"},
+    {"repository": "kernels-community/einops", "version": "v1", "revision": "6e7a7a8cef4c5838c0048ed1e6d68159ffc21f62", "variant": "torch-cuda"},
+    {"repository": "kernels-community/fla", "version": "v3", "revision": "6f22fa6565bb05e19b2930dbf2ff98b2fb6e62e5", "variant": "torch-cuda"},
+    {"repository": "kernels-community/liger-kernels", "version": "v4", "revision": "2f438996e49be98739e35ed96eb6553683490ee9", "variant": "torch-cuda"},
+    {"repository": "kernels-community/mamba-ssm", "version": "v7", "revision": "e0af59c9cc2e04cf9510f9a99246c7ed2d7a0256", "variant": "torch214-cu126-x86_64-linux"},
+    {"repository": "kernels-community/rotary", "version": "v2", "revision": "5c678aa6d49045821ce21046d161f6156cc221ab", "variant": "torch214-cu126-x86_64-linux"}
+  ]
+}

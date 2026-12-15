@@ -1,0 +1,44 @@
+{
+ "all_development_folds": {
+  "chosen": {
+   "baseline": "format_rate"
+  },
+  "inner_log_loss_on_new_wording": 0.67264,
+  "widenings": {},
+  "final_grid": {
+   "baseline": [
+    "base_rate",
+    "format_rate",
+    "learner_rate",
+    "exercise_rate"
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "baseline": "format_rate"
+    },
+    0.67264
+   ],
+   [
+    {
+     "baseline": "learner_rate"
+    },
+    0.68424
+   ],
+   [
+    {
+     "baseline": "base_rate"
+    },
+    0.69104
+   ],
+   [
+    {
+     "baseline": "exercise_rate"
+    },
+    0.69104
+   ]
+  ]
+ }
+}

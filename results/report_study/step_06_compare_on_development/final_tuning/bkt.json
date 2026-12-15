@@ -1,0 +1,37 @@
+{
+ "all_development_folds": {
+  "chosen": {
+   "skill": "format"
+  },
+  "inner_log_loss_on_new_wording": 0.66621,
+  "widenings": {},
+  "final_grid": {
+   "skill": [
+    "all",
+    "lesson",
+    "format"
+   ]
+  },
+  "settings_evaluated": 3,
+  "inner_losses": [
+   [
+    {
+     "skill": "format"
+    },
+    0.66621
+   ],
+   [
+    {
+     "skill": "all"
+    },
+    0.68044
+   ],
+   [
+    {
+     "skill": "lesson"
+    },
+    0.764
+   ]
+  ]
+ }
+}

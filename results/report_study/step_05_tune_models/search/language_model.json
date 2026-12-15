@@ -1,0 +1,247 @@
+{
+ "outer_fold_1": {
+  "chosen": {
+   "context_tokens": 2048,
+   "learning_rate": 0.0002
+  },
+  "inner_log_loss_on_new_wording": 0.64806,
+  "widenings": {},
+  "final_grid": {
+   "context_tokens": [
+    512,
+    2048
+   ],
+   "learning_rate": [
+    0.0002,
+    0.0001
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0002
+    },
+    0.64806
+   ],
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0001
+    },
+    0.65222
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0002
+    },
+    0.65619
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0001
+    },
+    0.66091
+   ]
+  ]
+ },
+ "outer_fold_2": {
+  "chosen": {
+   "context_tokens": 2048,
+   "learning_rate": 0.0002
+  },
+  "inner_log_loss_on_new_wording": 0.65323,
+  "widenings": {},
+  "final_grid": {
+   "context_tokens": [
+    512,
+    2048
+   ],
+   "learning_rate": [
+    0.0002,
+    0.0001
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0002
+    },
+    0.65323
+   ],
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0001
+    },
+    0.65896
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0002
+    },
+    0.65947
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0001
+    },
+    0.66604
+   ]
+  ]
+ },
+ "outer_fold_3": {
+  "chosen": {
+   "context_tokens": 2048,
+   "learning_rate": 0.0002
+  },
+  "inner_log_loss_on_new_wording": 0.64352,
+  "widenings": {},
+  "final_grid": {
+   "context_tokens": [
+    512,
+    2048
+   ],
+   "learning_rate": [
+    0.0002,
+    0.0001
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0002
+    },
+    0.64352
+   ],
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0001
+    },
+    0.64851
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0002
+    },
+    0.65128
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0001
+    },
+    0.65935
+   ]
+  ]
+ },
+ "outer_fold_4": {
+  "chosen": {
+   "context_tokens": 2048,
+   "learning_rate": 0.0002
+  },
+  "inner_log_loss_on_new_wording": 0.6584,
+  "widenings": {},
+  "final_grid": {
+   "context_tokens": [
+    512,
+    2048
+   ],
+   "learning_rate": [
+    0.0002,
+    0.0001
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0002
+    },
+    0.6584
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0002
+    },
+    0.66289
+   ],
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0001
+    },
+    0.66368
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0001
+    },
+    0.67017
+   ]
+  ]
+ },
+ "outer_fold_5": {
+  "chosen": {
+   "context_tokens": 2048,
+   "learning_rate": 0.0002
+  },
+  "inner_log_loss_on_new_wording": 0.65834,
+  "widenings": {},
+  "final_grid": {
+   "context_tokens": [
+    512,
+    2048
+   ],
+   "learning_rate": [
+    0.0002,
+    0.0001
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0002
+    },
+    0.65834
+   ],
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0001
+    },
+    0.66152
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0002
+    },
+    0.66593
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0001
+    },
+    0.67123
+   ]
+  ]
+ }
+}

@@ -1,0 +1,4455 @@
+{
+ "development": {
+  "parts": [
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_1",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 5515,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8720.4,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_2",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 5252,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8243.43,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_3",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 5522,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8719.83,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_4",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 5253,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8322.39,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_5",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 5358,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8922.31,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8720.4,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_2",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5427.1,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_3",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5824.29,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_4",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5419.42,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_5",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5616.66,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8243.43,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_1",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5370.82,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_3",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5564.39,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_4",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5388.7,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_5",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5142.56,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8719.83,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_1",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 6433.94,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_2",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5431.88,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_4",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5440.75,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_5",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5574.58,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8322.39,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_1",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 9766.98,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_2",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 8470.81,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_3",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5892.25,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_5",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5522.82,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f",
+    "seconds": 8922.31,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_1",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5996.52,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_2",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5204.52,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_3",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5560.77,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_4",
+    "setting": [
+     2048,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975",
+    "seconds": 5413.08,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 5515,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8693.83,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 5252,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8220.99,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 5522,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8793.87,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 5253,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8299.83,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 5358,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8842.53,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8693.83,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5437.37,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 6209.68,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5408.28,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5625.17,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8220.99,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5350.16,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5338.98,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 4938.44,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5134.43,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8793.87,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 6225.93,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5445.62,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5454.35,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5592.51,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8299.83,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 7458.22,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 11497.03,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 10858.7,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 6211.9,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11",
+    "seconds": 8842.53,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 6658.37,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 8751.31,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 9583.64,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7",
+    "seconds": 5183.5,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_1",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 5515,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2727.21,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_2",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 5252,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2628.91,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_3",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 5522,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2724.55,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_4",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 5253,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2634.82,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_5",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 5358,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 3037.97,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2727.21,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_2",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1706.16,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_3",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1773.23,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_4",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1695.33,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_5",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1722.15,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2628.91,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_1",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1681.46,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_3",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1669.45,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_4",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1596.09,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_5",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1628.26,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2724.55,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_1",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1772.99,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_2",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1684.84,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_4",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1702.4,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_5",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1727.89,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 2634.82,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_1",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1680.06,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_2",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1600.4,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_3",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1663.86,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_5",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1608.51,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1367,
+    "signature": "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6",
+    "seconds": 3037.97,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_1",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1210,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 2088.52,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_2",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1473,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1645.87,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_3",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1203,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1726.12,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_4",
+    "setting": [
+     512,
+     0.0001
+    ],
+    "rows": 1472,
+    "signature": "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25",
+    "seconds": 1642.27,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_1",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 5515,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2708.02,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_2",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 5252,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2613.34,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_3",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 5522,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2710.95,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_4",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 5253,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2597.37,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "fitting_rows",
+    "split": "outer_fold_5",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 5358,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 3003.72,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2708.02,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_2",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1684.35,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_3",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1760.91,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_4",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1685.79,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_1_inner_fold_5",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1711.52,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2613.34,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_1",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1656.5,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_3",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1666.36,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_4",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1586.27,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_2_inner_fold_5",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1620.78,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2710.95,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_1",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1758.82,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_2",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1695.2,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_4",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1690.05,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_3_inner_fold_5",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1712.93,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 2597.37,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_1",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1668.37,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_2",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1585.66,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_3",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1663.27,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_4_inner_fold_5",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1614.43,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5",
+    "seconds": 3003.72,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_1",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 2125.99,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_2",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1636.91,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_3",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1711.24,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "outer_fold_5_inner_fold_4",
+    "setting": [
+     512,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32",
+    "seconds": 1630.8,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     21.337,
+     20.322,
+     22.219,
+     19.561
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "python": "3.12.3",
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0"
+    }
+   },
+   {
+    "condition": "second_seed",
+    "split": "outer_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "41cc6338f2a72150962aa88307551acb490b34bf9abee4f4ed0c651e947db2f5",
+    "seconds": 7624.96,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.475,
+     24.781,
+     26.428,
+     24.156
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "second_seed",
+    "split": "outer_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "41cc6338f2a72150962aa88307551acb490b34bf9abee4f4ed0c651e947db2f5",
+    "seconds": 6853.08,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "second_seed",
+    "split": "outer_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "41cc6338f2a72150962aa88307551acb490b34bf9abee4f4ed0c651e947db2f5",
+    "seconds": 7223.8,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "second_seed",
+    "split": "outer_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "41cc6338f2a72150962aa88307551acb490b34bf9abee4f4ed0c651e947db2f5",
+    "seconds": 6882.34,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "second_seed",
+    "split": "outer_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "41cc6338f2a72150962aa88307551acb490b34bf9abee4f4ed0c651e947db2f5",
+    "seconds": 7021.92,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "shuffled_texts",
+    "split": "outer_fold_1",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1210,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 7418.13,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "shuffled_texts",
+    "split": "outer_fold_2",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1473,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 7020.46,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "shuffled_texts",
+    "split": "outer_fold_3",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1203,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 7366.61,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "shuffled_texts",
+    "split": "outer_fold_4",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1472,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 6621.19,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "shuffled_texts",
+    "split": "outer_fold_5",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1367,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 6730.46,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "zero_shot",
+    "split": "outer_fold_1",
+    "setting": [
+     2048
+    ],
+    "rows": 1210,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 485.01,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.431,
+     24.725,
+     26.365,
+     24.105
+    ],
+    "lora_targets": 0,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "zero_shot",
+    "split": "outer_fold_2",
+    "setting": [
+     2048
+    ],
+    "rows": 1473,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 388.43,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.434,
+     24.728,
+     26.369,
+     24.108
+    ],
+    "lora_targets": 0,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "zero_shot",
+    "split": "outer_fold_3",
+    "setting": [
+     2048
+    ],
+    "rows": 1203,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 309.16,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.434,
+     24.728,
+     26.369,
+     24.108
+    ],
+    "lora_targets": 0,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "zero_shot",
+    "split": "outer_fold_4",
+    "setting": [
+     2048
+    ],
+    "rows": 1472,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 372.67,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.434,
+     24.728,
+     26.369,
+     24.108
+    ],
+    "lora_targets": 0,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "zero_shot",
+    "split": "outer_fold_5",
+    "setting": [
+     2048
+    ],
+    "rows": 1367,
+    "signature": "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60",
+    "seconds": 346.02,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.434,
+     24.728,
+     26.369,
+     24.108
+    ],
+    "lora_targets": 0,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   }
+  ],
+  "configurations": {
+   "69aa6c3d78681fc97df15bbacf99572f9fd6f562154c94235e3a4f1bc39a96a5": {
+    "bootstrap": "ee55612493e617b3127cdab978dc43f38269ff9f472bd543de896955d7dc9e9f",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 512,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 8,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "report_runner": "375a9f91fd8506d91a8ae4f3d04381bfbcac232d3fbf3c827bbe29c2a25f1270",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "8928c1b6c0af4dd2e1273a73ac8c99fde8c3357bb4d5cd90938ef4c5d9330b25": {
+    "core": "412c6f52de7107a3df2103a30db147e9ea0839819ec9ba1a58b8d61f7a3c5be9",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 512,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0001,
+     "micro_batch": 8,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "9b05b0b8fa090acdf00deb180b21f3f166270b2fd29209b752d0d15136f21a11": {
+    "bootstrap": "ee55612493e617b3127cdab978dc43f38269ff9f472bd543de896955d7dc9e9f",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 4,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "report_runner": "375a9f91fd8506d91a8ae4f3d04381bfbcac232d3fbf3c827bbe29c2a25f1270",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "c7e206d303e555164f0b6d00dcd6caa6df9aed0b0b25857a7d6ac620763fdef6": {
+    "bootstrap": "ee55612493e617b3127cdab978dc43f38269ff9f472bd543de896955d7dc9e9f",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 512,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0001,
+     "micro_batch": 8,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "report_runner": "375a9f91fd8506d91a8ae4f3d04381bfbcac232d3fbf3c827bbe29c2a25f1270",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "d480d81d78aa9904c01975afec04de3dc817e5529c596dd7fd4a9491d69ffd32": {
+    "core": "412c6f52de7107a3df2103a30db147e9ea0839819ec9ba1a58b8d61f7a3c5be9",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 512,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 8,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "d5fac57c7b2b1d88842e8099a345ff3c75a4cae3706828f4dac4184a49fa4975": {
+    "core": "412c6f52de7107a3df2103a30db147e9ea0839819ec9ba1a58b8d61f7a3c5be9",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0001,
+     "micro_batch": 4,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "ed896643c65599ccab699154c73db1a6e7ee591c46cc4c54a1fd7305e3508da7": {
+    "core": "412c6f52de7107a3df2103a30db147e9ea0839819ec9ba1a58b8d61f7a3c5be9",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 4,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "f7a72b441a9adb96764f6a2cff1432f9d0eedec3f708dd22217dc7ef5d3ce19f": {
+    "bootstrap": "ee55612493e617b3127cdab978dc43f38269ff9f472bd543de896955d7dc9e9f",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0001,
+     "micro_batch": 4,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "report_runner": "375a9f91fd8506d91a8ae4f3d04381bfbcac232d3fbf3c827bbe29c2a25f1270",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "fa34473b96c17da1fe06ecf581c7a8dd2052ab3a44e6a1648f0ce0b7b4fa4d60": {
+    "bootstrap": "7fbb98a55451f46fc82b9574342c305ce27f00fbb661a12edea2ff8a08c8f1ce",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 4,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "report_runner": "ecc91120c1494b336b98d4dc01688e555b2cecd734d90e337c7a394414ffe222",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "41cc6338f2a72150962aa88307551acb490b34bf9abee4f4ed0c651e947db2f5": {
+    "bootstrap": "7fbb98a55451f46fc82b9574342c305ce27f00fbb661a12edea2ff8a08c8f1ce",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "c903f2c378d438048eac15a1e5e898bd6f5d64f29e9e5205c7cbb371b853a82b",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 4,
+     "seed": 2028,
+     "weight_decay": 0.01
+    },
+    "report_runner": "ecc91120c1494b336b98d4dc01688e555b2cecd734d90e337c7a394414ffe222",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   }
+  }
+ },
+ "test": {
+  "parts": [
+   {
+    "condition": "second_seed",
+    "split": "test",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1471,
+    "signature": "c606f89d5bdfb021911ac5773a12d040b5eb5ac66dc15430f49f6620016bedb4",
+    "seconds": 9130.83,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   },
+   {
+    "condition": "trained",
+    "split": "test",
+    "setting": [
+     2048,
+     0.0002
+    ],
+    "rows": 1471,
+    "signature": "9560fe74a117ce6b86415be8545b65cf316358280851edd4de67116392e53f62",
+    "seconds": 9094.62,
+    "gpus": [
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB",
+     "NVIDIA A100-SXM4-40GB"
+    ],
+    "peak_gpu_memory_gb_per_device": [
+     26.479,
+     24.785,
+     26.431,
+     24.16
+    ],
+    "lora_targets": 320,
+    "versions": {
+     "torch": "2.14.0+cu126",
+     "transformers": "5.27.0",
+     "peft": "0.22.0",
+     "bitsandbytes": "0.50.2"
+    }
+   }
+  ],
+  "configurations": {
+   "9560fe74a117ce6b86415be8545b65cf316358280851edd4de67116392e53f62": {
+    "bootstrap": "a4c5be9223285a1fd8a60dadb79089cea5ea5f441429255d81d84bc87f3af675",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "a90a71186951cd2091117ecea9691d5334452d1bbe4b30479655ed0aa3ec34ef",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 4,
+     "seed": 2027,
+     "weight_decay": 0.01
+    },
+    "report_runner": "b29f937f2796c841603f2a91b738edf9c930f08820e2308b6c4a33c98f53ab0f",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   },
+   "c606f89d5bdfb021911ac5773a12d040b5eb5ac66dc15430f49f6620016bedb4": {
+    "bootstrap": "a4c5be9223285a1fd8a60dadb79089cea5ea5f441429255d81d84bc87f3af675",
+    "cache_setup": "1dc53937abbd36c07a551fd628073d1b445674611b1a8a6605b24b08326fe149",
+    "core": "e3e341e46437aeb6301d55d89134c07d3092740623ab686fb50cfc84c712a447",
+    "dependencies": "f91ae96166aa8e5c384a318531f977ca531b5702bf109e880b6e6c6548a22f04",
+    "device_alignment": "8ee5c7bc2353278bb9ba285b6420f718ad607e1d9845cff42cf61613e9879d5c",
+    "device_map": "896936a9975af3e126e838fc5f3e7411f710cb72ab2f5d3a5355ff2dda29848e",
+    "input": "a90a71186951cd2091117ecea9691d5334452d1bbe4b30479655ed0aa3ec34ef",
+    "lora_alpha": 16,
+    "lora_rank": 16,
+    "model": "qwen4_35b_a3b_4bit",
+    "placement": "18b3eec8aa1c7808080126f8e55166808fec3d03b536db8d89c061788199a616",
+    "placement_plan": "1b52db7531836d50345946f20697119b78bd2a886eb214877973bcb58c646e12",
+    "recipe": {
+     "answer_words": [
+      " correct",
+      " wrong"
+     ],
+     "context_tokens": 2048,
+     "effective_batch": 16,
+     "epochs": 1,
+     "learning_rate": 0.0002,
+     "micro_batch": 4,
+     "seed": 2028,
+     "weight_decay": 0.01
+    },
+    "report_runner": "b29f937f2796c841603f2a91b738edf9c930f08820e2308b6c4a33c98f53ab0f",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "trainer": "515b910c2d5cff705688c5c7c075f5b390de8a5a2c0c0d6dd7bb1941999cadb8"
+   }
+  }
+ }
+}

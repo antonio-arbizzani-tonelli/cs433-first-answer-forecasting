@@ -1,0 +1,2337 @@
+{
+ "all_development_folds": {
+  "chosen": {
+   "input_set": "H+S+T+R",
+   "width": 4,
+   "alpha": 100.0,
+   "text_encoder": "e5",
+   "text_fields": "three_fields",
+   "components_per_field": 4,
+   "neighbours_k": 20,
+   "neighbour_weight_power": 4
+  },
+  "inner_log_loss_on_new_wording": 0.64635,
+  "widenings": {
+   "width": 2,
+   "alpha": 1
+  },
+  "final_grid": {
+   "input_set": [
+    "H",
+    "H+S",
+    "H+S+T",
+    "H+S+T+R",
+    "H+S+T+R+L"
+   ],
+   "width": [
+    2,
+    4,
+    8,
+    16,
+    64
+   ],
+   "alpha": [
+    1000.0,
+    100.0,
+    10.0,
+    1.0,
+    0.1,
+    0.01,
+    0.001
+   ],
+   "text_encoder": [
+    "e5"
+   ],
+   "text_fields": [
+    "three_fields"
+   ],
+   "components_per_field": [
+    4
+   ],
+   "neighbours_k": [
+    20
+   ],
+   "neighbour_weight_power": [
+    4
+   ]
+  },
+  "settings_evaluated": 175,
+  "inner_losses": [
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.64624
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.64634
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.64635
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.64668
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.64677
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.64863
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.64865
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.6487
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.64877
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.64893
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.64908
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.64914
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.64937
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.64948
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.64953
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.64976
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.64982
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.64986
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.64986
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.64998
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.65032
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.65343
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.6558
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.65694
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.65721
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.65777
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.65998
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.66022
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66086
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66095
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66176
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.66227
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.6626
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66278
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66286
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.66348
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66439
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66603
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.66694
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.66694
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.66695
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.66696
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.66697
+   ],
+   [
+    {
+     "alpha": 100.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66706
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66766
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66784
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.66815
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66837
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66841
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66856
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66857
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.66879
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66882
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.66914
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.66914
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.66914
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.66915
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.66947
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.66949
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.6695
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.6695
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.6695
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.6696
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.67003
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.67015
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.67025
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.67026
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.67044
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.671
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.67191
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.67284
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.67293
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.6748
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.67514
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.67598
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.67598
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.676
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.676
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.67684
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.67782
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.67831
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.67844
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.68026
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.68055
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.68166
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.68168
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.68168
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.68169
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.6817
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.68196
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.68211
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.68222
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.68231
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.6843
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.68464
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.68789
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.68961
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.68971
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.68974
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.69006
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.69009
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.69012
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.69038
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 2
+    },
+    0.69038
+   ],
+   [
+    {
+     "alpha": 1000.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.69103
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.69156
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.69325
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.69438
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.69445
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.6951
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.69774
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.69815
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.69875
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.69896
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.69898
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.69937
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.70276
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.70428
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.70657
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 4
+    },
+    0.70964
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.7178
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.72415
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.72869
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.73359
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.74186
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.74529
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.75062
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.75152
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.75398
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.75831
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.76805
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.76944
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.77478
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.77552
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.77562
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.79585
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.8052
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.82925
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.84185
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.84802
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.85025
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.85705
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.85728
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 8
+    },
+    0.86411
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.87126
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.87185
+   ],
+   [
+    {
+     "alpha": 10.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.87447
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    0.876
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.90965
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.9257
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.97318
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.97612
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    0.97755
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    1.00692
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    1.02395
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    1.03818
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    1.18299
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    1.22202
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 16
+    },
+    1.23291
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    1.47234
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    2.12285
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    2.1962
+   ],
+   [
+    {
+     "alpha": 1.0,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    2.64021
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    3.09127
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    3.61418
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    3.73299
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    4.58799
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    4.82143
+   ],
+   [
+    {
+     "alpha": 0.1,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    4.87847
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    5.91232
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    5.94473
+   ],
+   [
+    {
+     "alpha": 0.01,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    5.99089
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    6.22907
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    6.27576
+   ],
+   [
+    {
+     "alpha": 0.001,
+     "components_per_field": 4,
+     "input_set": "H+S+T+R+L",
+     "neighbour_weight_power": 4,
+     "neighbours_k": 20,
+     "text_encoder": "e5",
+     "text_fields": "three_fields",
+     "width": 64
+    },
+    6.4766
+   ]
+  ]
+ }
+}

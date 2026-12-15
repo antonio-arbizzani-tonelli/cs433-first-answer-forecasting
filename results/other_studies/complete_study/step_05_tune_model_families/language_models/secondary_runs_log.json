@@ -1,0 +1,3405 @@
+{
+ "tasks": {
+  "context_1024 qwen2_5_0_5b outer_fold_1": {
+   "run": "context_1024",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 1024,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 237,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 13.83
+    },
+    "zero_shot": {
+     "seconds": 15,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.59
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5234513",
+   "slurm_array_task": "15",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_1024 qwen2_5_0_5b outer_fold_2": {
+   "run": "context_1024",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 1024,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 226,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 13.83
+    },
+    "zero_shot": {
+     "seconds": 18,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.59
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5234543",
+   "slurm_array_task": "16",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_1024 qwen2_5_0_5b outer_fold_3": {
+   "run": "context_1024",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 1024,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 235,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 13.83
+    },
+    "zero_shot": {
+     "seconds": 15,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.59
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5234544",
+   "slurm_array_task": "17",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_1024 qwen2_5_0_5b outer_fold_4": {
+   "run": "context_1024",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 1024,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 218,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 13.83
+    },
+    "zero_shot": {
+     "seconds": 18,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.59
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5234548",
+   "slurm_array_task": "18",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_1024 qwen2_5_0_5b outer_fold_5": {
+   "run": "context_1024",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 1024,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 228,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 13.83
+    },
+    "zero_shot": {
+     "seconds": 17,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.59
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5234613",
+   "slurm_array_task": "19",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 llama_3_2_1b outer_fold_1": {
+   "run": "context_2048",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 998,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 33.03
+    },
+    "zero_shot": {
+     "seconds": 55,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 10.98
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5234946",
+   "slurm_array_task": "30",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 llama_3_2_1b outer_fold_2": {
+   "run": "context_2048",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 966,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 33.03
+    },
+    "zero_shot": {
+     "seconds": 58,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 10.98
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235017",
+   "slurm_array_task": "31",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 llama_3_2_1b outer_fold_3": {
+   "run": "context_2048",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 1020,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 33.02
+    },
+    "zero_shot": {
+     "seconds": 55,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 10.98
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5235019",
+   "slurm_array_task": "32",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 llama_3_2_1b outer_fold_4": {
+   "run": "context_2048",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 961,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 33.02
+    },
+    "zero_shot": {
+     "seconds": 57,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 10.98
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235030",
+   "slurm_array_task": "33",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 llama_3_2_1b outer_fold_5": {
+   "run": "context_2048",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 970,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 33.03
+    },
+    "zero_shot": {
+     "seconds": 51,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 10.98
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5235093",
+   "slurm_array_task": "34",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 qwen2_5_0_5b outer_fold_1": {
+   "run": "context_2048",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 508,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 23.51
+    },
+    "zero_shot": {
+     "seconds": 27,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 4.68
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5234890",
+   "slurm_array_task": "25",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 qwen2_5_0_5b outer_fold_2": {
+   "run": "context_2048",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 482,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 23.5
+    },
+    "zero_shot": {
+     "seconds": 34,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 4.68
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5234899",
+   "slurm_array_task": "26",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 qwen2_5_0_5b outer_fold_3": {
+   "run": "context_2048",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 514,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 23.51
+    },
+    "zero_shot": {
+     "seconds": 29,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 4.68
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5234933",
+   "slurm_array_task": "27",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 qwen2_5_0_5b outer_fold_4": {
+   "run": "context_2048",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 488,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 23.51
+    },
+    "zero_shot": {
+     "seconds": 39,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 4.68
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5234934",
+   "slurm_array_task": "28",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 qwen2_5_0_5b outer_fold_5": {
+   "run": "context_2048",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 492,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 23.51
+    },
+    "zero_shot": {
+     "seconds": 30,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 4.68
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5234945",
+   "slurm_array_task": "29",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 smollm2_360m outer_fold_1": {
+   "run": "context_2048",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 696,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 24.34
+    },
+    "zero_shot": {
+     "seconds": 36,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 5.66
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5234614",
+   "slurm_array_task": "20",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 smollm2_360m outer_fold_2": {
+   "run": "context_2048",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 662,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 24.34
+    },
+    "zero_shot": {
+     "seconds": 46,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 5.65
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5234617",
+   "slurm_array_task": "21",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 smollm2_360m outer_fold_3": {
+   "run": "context_2048",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 696,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 24.35
+    },
+    "zero_shot": {
+     "seconds": 35,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 5.66
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl006",
+   "slurm_job": "5234671",
+   "slurm_array_task": "22",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 smollm2_360m outer_fold_4": {
+   "run": "context_2048",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 669,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 24.36
+    },
+    "zero_shot": {
+     "seconds": 45,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 5.68
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5234789",
+   "slurm_array_task": "23",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_2048 smollm2_360m outer_fold_5": {
+   "run": "context_2048",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 2048,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 679,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 24.34
+    },
+    "zero_shot": {
+     "seconds": 39,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 5.65
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5234793",
+   "slurm_array_task": "24",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_4096 qwen2_5_0_5b outer_fold_1": {
+   "run": "context_4096",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 4096,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 784,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 43.05
+    },
+    "zero_shot": {
+     "seconds": 40,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 6.97
+    },
+    "shuffled_texts": {
+     "seconds": 598,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 42.9
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235147",
+   "slurm_array_task": "35",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_4096 qwen2_5_0_5b outer_fold_2": {
+   "run": "context_4096",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 4096,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 734,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 42.92
+    },
+    "zero_shot": {
+     "seconds": 49,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 6.97
+    },
+    "shuffled_texts": {
+     "seconds": 555,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 43.24
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5235153",
+   "slurm_array_task": "36",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_4096 qwen2_5_0_5b outer_fold_3": {
+   "run": "context_4096",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 4096,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 779,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 42.14
+    },
+    "zero_shot": {
+     "seconds": 35,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 6.96
+    },
+    "shuffled_texts": {
+     "seconds": 601,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 42.63
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235154",
+   "slurm_array_task": "37",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_4096 qwen2_5_0_5b outer_fold_4": {
+   "run": "context_4096",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 4096,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 729,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 40.51
+    },
+    "zero_shot": {
+     "seconds": 53,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 6.97
+    },
+    "shuffled_texts": {
+     "seconds": 552,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 42.85
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5235246",
+   "slurm_array_task": "38",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_4096 qwen2_5_0_5b outer_fold_5": {
+   "run": "context_4096",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 4096,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 740,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 43.19
+    },
+    "zero_shot": {
+     "seconds": 46,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 6.96
+    },
+    "shuffled_texts": {
+     "seconds": 559,
+     "micro_batch": 4,
+     "peak_gpu_memory_gb": 42.64
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235400",
+   "slurm_array_task": "39",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 llama_3_2_1b outer_fold_1": {
+   "run": "context_512",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 210,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    },
+    "zero_shot": {
+     "seconds": 15,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 7.54
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5233980",
+   "slurm_array_task": "10",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 llama_3_2_1b outer_fold_2": {
+   "run": "context_512",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 210,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    },
+    "zero_shot": {
+     "seconds": 17,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 7.54
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5234065",
+   "slurm_array_task": "11",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 llama_3_2_1b outer_fold_3": {
+   "run": "context_512",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 207,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    },
+    "zero_shot": {
+     "seconds": 15,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 7.54
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5234483",
+   "slurm_array_task": "12",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 llama_3_2_1b outer_fold_4": {
+   "run": "context_512",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 212,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    },
+    "zero_shot": {
+     "seconds": 17,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 7.53
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5234511",
+   "slurm_array_task": "13",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 llama_3_2_1b outer_fold_5": {
+   "run": "context_512",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 216,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    },
+    "zero_shot": {
+     "seconds": 16,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 7.54
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5234512",
+   "slurm_array_task": "14",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 qwen2_5_0_5b outer_fold_1": {
+   "run": "context_512",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 114,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.29
+    },
+    "zero_shot": {
+     "seconds": 8,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.05
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5233904",
+   "slurm_array_task": "5",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 qwen2_5_0_5b outer_fold_2": {
+   "run": "context_512",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 106,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.29
+    },
+    "zero_shot": {
+     "seconds": 10,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.05
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5233919",
+   "slurm_array_task": "6",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 qwen2_5_0_5b outer_fold_3": {
+   "run": "context_512",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 118,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    },
+    "zero_shot": {
+     "seconds": 8,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.05
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl013",
+   "slurm_job": "5233929",
+   "slurm_array_task": "7",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 qwen2_5_0_5b outer_fold_4": {
+   "run": "context_512",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 109,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    },
+    "zero_shot": {
+     "seconds": 10,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.06
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5233945",
+   "slurm_array_task": "8",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 qwen2_5_0_5b outer_fold_5": {
+   "run": "context_512",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 108,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    },
+    "zero_shot": {
+     "seconds": 13,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 3.05
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5233950",
+   "slurm_array_task": "9",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 smollm2_360m outer_fold_1": {
+   "run": "context_512",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 117,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.33
+    },
+    "zero_shot": {
+     "seconds": 8,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 2.84
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5233780",
+   "slurm_array_task": "0",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 smollm2_360m outer_fold_2": {
+   "run": "context_512",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 111,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.33
+    },
+    "zero_shot": {
+     "seconds": 10,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 2.84
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5233793",
+   "slurm_array_task": "1",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 smollm2_360m outer_fold_3": {
+   "run": "context_512",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 115,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    },
+    "zero_shot": {
+     "seconds": 8,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 2.84
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5233866",
+   "slurm_array_task": "2",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 smollm2_360m outer_fold_4": {
+   "run": "context_512",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 110,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.35
+    },
+    "zero_shot": {
+     "seconds": 10,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 2.84
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5233885",
+   "slurm_array_task": "3",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_512 smollm2_360m outer_fold_5": {
+   "run": "context_512",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 114,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    },
+    "zero_shot": {
+     "seconds": 9,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 2.84
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5233896",
+   "slurm_array_task": "4",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_8192 qwen2_5_0_5b outer_fold_1": {
+   "run": "context_8192",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 8192,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 815,
+     "micro_batch": 2,
+     "peak_gpu_memory_gb": 43.3
+    },
+    "zero_shot": {
+     "seconds": 41,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 13.85
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5235401",
+   "slurm_array_task": "40",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_8192 qwen2_5_0_5b outer_fold_2": {
+   "run": "context_8192",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 8192,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 770,
+     "micro_batch": 2,
+     "peak_gpu_memory_gb": 42.34
+    },
+    "zero_shot": {
+     "seconds": 67,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 13.83
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235403",
+   "slurm_array_task": "41",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_8192 qwen2_5_0_5b outer_fold_3": {
+   "run": "context_8192",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 8192,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 830,
+     "micro_batch": 2,
+     "peak_gpu_memory_gb": 43.36
+    },
+    "zero_shot": {
+     "seconds": 38,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 11.84
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl007",
+   "slurm_job": "5235476",
+   "slurm_array_task": "42",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_8192 qwen2_5_0_5b outer_fold_4": {
+   "run": "context_8192",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 8192,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 775,
+     "micro_batch": 2,
+     "peak_gpu_memory_gb": 41.32
+    },
+    "zero_shot": {
+     "seconds": 61,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 13.85
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5235537",
+   "slurm_array_task": "43",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "context_8192 qwen2_5_0_5b outer_fold_5": {
+   "run": "context_8192",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 8192,
+    "seed": 2027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 753,
+     "micro_batch": 2,
+     "peak_gpu_memory_gb": 43.31
+    },
+    "zero_shot": {
+     "seconds": 65,
+     "micro_batch": null,
+     "peak_gpu_memory_gb": 13.85
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235540",
+   "slurm_array_task": "44",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 llama_3_2_1b outer_fold_1": {
+   "run": "seed_3027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 216,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235704",
+   "slurm_array_task": "55",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 llama_3_2_1b outer_fold_2": {
+   "run": "seed_3027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 205,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.93
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl016",
+   "slurm_job": "5235706",
+   "slurm_array_task": "56",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 llama_3_2_1b outer_fold_3": {
+   "run": "seed_3027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 212,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235719",
+   "slurm_array_task": "57",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 llama_3_2_1b outer_fold_4": {
+   "run": "seed_3027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 198,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl016",
+   "slurm_job": "5235727",
+   "slurm_array_task": "58",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 llama_3_2_1b outer_fold_5": {
+   "run": "seed_3027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 200,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl016",
+   "slurm_job": "5235745",
+   "slurm_array_task": "59",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 qwen2_5_0_5b outer_fold_1": {
+   "run": "seed_3027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 113,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235678",
+   "slurm_array_task": "50",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 qwen2_5_0_5b outer_fold_2": {
+   "run": "seed_3027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 105,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.29
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235681",
+   "slurm_array_task": "51",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 qwen2_5_0_5b outer_fold_3": {
+   "run": "seed_3027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 109,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl005",
+   "slurm_job": "5235684",
+   "slurm_array_task": "52",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 qwen2_5_0_5b outer_fold_4": {
+   "run": "seed_3027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 109,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl012",
+   "slurm_job": "5235690",
+   "slurm_array_task": "53",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 qwen2_5_0_5b outer_fold_5": {
+   "run": "seed_3027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 109,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.29
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235702",
+   "slurm_array_task": "54",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 smollm2_360m outer_fold_1": {
+   "run": "seed_3027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 127,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235623",
+   "slurm_array_task": "45",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 smollm2_360m outer_fold_2": {
+   "run": "seed_3027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 110,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235643",
+   "slurm_array_task": "46",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 smollm2_360m outer_fold_3": {
+   "run": "seed_3027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 119,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.33
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl012",
+   "slurm_job": "5235654",
+   "slurm_array_task": "47",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 smollm2_360m outer_fold_4": {
+   "run": "seed_3027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 112,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235662",
+   "slurm_array_task": "48",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_3027 smollm2_360m outer_fold_5": {
+   "run": "seed_3027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 3027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 109,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl012",
+   "slurm_job": "5235676",
+   "slurm_array_task": "49",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 llama_3_2_1b outer_fold_1": {
+   "run": "seed_4027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 216,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl008",
+   "slurm_job": "5235832",
+   "slurm_array_task": "70",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 llama_3_2_1b outer_fold_2": {
+   "run": "seed_4027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 203,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235840",
+   "slurm_array_task": "71",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 llama_3_2_1b outer_fold_3": {
+   "run": "seed_4027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 208,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235842",
+   "slurm_array_task": "72",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 llama_3_2_1b outer_fold_4": {
+   "run": "seed_4027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 202,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl016",
+   "slurm_job": "5235850",
+   "slurm_array_task": "73",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 llama_3_2_1b outer_fold_5": {
+   "run": "seed_4027",
+   "model": "meta-llama/Llama-3.2-1B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "meta-llama/Llama-3.2-1B": "4e20de362430cd3b72f300e6b0f18e50e7166e08"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 207,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 12.92
+    }
+   },
+   "answer_token_ids": [
+    4495,
+    5076
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl008",
+   "slurm_job": "5233778",
+   "slurm_array_task": "74",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 qwen2_5_0_5b outer_fold_1": {
+   "run": "seed_4027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 121,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl016",
+   "slurm_job": "5235820",
+   "slurm_array_task": "65",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 qwen2_5_0_5b outer_fold_2": {
+   "run": "seed_4027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 112,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.29
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl011",
+   "slurm_job": "5235821",
+   "slurm_array_task": "66",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 qwen2_5_0_5b outer_fold_3": {
+   "run": "seed_4027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 111,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235822",
+   "slurm_array_task": "67",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 qwen2_5_0_5b outer_fold_4": {
+   "run": "seed_4027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 107,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235823",
+   "slurm_array_task": "68",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 qwen2_5_0_5b outer_fold_5": {
+   "run": "seed_4027",
+   "model": "Qwen/Qwen2.5-0.5B",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "Qwen/Qwen2.5-0.5B": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 107,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 9.28
+    }
+   },
+   "answer_token_ids": [
+    4396,
+    4969
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl016",
+   "slurm_job": "5235828",
+   "slurm_array_task": "69",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 smollm2_360m outer_fold_1": {
+   "run": "seed_4027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_1",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 122,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235748",
+   "slurm_array_task": "60",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 smollm2_360m outer_fold_2": {
+   "run": "seed_4027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_2",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 112,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235761",
+   "slurm_array_task": "61",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 smollm2_360m outer_fold_3": {
+   "run": "seed_4027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_3",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 114,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.33
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl016",
+   "slurm_job": "5235789",
+   "slurm_array_task": "62",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 smollm2_360m outer_fold_4": {
+   "run": "seed_4027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_4",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 110,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.34
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl019",
+   "slurm_job": "5235810",
+   "slurm_array_task": "63",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  },
+  "seed_4027 smollm2_360m outer_fold_5": {
+   "run": "seed_4027",
+   "model": "HuggingFaceTB/SmolLM2-360M",
+   "split": "outer_fold_5",
+   "recipe": {
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "effective_batch": 16,
+    "micro_batch": 8,
+    "context_tokens": 512,
+    "seed": 4027,
+    "answer_words": [
+     " correct",
+     " wrong"
+    ]
+   },
+   "revisions": {
+    "HuggingFaceTB/SmolLM2-360M": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+   },
+   "kinds": {
+    "trained": {
+     "seconds": 112,
+     "micro_batch": 8,
+     "peak_gpu_memory_gb": 7.33
+    }
+   },
+   "answer_token_ids": [
+    2887,
+    4061
+   ],
+   "gpu": "NVIDIA L40S",
+   "host": "kl003",
+   "slurm_job": "5235816",
+   "slurm_array_task": "64",
+   "versions": {
+    "python": "3.11.7",
+    "torch": "2.8.0+cu126",
+    "transformers": "4.57.6",
+    "peft": "0.17.1"
+   }
+  }
+ },
+ "unfinished": []
+}

@@ -1,0 +1,177 @@
+{
+ "outer_fold_1": {
+  "chosen": {
+   "skill": "format"
+  },
+  "inner_log_loss_on_new_wording": 0.66391,
+  "widenings": {},
+  "final_grid": {
+   "skill": [
+    "all",
+    "lesson",
+    "format"
+   ]
+  },
+  "settings_evaluated": 3,
+  "inner_losses": [
+   [
+    {
+     "skill": "format"
+    },
+    0.66391
+   ],
+   [
+    {
+     "skill": "all"
+    },
+    0.67999
+   ],
+   [
+    {
+     "skill": "lesson"
+    },
+    0.76791
+   ]
+  ]
+ },
+ "outer_fold_2": {
+  "chosen": {
+   "skill": "format"
+  },
+  "inner_log_loss_on_new_wording": 0.66925,
+  "widenings": {},
+  "final_grid": {
+   "skill": [
+    "all",
+    "lesson",
+    "format"
+   ]
+  },
+  "settings_evaluated": 3,
+  "inner_losses": [
+   [
+    {
+     "skill": "format"
+    },
+    0.66925
+   ],
+   [
+    {
+     "skill": "all"
+    },
+    0.68009
+   ],
+   [
+    {
+     "skill": "lesson"
+    },
+    0.75922
+   ]
+  ]
+ },
+ "outer_fold_3": {
+  "chosen": {
+   "skill": "format"
+  },
+  "inner_log_loss_on_new_wording": 0.66078,
+  "widenings": {},
+  "final_grid": {
+   "skill": [
+    "all",
+    "lesson",
+    "format"
+   ]
+  },
+  "settings_evaluated": 3,
+  "inner_losses": [
+   [
+    {
+     "skill": "format"
+    },
+    0.66078
+   ],
+   [
+    {
+     "skill": "all"
+    },
+    0.67952
+   ],
+   [
+    {
+     "skill": "lesson"
+    },
+    0.76132
+   ]
+  ]
+ },
+ "outer_fold_4": {
+  "chosen": {
+   "skill": "format"
+  },
+  "inner_log_loss_on_new_wording": 0.67149,
+  "widenings": {},
+  "final_grid": {
+   "skill": [
+    "all",
+    "lesson",
+    "format"
+   ]
+  },
+  "settings_evaluated": 3,
+  "inner_losses": [
+   [
+    {
+     "skill": "format"
+    },
+    0.67149
+   ],
+   [
+    {
+     "skill": "all"
+    },
+    0.68316
+   ],
+   [
+    {
+     "skill": "lesson"
+    },
+    0.77111
+   ]
+  ]
+ },
+ "outer_fold_5": {
+  "chosen": {
+   "skill": "format"
+  },
+  "inner_log_loss_on_new_wording": 0.66949,
+  "widenings": {},
+  "final_grid": {
+   "skill": [
+    "all",
+    "lesson",
+    "format"
+   ]
+  },
+  "settings_evaluated": 3,
+  "inner_losses": [
+   [
+    {
+     "skill": "format"
+    },
+    0.66949
+   ],
+   [
+    {
+     "skill": "all"
+    },
+    0.68099
+   ],
+   [
+    {
+     "skill": "lesson"
+    },
+    0.75839
+   ]
+  ]
+ }
+}

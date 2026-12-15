@@ -1,0 +1,223 @@
+{
+  "graded_first_attempts": 8196,
+  "learners": 714,
+  "delivered_exercises_left_out_by_reason": {
+    "categorization_category_ids_collide": 8,
+    "categorization_text_incomplete": 34,
+    "decision_tree_exercises": 1344,
+    "fill_in_the_blank_answer_not_among_options": 3,
+    "fill_in_the_blank_grade_ambiguous": 1,
+    "fill_in_the_blank_option_text_with_two_keys": 1,
+    "never_answered_or_only_skipped": 1345,
+    "not_a_graded_exercise": 18286,
+    "sequencing_text_incomplete": 2
+  },
+  "groups": {
+    "development": {
+      "learners": 571,
+      "activities": 6725,
+      "learners_by_activity_count": {
+        "1": 85,
+        "2-4": 147,
+        "5-10": 113,
+        "11+": 226
+      },
+      "learners_by_account_class": {
+        "education_account": 15,
+        "organisation_account": 163,
+        "public": 262,
+        "research_participant": 131
+      }
+    },
+    "test": {
+      "learners": 143,
+      "activities": 1471,
+      "learners_by_activity_count": {
+        "1": 21,
+        "2-4": 37,
+        "5-10": 28,
+        "11+": 57
+      },
+      "learners_by_account_class": {
+        "education_account": 3,
+        "organisation_account": 41,
+        "public": 69,
+        "research_participant": 30
+      }
+    }
+  },
+  "schole_evaluation_group": {
+    "learners": 111,
+    "in_development": 111,
+    "completing_learners": 32,
+    "completing_learners_by_account_class": {
+      "research_participant": 32
+    }
+  },
+  "lesson_plays": {
+    "plays": 14964,
+    "screens": 14540,
+    "learners": 707,
+    "plays_by_kind": {
+      "diagram": 1363,
+      "image": 814,
+      "text": 10245,
+      "video": 2542
+    }
+  },
+  "rows_whose_history_differs_from_all_earlier_submissions": 10,
+  "development_folds": {
+    "1": {
+      "learners": 115,
+      "activities": 1210
+    },
+    "2": {
+      "learners": 114,
+      "activities": 1473
+    },
+    "3": {
+      "learners": 114,
+      "activities": 1203
+    },
+    "4": {
+      "learners": 114,
+      "activities": 1472
+    },
+    "5": {
+      "learners": 114,
+      "activities": 1367
+    }
+  },
+  "new_wording_by_split": {
+    "outer_fold_1": {
+      "scored_activities": 1210,
+      "new_wording": 868,
+      "share": 0.7174
+    },
+    "outer_fold_1_inner_fold_2": {
+      "scored_activities": 1473,
+      "new_wording": 1242,
+      "share": 0.8432
+    },
+    "outer_fold_1_inner_fold_3": {
+      "scored_activities": 1203,
+      "new_wording": 932,
+      "share": 0.7747
+    },
+    "outer_fold_1_inner_fold_4": {
+      "scored_activities": 1472,
+      "new_wording": 1230,
+      "share": 0.8356
+    },
+    "outer_fold_1_inner_fold_5": {
+      "scored_activities": 1367,
+      "new_wording": 1161,
+      "share": 0.8493
+    },
+    "outer_fold_2": {
+      "scored_activities": 1473,
+      "new_wording": 1239,
+      "share": 0.8411
+    },
+    "outer_fold_2_inner_fold_1": {
+      "scored_activities": 1210,
+      "new_wording": 872,
+      "share": 0.7207
+    },
+    "outer_fold_2_inner_fold_3": {
+      "scored_activities": 1203,
+      "new_wording": 932,
+      "share": 0.7747
+    },
+    "outer_fold_2_inner_fold_4": {
+      "scored_activities": 1472,
+      "new_wording": 1231,
+      "share": 0.8363
+    },
+    "outer_fold_2_inner_fold_5": {
+      "scored_activities": 1367,
+      "new_wording": 1161,
+      "share": 0.8493
+    },
+    "outer_fold_3": {
+      "scored_activities": 1203,
+      "new_wording": 932,
+      "share": 0.7747
+    },
+    "outer_fold_3_inner_fold_1": {
+      "scored_activities": 1210,
+      "new_wording": 868,
+      "share": 0.7174
+    },
+    "outer_fold_3_inner_fold_2": {
+      "scored_activities": 1473,
+      "new_wording": 1239,
+      "share": 0.8411
+    },
+    "outer_fold_3_inner_fold_4": {
+      "scored_activities": 1472,
+      "new_wording": 1230,
+      "share": 0.8356
+    },
+    "outer_fold_3_inner_fold_5": {
+      "scored_activities": 1367,
+      "new_wording": 1161,
+      "share": 0.8493
+    },
+    "outer_fold_4": {
+      "scored_activities": 1472,
+      "new_wording": 1230,
+      "share": 0.8356
+    },
+    "outer_fold_4_inner_fold_1": {
+      "scored_activities": 1210,
+      "new_wording": 868,
+      "share": 0.7174
+    },
+    "outer_fold_4_inner_fold_2": {
+      "scored_activities": 1473,
+      "new_wording": 1240,
+      "share": 0.8418
+    },
+    "outer_fold_4_inner_fold_3": {
+      "scored_activities": 1203,
+      "new_wording": 932,
+      "share": 0.7747
+    },
+    "outer_fold_4_inner_fold_5": {
+      "scored_activities": 1367,
+      "new_wording": 1161,
+      "share": 0.8493
+    },
+    "outer_fold_5": {
+      "scored_activities": 1367,
+      "new_wording": 1161,
+      "share": 0.8493
+    },
+    "outer_fold_5_inner_fold_1": {
+      "scored_activities": 1210,
+      "new_wording": 868,
+      "share": 0.7174
+    },
+    "outer_fold_5_inner_fold_2": {
+      "scored_activities": 1473,
+      "new_wording": 1239,
+      "share": 0.8411
+    },
+    "outer_fold_5_inner_fold_3": {
+      "scored_activities": 1203,
+      "new_wording": 932,
+      "share": 0.7747
+    },
+    "outer_fold_5_inner_fold_4": {
+      "scored_activities": 1472,
+      "new_wording": 1230,
+      "share": 0.8356
+    },
+    "test": {
+      "scored_activities": 1471,
+      "new_wording": 1140,
+      "share": 0.775
+    }
+  }
+}

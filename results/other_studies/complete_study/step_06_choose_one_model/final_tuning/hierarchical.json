@@ -1,0 +1,3354 @@
+{
+ "all_development_folds": {
+  "chosen": {
+   "tau_ability": 0.562,
+   "tau_item": 1.0,
+   "text_components": 8,
+   "tau_text": 0.1,
+   "text_encoder": "e5",
+   "text_fields": "three_fields"
+  },
+  "inner_log_loss_on_new_wording": 0.65424,
+  "widenings": {
+   "tau_ability": 2,
+   "tau_item": 1,
+   "text_components": 1
+  },
+  "final_grid": {
+   "tau_ability": [
+    0.421,
+    0.562,
+    0.75,
+    1.0,
+    1.5
+   ],
+   "tau_item": [
+    0.667,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ],
+   "text_components": [
+    4,
+    8,
+    16,
+    32
+   ],
+   "tau_text": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "text_encoder": [
+    "e5"
+   ],
+   "text_fields": [
+    "three_fields"
+   ]
+  },
+  "settings_evaluated": 300,
+  "inner_losses": [
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65386
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6539
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65402
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65407
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65408
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65409
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65411
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65411
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65415
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65416
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65424
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65433
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65437
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65441
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65441
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65452
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65459
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65463
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65466
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65471
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65471
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6548
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65486
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.655
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65504
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65508
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65521
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65533
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65535
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65546
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6556
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6557
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6557
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65575
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65576
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65576
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65577
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6558
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6559
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65591
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65597
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65604
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65606
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65606
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65611
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65614
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65617
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65621
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65633
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65633
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65641
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65643
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65644
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65644
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65646
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65646
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65649
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65654
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65655
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65655
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65667
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65667
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65667
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65669
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65678
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65681
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65684
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65684
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65689
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65692
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65693
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65697
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65698
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65702
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65706
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65707
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65707
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65708
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6571
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65714
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65715
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65716
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65716
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65717
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6572
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65721
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65722
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65725
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65727
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65728
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6573
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65736
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65736
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65737
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65739
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65741
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65741
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65749
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65751
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65754
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65755
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65755
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65759
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65762
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6577
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65771
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65772
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65774
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65774
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65779
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65779
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65791
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65791
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65791
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65794
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.658
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65802
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65803
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65804
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65805
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6581
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65815
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65816
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65833
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65834
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6584
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65841
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65841
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65851
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65851
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65856
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65858
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65861
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65862
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65863
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65872
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65881
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65883
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65885
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65885
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6589
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65893
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65896
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65896
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65896
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65899
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.659
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65905
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65907
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65911
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65912
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65913
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65914
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65916
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65921
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65929
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65931
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65938
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65938
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65939
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65943
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65945
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65947
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65948
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65954
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65957
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65958
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65958
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65961
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65964
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65976
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6598
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65988
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6599
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65991
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65993
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65994
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.65998
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66001
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66003
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66009
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6601
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66012
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66013
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66017
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66032
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66033
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66035
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66041
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66047
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66047
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66047
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66051
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66051
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66052
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66063
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66066
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66068
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66068
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66073
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66081
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66084
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.661
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66102
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66111
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66119
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66124
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66125
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66129
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66138
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66143
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66144
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66147
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66151
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66169
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66183
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66198
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.662
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6621
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66222
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6623
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66234
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66242
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66246
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6626
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66277
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66281
+   ],
+   [
+    {
+     "tau_ability": 0.562,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66308
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66316
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66318
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66326
+   ],
+   [
+    {
+     "tau_ability": 0.75,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66353
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6639
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66396
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66435
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6646
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66475
+   ],
+   [
+    {
+     "tau_ability": 0.421,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66479
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66483
+   ],
+   [
+    {
+     "tau_ability": 1.0,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66704
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66787
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66794
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66819
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66823
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66831
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66844
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66854
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66874
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66875
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66898
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66902
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66922
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66927
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66938
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6695
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6698
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66981
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66991
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.66996
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67004
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67009
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67009
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6704
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67041
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67041
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67054
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67064
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67078
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6708
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67102
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67114
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67127
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67129
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67138
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67148
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67155
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67164
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6717
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67173
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67184
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67186
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67193
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.1,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6722
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6723
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67234
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67269
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67307
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.6734
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67344
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 16,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67357
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67365
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67398
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67418
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67435
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 0.667,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67489
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 1.5,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67507
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.2,
+     "text_components": 32,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67546
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 8,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67593
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 2.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67611
+   ],
+   [
+    {
+     "tau_ability": 1.5,
+     "tau_item": 3.0,
+     "tau_text": 0.05,
+     "text_components": 4,
+     "text_encoder": "e5",
+     "text_fields": "three_fields"
+    },
+    0.67847
+   ]
+  ]
+ }
+}

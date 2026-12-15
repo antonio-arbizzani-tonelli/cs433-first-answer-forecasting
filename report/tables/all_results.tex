@@ -1,0 +1,27 @@
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{5}{c}{Development (5 outer folds)} & \multicolumn{3}{c}{Test} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-9}
+Model & Newly worded & All & AUC & Difference & Folds & Newly worded & All & AUC \\
+\midrule
+Base rate & 0.691 & 0.693 & 0.500 &  &  & 0.691 & 0.694 & 0.500 \\
+Format rate & 0.673 & 0.658 & 0.602 &  &  & 0.660 & 0.649 & 0.612 \\
+BKT & 0.666 & 0.649 & 0.627 & $-0.006$ ($-0.016$, $+0.002$) & 4 & 0.649 & 0.633 & 0.655 \\
+Rasch & 0.679 & 0.651 & 0.582 & $+0.007$ ($-0.011$, $+0.021$) & 1 & 0.685 & 0.653 & 0.568 \\
+AFM & 0.659 & 0.641 & 0.641 & $-0.014$ ($-0.031$, $-0.002$) & 5 & 0.659 & 0.638 & 0.649 \\
+PFA & 0.664 & 0.648 & 0.630 & $-0.009$ ($-0.020$, $-0.001$) & 5 & 0.651 & 0.636 & 0.652 \\
+\midrule
+Logistic regression & 0.651 & 0.622 & 0.657 & $-0.021$ ($-0.035$, $-0.010$) & 5 & 0.639 & 0.603 & 0.680 \\
+DKT & 0.656 & 0.639 & 0.644 & $-0.016$ ($-0.027$, $-0.008$) & 5 & 0.652 & 0.636 & 0.650 \\
+Language model & 0.645 & 0.616 & 0.662 & $-0.027$ ($-0.042$, $-0.015$) & 5 & 0.648 & 0.614 & 0.667 \\
+\midrule
+\multicolumn{9}{l}{\emph{Primary comparisons: difference in log loss (Holm-adjusted $p$)}} \\
+ & \multicolumn{2}{c}{Newly worded} & \multicolumn{2}{c}{All} & & \multicolumn{2}{c}{Newly worded} & All \\
+Logistic $-$ format rate & \multicolumn{2}{c}{$-0.021$ ($<$0.01)} & \multicolumn{2}{c}{$-0.036$ ($<$0.01)} &  & \multicolumn{2}{c}{$-0.022$ (0.048)} & $-0.046$ ($<$0.01) \\
+DKT $-$ format rate & \multicolumn{2}{c}{$-0.016$ ($<$0.01)} & \multicolumn{2}{c}{$-0.020$ ($<$0.01)} &  & \multicolumn{2}{c}{$-0.008$ (0.475)} & $-0.013$ (0.045) \\
+Language model $-$ format rate & \multicolumn{2}{c}{$-0.027$ ($<$0.01)} & \multicolumn{2}{c}{$-0.042$ ($<$0.01)} &  & \multicolumn{2}{c}{$-0.013$ (0.475)} & $-0.035$ ($<$0.01) \\
+Logistic $-$ DKT & \multicolumn{2}{c}{$-0.005$ (0.183)} & \multicolumn{2}{c}{$-0.017$ ($<$0.01)} &  & \multicolumn{2}{c}{$-0.014$ (0.109)} & $-0.033$ ($<$0.01) \\
+Logistic $-$ language model & \multicolumn{2}{c}{$+0.006$ (0.183)} & \multicolumn{2}{c}{$+0.006$ (0.183)} &  & \multicolumn{2}{c}{$-0.009$ (0.475)} & $-0.011$ (0.333) \\
+DKT $-$ language model & \multicolumn{2}{c}{$+0.011$ (0.015)} & \multicolumn{2}{c}{$+0.022$ ($<$0.01)} &  & \multicolumn{2}{c}{$+0.005$ (0.538)} & $+0.022$ (0.048) \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,1002 @@
+{
+  "development": {
+    "learners": 571,
+    "activities": 6725,
+    "full_credit_share": 0.521,
+    "categorical_fields": {
+      "exercise_format": {
+        "categorization": {
+          "activities": 1254,
+          "full_credit_share": 0.34
+        },
+        "fill_in_the_blank": {
+          "activities": 1014,
+          "full_credit_share": 0.463
+        },
+        "matching": {
+          "activities": 1005,
+          "full_credit_share": 0.647
+        },
+        "multiple_choice": {
+          "activities": 963,
+          "full_credit_share": 0.755
+        },
+        "open_answer": {
+          "activities": 2113,
+          "full_credit_share": 0.502
+        },
+        "sequencing": {
+          "activities": 376,
+          "full_credit_share": 0.452
+        }
+      },
+      "language": {
+        "de": {
+          "activities": 2,
+          "full_credit_share": 0.0
+        },
+        "en": {
+          "activities": 6340,
+          "full_credit_share": 0.519
+        },
+        "es": {
+          "activities": 273,
+          "full_credit_share": 0.564
+        },
+        "missing": {
+          "activities": 110,
+          "full_credit_share": 0.527
+        }
+      },
+      "lesson_class": {
+        "personal_generated": {
+          "activities": 197,
+          "full_credit_share": 0.503
+        },
+        "public_catalogue": {
+          "activities": 3727,
+          "full_credit_share": 0.554
+        },
+        "public_sample": {
+          "activities": 786,
+          "full_credit_share": 0.534
+        },
+        "research_study": {
+          "activities": 1806,
+          "full_credit_share": 0.447
+        },
+        "unknown": {
+          "activities": 110,
+          "full_credit_share": 0.527
+        },
+        "user_generated": {
+          "activities": 99,
+          "full_credit_share": 0.525
+        }
+      },
+      "topic_category": {
+        "AI Tools": {
+          "activities": 176,
+          "full_credit_share": 0.534
+        },
+        "Agentic AI": {
+          "activities": 1867,
+          "full_credit_share": 0.564
+        },
+        "Automation and Tools": {
+          "activities": 105,
+          "full_credit_share": 0.552
+        },
+        "Computer Vision": {
+          "activities": 3,
+          "full_credit_share": 0.333
+        },
+        "Critical Thinking": {
+          "activities": 39,
+          "full_credit_share": 0.59
+        },
+        "Cybersecurity": {
+          "activities": 12,
+          "full_credit_share": 0.083
+        },
+        "Data Science": {
+          "activities": 172,
+          "full_credit_share": 0.558
+        },
+        "Design & UX": {
+          "activities": 1,
+          "full_credit_share": 0.0
+        },
+        "Generative AI": {
+          "activities": 1738,
+          "full_credit_share": 0.551
+        },
+        "Knowledge Quest": {
+          "activities": 37,
+          "full_credit_share": 0.351
+        },
+        "Machine Learning": {
+          "activities": 55,
+          "full_credit_share": 0.345
+        },
+        "Multimodal AI": {
+          "activities": 63,
+          "full_credit_share": 0.397
+        },
+        "Personal Shopper Experience": {
+          "activities": 2,
+          "full_credit_share": 0.5
+        },
+        "Practice & Assessment": {
+          "activities": 160,
+          "full_credit_share": 0.537
+        },
+        "Responsible AI": {
+          "activities": 398,
+          "full_credit_share": 0.545
+        },
+        "Software Engineering": {
+          "activities": 2,
+          "full_credit_share": 1.0
+        },
+        "Study": {
+          "activities": 1785,
+          "full_credit_share": 0.447
+        },
+        "missing": {
+          "activities": 110,
+          "full_credit_share": 0.527
+        }
+      },
+      "account_class": {
+        "education_account": {
+          "activities": 81,
+          "full_credit_share": 0.556
+        },
+        "organisation_account": {
+          "activities": 1898,
+          "full_credit_share": 0.569
+        },
+        "public": {
+          "activities": 2939,
+          "full_credit_share": 0.534
+        },
+        "research_participant": {
+          "activities": 1807,
+          "full_credit_share": 0.447
+        }
+      }
+    },
+    "flags": {
+      "subsection_order_is_special": {
+        "true_activities": 24,
+        "true_share": 0.004,
+        "full_credit_share_when_true": 0.583
+      },
+      "is_remedial": {
+        "true_activities": 0,
+        "true_share": 0.0,
+        "full_credit_share_when_true": null
+      },
+      "added_after_start": {
+        "true_activities": 676,
+        "true_share": 0.101,
+        "full_credit_share_when_true": 0.54
+      },
+      "from_bank": {
+        "true_activities": 11,
+        "true_share": 0.002,
+        "full_credit_share_when_true": 1.0
+      },
+      "premade": {
+        "true_activities": 1310,
+        "true_share": 0.195,
+        "full_credit_share_when_true": 0.427
+      },
+      "lesson_missing": {
+        "true_activities": 110,
+        "true_share": 0.016,
+        "full_credit_share_when_true": 0.527
+      },
+      "language_missing": {
+        "true_activities": 110,
+        "true_share": 0.016,
+        "full_credit_share_when_true": 0.527
+      },
+      "subsection_position_missing": {
+        "true_activities": 172,
+        "true_share": 0.026,
+        "full_credit_share_when_true": 0.488
+      }
+    },
+    "missing_values": {
+      "lesson": 110,
+      "language": 110,
+      "topic_category": 110,
+      "subsection_position": 172
+    },
+    "lesson_language_and_topic_missing_on_the_same_activities": true,
+    "continuous_fields": {
+      "section_order": {
+        "percentile_0": 0.0,
+        "percentile_10": 0.0,
+        "percentile_25": 1.0,
+        "percentile_50": 1.0,
+        "percentile_75": 2.0,
+        "percentile_90": 2.0,
+        "percentile_100": 4.0
+      },
+      "earlier_answers": {
+        "percentile_0": 0.0,
+        "percentile_10": 1.0,
+        "percentile_25": 3.0,
+        "percentile_50": 9.0,
+        "percentile_75": 19.0,
+        "percentile_90": 47.0,
+        "percentile_100": 129.0
+      },
+      "characters": {
+        "percentile_0": 9.0,
+        "percentile_10": 182.0,
+        "percentile_25": 232.0,
+        "percentile_50": 348.0,
+        "percentile_75": 500.0,
+        "percentile_90": 671.6,
+        "percentile_100": 1569.0
+      },
+      "words": {
+        "percentile_0": 2.0,
+        "percentile_10": 27.0,
+        "percentile_25": 36.0,
+        "percentile_50": 54.0,
+        "percentile_75": 80.0,
+        "percentile_90": 108.0,
+        "percentile_100": 277.0
+      },
+      "options_or_items": {
+        "percentile_0": 0.0,
+        "percentile_10": 0.0,
+        "percentile_25": 0.0,
+        "percentile_50": 4.0,
+        "percentile_75": 6.0,
+        "percentile_90": 9.0,
+        "percentile_100": 24.0
+      }
+    },
+    "full_credit_by_earlier_answers": {
+      "0": {
+        "activities": 571,
+        "full_credit_share": 0.445
+      },
+      "1": {
+        "activities": 486,
+        "full_credit_share": 0.504
+      },
+      "2": {
+        "activities": 421,
+        "full_credit_share": 0.534
+      },
+      "3-4": {
+        "activities": 717,
+        "full_credit_share": 0.517
+      },
+      "5-9": {
+        "activities": 1396,
+        "full_credit_share": 0.519
+      },
+      "10-19": {
+        "activities": 1476,
+        "full_credit_share": 0.5
+      },
+      "20-49": {
+        "activities": 1039,
+        "full_credit_share": 0.557
+      },
+      "50+": {
+        "activities": 619,
+        "full_credit_share": 0.591
+      }
+    },
+    "full_credit_by_earlier_answers_interval_95_learner_bootstrap": {
+      "0": [
+        0.405,
+        0.487
+      ],
+      "1": [
+        0.46,
+        0.548
+      ],
+      "2": [
+        0.487,
+        0.58
+      ],
+      "3-4": [
+        0.481,
+        0.556
+      ],
+      "5-9": [
+        0.488,
+        0.55
+      ],
+      "10-19": [
+        0.467,
+        0.535
+      ],
+      "20-49": [
+        0.505,
+        0.608
+      ],
+      "50+": [
+        0.505,
+        0.682
+      ]
+    },
+    "by_earlier_answers": {
+      "all_learners": {
+        "learners": 571,
+        "activities": 6725,
+        "full_credit": {
+          "0": {
+            "activities": 571,
+            "full_credit_share": 0.445
+          },
+          "1": {
+            "activities": 486,
+            "full_credit_share": 0.504
+          },
+          "2": {
+            "activities": 421,
+            "full_credit_share": 0.534
+          },
+          "3-4": {
+            "activities": 717,
+            "full_credit_share": 0.517
+          },
+          "5-9": {
+            "activities": 1396,
+            "full_credit_share": 0.519
+          },
+          "10-19": {
+            "activities": 1476,
+            "full_credit_share": 0.5
+          },
+          "20-49": {
+            "activities": 1039,
+            "full_credit_share": 0.557
+          },
+          "50+": {
+            "activities": 619,
+            "full_credit_share": 0.591
+          }
+        },
+        "interval_95_learner_bootstrap": {
+          "0": [
+            0.405,
+            0.487
+          ],
+          "1": [
+            0.46,
+            0.548
+          ],
+          "2": [
+            0.487,
+            0.58
+          ],
+          "3-4": [
+            0.481,
+            0.556
+          ],
+          "5-9": [
+            0.488,
+            0.55
+          ],
+          "10-19": [
+            0.467,
+            0.535
+          ],
+          "20-49": [
+            0.505,
+            0.608
+          ],
+          "50+": [
+            0.505,
+            0.682
+          ]
+        },
+        "above_format_share": {
+          "0": -0.082,
+          "1": -0.008,
+          "2": 0.01,
+          "3-4": 0.007,
+          "5-9": -0.014,
+          "10-19": -0.025,
+          "20-49": 0.042,
+          "50+": 0.086
+        }
+      },
+      "same_learners_in_every_group": {
+        "rule": "learners with 20 or more activities, their first 20 answers",
+        "learners": 71,
+        "activities": 1420,
+        "full_credit": {
+          "0": {
+            "activities": 71,
+            "full_credit_share": 0.563
+          },
+          "1": {
+            "activities": 71,
+            "full_credit_share": 0.479
+          },
+          "2": {
+            "activities": 71,
+            "full_credit_share": 0.549
+          },
+          "3-4": {
+            "activities": 143,
+            "full_credit_share": 0.531
+          },
+          "5-9": {
+            "activities": 356,
+            "full_credit_share": 0.539
+          },
+          "10-19": {
+            "activities": 708,
+            "full_credit_share": 0.547
+          }
+        },
+        "interval_95_learner_bootstrap": {
+          "0": [
+            0.451,
+            0.676
+          ],
+          "1": [
+            0.366,
+            0.592
+          ],
+          "2": [
+            0.437,
+            0.662
+          ],
+          "3-4": [
+            0.444,
+            0.616
+          ],
+          "5-9": [
+            0.475,
+            0.603
+          ],
+          "10-19": [
+            0.497,
+            0.599
+          ]
+        },
+        "above_format_share": {
+          "0": 0.055,
+          "1": -0.042,
+          "2": 0.014,
+          "3-4": 0.021,
+          "5-9": 0.027,
+          "10-19": 0.031
+        }
+      }
+    },
+    "words_by_format": {
+      "categorization": {
+        "percentile_0": 44.0,
+        "percentile_10": 74.0,
+        "percentile_25": 84.0,
+        "percentile_50": 94.0,
+        "percentile_75": 107.0,
+        "percentile_90": 124.0,
+        "percentile_100": 219.0
+      },
+      "fill_in_the_blank": {
+        "percentile_0": 14.0,
+        "percentile_10": 21.0,
+        "percentile_25": 24.0,
+        "percentile_50": 29.0,
+        "percentile_75": 38.0,
+        "percentile_90": 68.0,
+        "percentile_100": 268.0
+      },
+      "matching": {
+        "percentile_0": 31.0,
+        "percentile_10": 51.0,
+        "percentile_25": 57.0,
+        "percentile_50": 64.0,
+        "percentile_75": 80.0,
+        "percentile_90": 132.0,
+        "percentile_100": 204.0
+      },
+      "multiple_choice": {
+        "percentile_0": 14.0,
+        "percentile_10": 33.0,
+        "percentile_25": 49.0,
+        "percentile_50": 67.0,
+        "percentile_75": 81.0,
+        "percentile_90": 145.0,
+        "percentile_100": 277.0
+      },
+      "open_answer": {
+        "percentile_0": 2.0,
+        "percentile_10": 27.2,
+        "percentile_25": 32.0,
+        "percentile_50": 38.0,
+        "percentile_75": 45.0,
+        "percentile_90": 53.0,
+        "percentile_100": 130.0
+      },
+      "sequencing": {
+        "percentile_0": 31.0,
+        "percentile_10": 48.0,
+        "percentile_25": 55.0,
+        "percentile_50": 64.0,
+        "percentile_75": 76.0,
+        "percentile_90": 83.0,
+        "percentile_100": 132.0
+      }
+    },
+    "learner_differences": {
+      "activities_per_learner": {
+        "percentile_0": 1.0,
+        "percentile_10": 1.0,
+        "percentile_25": 2.0,
+        "percentile_50": 7.0,
+        "percentile_75": 15.0,
+        "percentile_90": 21.0,
+        "percentile_100": 130.0
+      },
+      "share_of_activities_from_top_10_percent_of_learners": 0.415,
+      "learners_with_5_or_more_activities": 339,
+      "their_full_credit_share": {
+        "percentile_0": 0.0,
+        "percentile_10": 0.235,
+        "percentile_25": 0.394,
+        "percentile_50": 0.526,
+        "percentile_75": 0.667,
+        "percentile_90": 0.75,
+        "percentile_100": 1.0
+      },
+      "spread_of_their_full_credit_share": 0.196,
+      "spread_expected_if_learners_were_alike_given_their_formats": 0.144
+    },
+    "exercises": {
+      "distinct_exercises": 5479,
+      "activities_per_exercise": {
+        "percentile_0": 1.0,
+        "percentile_10": 1.0,
+        "percentile_25": 1.0,
+        "percentile_50": 1.0,
+        "percentile_75": 1.0,
+        "percentile_90": 1.0,
+        "percentile_100": 50.0
+      },
+      "activities_by_times_their_exercise_is_shown": {
+        "once": 5436,
+        "2-4 times": 13,
+        "5-19 times": 192,
+        "20 times or more": 1084
+      }
+    },
+    "full_credit_by_group": {
+      "account_class": {
+        "full_credit": {
+          "education_account": {
+            "activities": 81,
+            "full_credit_share": 0.556
+          },
+          "organisation_account": {
+            "activities": 1898,
+            "full_credit_share": 0.569
+          },
+          "public": {
+            "activities": 2939,
+            "full_credit_share": 0.534
+          },
+          "research_participant": {
+            "activities": 1807,
+            "full_credit_share": 0.447
+          }
+        },
+        "interval_95_learner_bootstrap": {
+          "education_account": [
+            0.286,
+            0.63
+          ],
+          "organisation_account": [
+            0.529,
+            0.602
+          ],
+          "public": [
+            0.5,
+            0.572
+          ],
+          "research_participant": [
+            0.411,
+            0.482
+          ]
+        }
+      },
+      "language": {
+        "full_credit": {
+          "de": {
+            "activities": 2,
+            "full_credit_share": 0.0
+          },
+          "en": {
+            "activities": 6340,
+            "full_credit_share": 0.519
+          },
+          "es": {
+            "activities": 273,
+            "full_credit_share": 0.564
+          },
+          "missing": {
+            "activities": 110,
+            "full_credit_share": 0.527
+          }
+        },
+        "interval_95_learner_bootstrap": {
+          "de": [
+            0.0,
+            0.0
+          ],
+          "en": [
+            0.495,
+            0.543
+          ],
+          "es": [
+            0.442,
+            0.676
+          ],
+          "missing": [
+            0.383,
+            0.622
+          ]
+        }
+      }
+    },
+    "partial_credit_by_format": {
+      "categorization": {
+        "no_part_right": 0.024,
+        "some_parts_right": 0.636,
+        "full_credit": 0.34
+      },
+      "fill_in_the_blank": {
+        "no_part_right": 0.054,
+        "some_parts_right": 0.483,
+        "full_credit": 0.463
+      },
+      "matching": {
+        "no_part_right": 0.078,
+        "some_parts_right": 0.276,
+        "full_credit": 0.647
+      },
+      "multiple_choice": {
+        "no_part_right": 0.245,
+        "some_parts_right": 0.0,
+        "full_credit": 0.755
+      },
+      "open_answer": {
+        "no_part_right": 0.498,
+        "some_parts_right": 0.0,
+        "full_credit": 0.502
+      },
+      "sequencing": {
+        "no_part_right": 0.064,
+        "some_parts_right": 0.484,
+        "full_credit": 0.452
+      }
+    },
+    "full_credit_by_exercise_kind": {
+      "full_credit": {
+        "choose_one_answer": {
+          "activities": 981,
+          "full_credit_share": 0.752
+        },
+        "several_parts": {
+          "activities": 3631,
+          "full_credit_share": 0.469
+        },
+        "write_the_answer": {
+          "activities": 2113,
+          "full_credit_share": 0.502
+        }
+      },
+      "interval_95_learner_bootstrap": {
+        "choose_one_answer": [
+          0.722,
+          0.781
+        ],
+        "several_parts": [
+          0.441,
+          0.499
+        ],
+        "write_the_answer": [
+          0.467,
+          0.536
+        ]
+      }
+    },
+    "text_difficulty_within_format": {
+      "words": {
+        "categorization": [
+          {
+            "median_value": 78.0,
+            "answers": 432,
+            "full_credit_share": 0.442,
+            "interval_95": [
+              0.391,
+              0.492
+            ]
+          },
+          {
+            "median_value": 94.0,
+            "answers": 407,
+            "full_credit_share": 0.258,
+            "interval_95": [
+              0.208,
+              0.312
+            ]
+          },
+          {
+            "median_value": 117.0,
+            "answers": 415,
+            "full_credit_share": 0.313,
+            "interval_95": [
+              0.258,
+              0.368
+            ]
+          }
+        ],
+        "fill_in_the_blank": [
+          {
+            "median_value": 23.0,
+            "answers": 381,
+            "full_credit_share": 0.52,
+            "interval_95": [
+              0.466,
+              0.571
+            ]
+          },
+          {
+            "median_value": 30.0,
+            "answers": 320,
+            "full_credit_share": 0.472,
+            "interval_95": [
+              0.407,
+              0.531
+            ]
+          },
+          {
+            "median_value": 50.0,
+            "answers": 313,
+            "full_credit_share": 0.383,
+            "interval_95": [
+              0.323,
+              0.444
+            ]
+          }
+        ],
+        "matching": [
+          {
+            "median_value": 55.0,
+            "answers": 371,
+            "full_credit_share": 0.687,
+            "interval_95": [
+              0.64,
+              0.731
+            ]
+          },
+          {
+            "median_value": 65.0,
+            "answers": 317,
+            "full_credit_share": 0.653,
+            "interval_95": [
+              0.592,
+              0.712
+            ]
+          },
+          {
+            "median_value": 131.0,
+            "answers": 317,
+            "full_credit_share": 0.593,
+            "interval_95": [
+              0.537,
+              0.649
+            ]
+          }
+        ],
+        "multiple_choice": [
+          {
+            "median_value": 41.0,
+            "answers": 341,
+            "full_credit_share": 0.745,
+            "interval_95": [
+              0.698,
+              0.79
+            ]
+          },
+          {
+            "median_value": 70.0,
+            "answers": 323,
+            "full_credit_share": 0.755,
+            "interval_95": [
+              0.706,
+              0.799
+            ]
+          },
+          {
+            "median_value": 94.0,
+            "answers": 299,
+            "full_credit_share": 0.766,
+            "interval_95": [
+              0.716,
+              0.815
+            ]
+          }
+        ],
+        "open_answer": [
+          {
+            "median_value": 30.0,
+            "answers": 754,
+            "full_credit_share": 0.503,
+            "interval_95": [
+              0.451,
+              0.551
+            ]
+          },
+          {
+            "median_value": 38.0,
+            "answers": 668,
+            "full_credit_share": 0.496,
+            "interval_95": [
+              0.45,
+              0.54
+            ]
+          },
+          {
+            "median_value": 49.0,
+            "answers": 691,
+            "full_credit_share": 0.507,
+            "interval_95": [
+              0.458,
+              0.551
+            ]
+          }
+        ],
+        "sequencing": [
+          {
+            "median_value": 52.0,
+            "answers": 130,
+            "full_credit_share": 0.446,
+            "interval_95": [
+              0.353,
+              0.54
+            ]
+          },
+          {
+            "median_value": 64.0,
+            "answers": 130,
+            "full_credit_share": 0.462,
+            "interval_95": [
+              0.364,
+              0.557
+            ]
+          },
+          {
+            "median_value": 83.0,
+            "answers": 116,
+            "full_credit_share": 0.448,
+            "interval_95": [
+              0.357,
+              0.542
+            ]
+          }
+        ]
+      },
+      "option_overlap": {
+        "fill_in_the_blank": [
+          {
+            "median_value": 0.0,
+            "answers": 1014,
+            "full_credit_share": 0.463,
+            "interval_95": [
+              0.422,
+              0.503
+            ]
+          }
+        ],
+        "multiple_choice": [
+          {
+            "median_value": 0.118,
+            "answers": 324,
+            "full_credit_share": 0.769,
+            "interval_95": [
+              0.721,
+              0.816
+            ]
+          },
+          {
+            "median_value": 0.211,
+            "answers": 342,
+            "full_credit_share": 0.722,
+            "interval_95": [
+              0.673,
+              0.77
+            ]
+          },
+          {
+            "median_value": 0.429,
+            "answers": 297,
+            "full_credit_share": 0.778,
+            "interval_95": [
+              0.729,
+              0.821
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "test_size_only": {
+    "learners": 143,
+    "activities": 1471
+  },
+  "new_wording_by_outer_fold": {
+    "outer_fold_1": {
+      "activities": 1210,
+      "new_wording_share": 0.717,
+      "full_credit_new_wording": 0.536,
+      "full_credit_near_matches": 0.444,
+      "near_matches_shown_identically_to_a_fitting_learner": 0.994
+    },
+    "outer_fold_2": {
+      "activities": 1473,
+      "new_wording_share": 0.841,
+      "full_credit_new_wording": 0.576,
+      "full_credit_near_matches": 0.462,
+      "near_matches_shown_identically_to_a_fitting_learner": 0.979
+    },
+    "outer_fold_3": {
+      "activities": 1203,
+      "new_wording_share": 0.775,
+      "full_credit_new_wording": 0.512,
+      "full_credit_near_matches": 0.406,
+      "near_matches_shown_identically_to_a_fitting_learner": 1.0
+    },
+    "outer_fold_4": {
+      "activities": 1472,
+      "new_wording_share": 0.836,
+      "full_credit_new_wording": 0.533,
+      "full_credit_near_matches": 0.405,
+      "near_matches_shown_identically_to_a_fitting_learner": 0.996
+    },
+    "outer_fold_5": {
+      "activities": 1367,
+      "new_wording_share": 0.849,
+      "full_credit_new_wording": 0.552,
+      "full_credit_near_matches": 0.398,
+      "near_matches_shown_identically_to_a_fitting_learner": 1.0
+    }
+  },
+  "highest_similarity_of_scored_rows": {
+    "scored_rows_of_the_5_outer_splits": 6725,
+    "percentile_0": 0.148,
+    "percentile_10": 0.321,
+    "percentile_25": 0.383,
+    "percentile_50": 0.481,
+    "percentile_75": 0.675,
+    "percentile_90": 1.0,
+    "percentile_100": 1.0,
+    "share_below_threshold": {
+      "0.8": 0.796,
+      "0.85": 0.804,
+      "0.9": 0.807,
+      "0.93": 0.807,
+      "0.95": 0.808,
+      "0.97": 0.808,
+      "0.99": 0.808
+    }
+  }
+}

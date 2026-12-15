@@ -1,0 +1,51 @@
+{
+ "all_development_folds": {
+  "chosen": {
+   "context_tokens": 2048,
+   "learning_rate": 0.0002
+  },
+  "inner_log_loss_on_new_wording": 0.64515,
+  "widenings": {},
+  "final_grid": {
+   "context_tokens": [
+    512,
+    2048
+   ],
+   "learning_rate": [
+    0.0002,
+    0.0001
+   ]
+  },
+  "settings_evaluated": 4,
+  "inner_losses": [
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0002
+    },
+    0.64515
+   ],
+   [
+    {
+     "context_tokens": 2048,
+     "learning_rate": 0.0001
+    },
+    0.6497
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0002
+    },
+    0.65517
+   ],
+   [
+    {
+     "context_tokens": 512,
+     "learning_rate": 0.0001
+    },
+    0.66068
+   ]
+  ]
+ }
+}

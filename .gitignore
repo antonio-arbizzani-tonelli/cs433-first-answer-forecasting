@@ -1,0 +1,19 @@
+# The data folder holds learner-level files: it stays out of Git (docs/DATA.md, section 8).
+/data/
+/replay/
+/first_answers_data.zip
+
+# Python and editor files
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
