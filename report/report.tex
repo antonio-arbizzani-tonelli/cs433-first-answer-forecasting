@@ -42,7 +42,7 @@ An AI tutor generates the exercises it shows to each learner and needs to estima
 
 Schol\'e runs an AI tutor that teaches short online lessons and generates the exercises it shows to each learner. Before showing an exercise, the tutor needs to estimate \emph{the probability that this learner's first answer earns full credit}. With it, the tutor can offer help before a likely failure or pick an exercise of suitable difficulty.
 
-Learner models usually learn how hard an exercise is from earlier answers to that same exercise~\cite{corbett1994,rasch1960}. Here this is rarely possible: about 80\% of the answers are to an exercise with no near-identical wording in the training data, which we call \emph{newly worded}. For these, a forecast can use only the learner's past answers, the kind of exercise (format, topic, length) and its text. This makes the problem a natural test for language models, which can read the exercise and the history together, and which recent work fine-tunes for learner modeling~\cite{neshaei2024,lee2024lkt}.
+Learner models usually learn how hard an exercise is from earlier answers to that same exercise~\cite{corbett1994,rasch1960}. About 80\% of answers are to \emph{newly worded} exercises with no near-identical match in training or among exercises the same learner answered earlier. For these, a forecast can use only the learner's past answers, the kind of exercise (format, topic, length) and its text. This makes the problem a natural test for language models, which can read the exercise and the history together, and which recent work fine-tunes for learner modeling~\cite{neshaei2024,lee2024lkt}.
 
 The tutor needs a forecast for every exercise. On the one in five that others have already answered in almost the same words, any model can simply learn how they did; on the newly worded ones it cannot, and this is the hard case. We therefore compare and choose models on newly worded exercises, and check that the chosen model is not worse on all exercises.
 
@@ -169,16 +169,16 @@ Answer:}}
 
 We add blocks sequentially to logistic regression at a fixed penalty (Fig.~\ref{fig:inputs}). Learner history is the strongest single block (gaining about 0.023 over the base rate when added first), and still lowers log loss by 0.021 even when added last. Adding exercise structure to history gains a further 0.015. Text embeddings alone beat the overall success rate by 0.012, but adding them to history and structure leaves log loss unchanged (0.000). Retrieving answers to similar exercises adds a modest 0.004 gain.
 
-\subsection{No model clearly beats logistic regression}
-
-On development, all three models reliably beat the format rate on newly worded exercises in each of the 5 folds (Table~\ref{tab:results}). Logistic regression gains 0.021 (about 3\% of the baseline's log loss), DKT 0.016 and the language model 0.027. While the language model outperforms DKT (Holm-adjusted $p = 0.015$), its 0.006 edge over logistic regression is not statistically significant ($p = 0.18$) and holds in only 3 of 5 folds (full intervals in Appendix~\ref{app:results}).
-
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.85\columnwidth]{figures/what_each_input_adds.png}
 \caption{Gain as each block is added to those above it (logistic regression, newly worded exercises, development). Green: clear gain; red: clear loss; grey: unclear.}
 \label{fig:inputs}
 \end{figure}
+
+\subsection{No model clearly beats logistic regression}
+
+On development, all three models reliably beat the format rate on newly worded exercises in each of the 5 folds (Table~\ref{tab:results}). Logistic regression gains 0.021 (about 3\% of the baseline's log loss), DKT 0.016 and the language model 0.027. While the language model outperforms DKT (Holm-adjusted $p = 0.015$), its 0.006 edge over logistic regression is not statistically significant ($p = 0.18$) and holds in only 3 of 5 folds (full intervals in Appendix~\ref{app:results}).
 
 \begin{table}[H]
 \centering
@@ -203,17 +203,16 @@ On the 143 test learners (Fig.~\ref{fig:main}, open squares), logistic regressio
 
 The gain comes from learners with a history (Fig.~\ref{fig:history}). On a learner's first three answers, no model clearly beats the format rate. The gain then grows with the number of earlier answers, to about 0.055 for logistic regression and the language model after 50 or more. The language model chooses the longer prompt in every fold, yet on long histories it gains no more than logistic regression.
 
-
-\subsection{What changes when the exercise text is shuffled?}
-
-To test whether models use the text paired with each exercise, we shuffle exercise texts on development. Log loss rises by 0.030 for the language model and by 0.005 for logistic regression. The shuffle also breaks cues such as the link between length and format (Fig.~\ref{fig:length}) and changes which past answers retrieval brings back. The increase therefore measures sensitivity to the original text pairing as a whole.
-
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.72\columnwidth]{figures/gain_by_history.png}
 \caption{Gain over the format rate by the learner's number of earlier answers (newly worded exercises, development).}
 \label{fig:history}
 \end{figure}
+
+\subsection{What changes when the exercise text is shuffled?}
+
+To test whether models use the text paired with each exercise, we shuffle exercise texts on development. Log loss rises by 0.030 for the language model and by 0.005 for logistic regression. The shuffle also breaks cues such as the link between length and format (Fig.~\ref{fig:length}) and changes which past answers retrieval brings back. The increase therefore measures sensitivity to the original text pairing as a whole.
 
 \begin{figure}[H]
 \centering
