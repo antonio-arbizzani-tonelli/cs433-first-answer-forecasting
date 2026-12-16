@@ -40,19 +40,19 @@ An AI tutor generates the exercises it shows to each learner and needs to estima
 \section{Introduction}
 \label{sec:introduction}
 
-Schol\'e runs an AI tutor that teaches short online lessons and generates the exercises it shows to each learner. Before showing an exercise, the tutor needs to estimate \emph{the probability that this learner's first answer earns full credit}. With it, the tutor can offer help before a likely failure or pick an exercise of suitable difficulty.
+Schol\'e runs an AI tutor that teaches short online lessons and generates the exercises it shows to each learner. Before showing an exercise, the tutor would like one number: \emph{the probability that this learner's first answer earns full credit}. With it, the tutor can offer help before a likely failure or pick an exercise of suitable difficulty.
 
-Learner models usually learn how hard an exercise is from earlier answers to that same exercise~\cite{corbett1994,rasch1960}. Here this is rarely possible: about 80\% of the answers are to an exercise with no near-identical wording in the training data, which we call \emph{newly worded}. For these, a forecast can use only the learner's past answers, the kind of exercise (format, topic, length) and its text. This makes the problem a natural test for language models, which can read the exercise and the history together, and which recent work fine-tunes for learner modeling~\cite{neshaei2024,lee2024lkt}.
+Learner models usually learn how hard an exercise is from earlier answers to that same exercise~\cite{corbett1994,rasch1960}. Here this is rarely possible: about 80\% of the answers are to an exercise whose text no learner in the training data has seen, which we call \emph{newly worded}. For these, a forecast can use only the learner's past answers, the kind of exercise (format, topic, length) and its text. This makes the problem a natural test for language models, which can read the exercise and the history together, and which recent work fine-tunes for learner modeling~\cite{neshaei2024,lee2024lkt}.
 
 The tutor needs a forecast for every exercise. On the one in five that others have already answered in almost the same words, any model can simply learn how they did; on the newly worded ones it cannot, and this is the hard case. We therefore compare and choose models on newly worded exercises, and check that the chosen model is not worse on all exercises.
 
-We compare three model families: a regularized logistic regression on a few summaries of the learner and the exercise, a neural sequence model (DKT), and a fine-tuned 35-billion-parameter language model. All are tuned by nested cross-validation over learners, chosen by a rule fixed in advance, and scored once on held-out learners. Specifically, we ask whether fine-tuning a large language model pays off on a dataset of this size, which inputs carry the predictive signal, and whether the resulting forecasts are reliable on unseen learners. Our main findings are:
+We compare three kinds of model: a regularized logistic regression on a few summaries of the learner and the exercise, a neural sequence model (DKT), and a fine-tuned 35-billion-parameter language model. All are tuned by nested cross-validation over learners, chosen by a rule fixed in advance, and scored once on held-out learners. We find:
 \begin{itemize}
 \item \textbf{A simple model is enough.} The fine-tuned language model brings no reliable gain over logistic regression, despite requiring hours of GPU time per fit.
 \item \textbf{Only the simple model holds on new learners.} On held-out learners' newly worded exercises, only logistic regression reliably beats the format-rate baseline, while remaining well calibrated across most learner groups.
 \item \textbf{Learner history drives predictability.} Once past performance and basic exercise structure are included, text embeddings add nothing measurable, while similarity-based retrieval from other learners provides only a modest gain.
 \end{itemize}
-Code and results: \url{https://github.com/schole-ai/knowledge-tracing/tree/submission/cs433-first-answers}.
+Code and results: \url{https://github.com/antonio-arbizzani-tonelli/cs433-first-answer-forecasting}.
 
 % ---------------------------------------------------------------------------
 \section{Related work}
@@ -94,7 +94,6 @@ Full credit & 52\% & not read \\
 We split by learner, since the tutor meets new learners and a learner's answers are not independent. 143 learners (20\%) form the test set, whose outcomes stayed unread until all models were fixed; the other 571 form 5 folds for development. An exercise is \emph{newly worded} if no exercise answered by a training learner, or earlier by the same learner, has a near-identical text: cosine similarity of at least 0.93 between their character $n$-gram counts, so a changed number still matches but a rephrasing does not. As repeated exercises are almost always word for word, any threshold from 0.80 to 0.99 gives 80--81\% newly worded answers.
 
 Two facts shape the problem. The format matters most among the exercise's fields: full credit goes from 75\% in multiple choice to 34\% in categorization (Fig.~\ref{fig:format}).
-Histories are short: the median learner has 7 answers, and 22\% of the answers come after at most two earlier ones (Fig.~\ref{fig:history_length}), where a forecast can say little about the learner.
 
 \begin{figure}[H]
 \centering
@@ -102,6 +101,8 @@ Histories are short: the median learner has 7 answers, and 22\% of the answers c
 \caption{Full credit by format (development).}
 \label{fig:format}
 \end{figure}
+
+Histories are short: the median learner has 7 answers, and 22\% of the answers come after at most two earlier ones (Fig.~\ref{fig:history_length}), where a forecast can say little about the learner.
 
 \begin{figure}[H]
 \centering
@@ -153,7 +154,9 @@ Answer:}}
 \section{Experimental setup}
 \label{sec:evaluation}
 
-\textit{Score and baseline.} The tutor uses the probability itself, so we score with log loss, a proper scoring rule~\cite{gneiting2007,pelanek2015} (a constant 50\% scores 0.693), and report AUC alongside it. The baseline to beat is the \emph{format rate}: the share of full credit of the exercise's format among the training answers. It is the best of the simple success rates (overall, per format, per learner, per exercise) on newly worded exercises, with a log loss of 0.673 on development. Throughout, a model's \emph{gain} is the format rate's log loss minus its own: higher is better.
+\textit{Score.} The tutor uses the probability itself, so we score with log loss, a proper scoring rule~\cite{gneiting2007,pelanek2015}, and report AUC alongside it. A constant forecast of 50\% scores 0.693.
+
+\textit{Baseline.} The forecast to beat is the \emph{format rate}: the share of full credit of the exercise's format among the training answers. It is the best of the simple success rates (overall, per format, per learner, per exercise) on newly worded exercises, with a log loss of 0.673 on development. Throughout, a model's \emph{gain} is the format rate's log loss minus its own: higher is better.
 
 \textit{Nested cross-validation.} Every model chooses its settings (inputs, penalty, size) on four inner splits of the training folds and is then scored on the held-out fold, so that no score is measured on the answers used to choose~\cite{varma2006,cawley2010}.
 
@@ -169,16 +172,16 @@ Answer:}}
 
 We add blocks sequentially to logistic regression at a fixed penalty (Fig.~\ref{fig:inputs}). Learner history is the strongest single block (gaining about 0.023 over the base rate when added first), and still lowers log loss by 0.021 even when added last. Adding exercise structure to history gains a further 0.015. Text embeddings alone beat the overall success rate by 0.012, but adding them to history and structure leaves log loss unchanged (0.000). Retrieving answers to similar exercises adds a modest 0.004 gain.
 
-\subsection{No model clearly beats logistic regression}
-
-On development, all three models reliably beat the format rate on newly worded exercises in each of the 5 folds (Table~\ref{tab:results}). Logistic regression gains 0.021 (about 3\% of the baseline's log loss), DKT 0.016 and the language model 0.027. While the language model outperforms DKT (Holm-adjusted $p = 0.015$), its 0.006 edge over logistic regression is not statistically significant ($p = 0.18$) and holds in only 3 of 5 folds (full intervals in Appendix~\ref{app:results}). On all exercises every gain is larger, as the models also learn from exercises others have seen.
-
 \begin{figure}[H]
 \centering
 \includegraphics[width=\columnwidth]{figures/what_each_input_adds.png}
 \caption{Gain as each block is added to those above it (logistic regression, newly worded exercises, development). Green: clear gain; red: clear loss; grey: unclear.}
 \label{fig:inputs}
 \end{figure}
+
+\subsection{No model clearly beats logistic regression}
+
+On development, all three models reliably beat the format rate on newly worded exercises in each of the 5 folds (Table~\ref{tab:results}). Logistic regression gains 0.021 (about 3\% of the baseline's log loss), DKT 0.016 and the language model 0.027. While the language model outperforms DKT (Holm-adjusted $p = 0.015$), its 0.006 edge over logistic regression is not statistically significant ($p = 0.18$) and holds in only 3 of 5 folds (full intervals in Appendix~\ref{app:results}). On all exercises every gain is larger, as the models also learn from exercises others have seen.
 
 \begin{table}[H]
 \centering
@@ -210,16 +213,20 @@ The gain comes from learners with a history (Fig.~\ref{fig:history}). On a learn
 \label{fig:history}
 \end{figure}
 
-\subsection{How the models use text}
+\subsection{What changes when the exercise text is shuffled?}
 
-On development, shuffling exercise texts raises log loss by 0.030 for the language model and 0.005 for logistic regression. Shuffling changes retrieval neighbours and disrupts cues such as length and format (Fig.~\ref{fig:length}), so it cannot isolate the contribution of meaning. Removing only the embedding block T lowers logistic regression's loss by 0.002. It still uses text through structure and retrieval. DKT never selects exercise features. Without fine-tuning, on the same prompts, the language model's log loss is 0.54 higher.
+To test whether models use the text paired with each exercise, we shuffle exercise texts on development. Log loss rises by 0.030 for the language model and by 0.005 for logistic regression. The shuffle also breaks cues such as the link between length and format (Fig.~\ref{fig:length}) and changes which past answers retrieval brings back. The increase therefore measures sensitivity to the original text pairing as a whole.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.85\columnwidth]{figures/length_by_format.png}
-\caption{Words in the exercise by format: median, middle half and 10th to 90th percentile (development).}
+\caption{Words per exercise by format on development. The plot shows the median, middle half and 10th to 90th percentiles.}
 \label{fig:length}
 \end{figure}
+
+To test one input at a time, we removed only the direct text embeddings from logistic regression, keeping the exercise's structure and retrieval of answers to similar exercises. Log loss fell by just 0.002, so performance was essentially unchanged. For DKT, tuning consistently selected configurations without exercise features.
+
+For the language model, we also tested the effect of fine-tuning while keeping the prompts fixed. Without fine-tuning, its log loss was 0.54 higher.
 
 \subsection{Logistic regression is the model to deploy}
 
@@ -235,6 +242,8 @@ Two further checks confirm this choice (Fig.~\ref{fig:calibration}). All three m
 \end{figure}
 
 % ---------------------------------------------------------------------------
+\enlargethispage{3\baselineskip}
+\begingroup\linespread{0.94}\selectfont
 \section{Discussion}
 \label{sec:discussion}
 
@@ -250,15 +259,18 @@ The language model was tuned on 4 settings with one seed, against about 140 for 
 \section{Conclusion}
 \label{sec:conclusion}
 
-For newly worded exercises, learner history contributes most, while text helps slightly through retrieval. The fine-tuned language model offers no clear gain over logistic regression, which alone reliably beats the format rate on held-out learners on newly worded exercises. We recommend deploying logistic regression from a learner's fourth answer onward, suggesting a fallback to the format rate on the first three answers, and calibration checks for open answers. Future work should test whether using these forecasts improves learning.
+We recommend regularized logistic regression as the starting point for forecasting first answers on Schol\'e. For learners with little history, the success rate for the exercise format remains a reasonable fallback.
+
+Two future studies could build on this work. The first would train both models on progressively larger cohorts and evaluate them on the same held-out learners to see whether, and at what training-set size, the language model reliably outperforms logistic regression. The second would use a randomized study to measure how much students' learning improves when the tutor uses the logistic forecasts to time hints or choose exercise difficulty.
 
 % ---------------------------------------------------------------------------
+\endgroup
 \clearpage
 \section*{Ethical risks}
 
-\textbf{The risk and how we evaluate it.} Forecasts may be less accurate for some learners, so that the tutor helps them too late or too often; learner models are known to carry such biases~\cite{baker2022,kizilcec2022}. Affected are the learners first, then the teachers and organizations relying on the tutor, and Schol\'e. Two groups are exposed: \emph{learners with little history}, on whose first three answers no model clearly beats the format rate, and \emph{account classes}, as research participants earn full credit less often (45\%) than organization accounts (57\%). Open answers are labeled by the tutor's language model, so a forecast also learns its grading errors. The severity is low to moderate, a mistimed hint or an exercise of the wrong difficulty, never a grade; the likelihood is high for new learners, whose first three answers are 22\% of the newly worded ones. We run a slicing analysis~\cite{gardner2019}: for the recommended model, on development and on the test, we report the log loss and calibration of every group (earlier answers, learner activity, account class, format, language), with group sizes. The criterion is calibration within each group, because the tutor uses the probability, not a threshold.
+The tutor can use a forecast to decide when to offer a hint or what difficulty to choose. If it overestimates a learner's chance of success, it may wait too long to help. If it underestimates that chance, it may interrupt practice too early or choose an exercise that is too easy. Learners are directly affected, while teachers, organizations and Schol\'e rely on the tutor to make these decisions appropriately~\cite{baker2022,kizilcec2022}. We judge the potential harm low to moderate for a single exercise, although repeated errors could affect learning. A learner's first three answers account for about 22\% of answers to newly worded exercises, so decisions with little learner history are common. Measuring how often a forecast leads to poorly timed help would require observing the tutor in use.
 
-\textbf{What we found and how we address it.} On development, logistic regression is calibrated in every group of at least 100 answers except matching exercises ($-0.029$), including new learners ($-0.003$) and research participants ($+0.004$). It overestimates by 0.161 the 85 learners who stopped after one answer; DKT, blind to account classes, overestimates research participants by 0.052. On the test, logistic regression is calibrated in every such group except open answers ($+0.071$), fill in the blank ($-0.064$) and learners with 2 to 4 answers in all ($+0.068$). Group intervals are unadjusted, so a few may exclude zero by chance; open answers should still be monitored. Two mitigations, indicators for 0, 1 and 2 earlier answers and a recalibration by group, judged by the rule, change the log loss by at most 0.001: what is left for new learners is a forecast right on average but uninformative. Learners are pseudonymous; besides the data archive, shared only under Schol\'e's NDA, only encrypted answers (to the GPU cluster) and exercise texts without learner data (to Azure OpenAI) left our computers.
+We used a slicing analysis~\cite{gardner2019} to compare mean forecasts with observed full-credit rates across groups. On the test, the two were close in most groups with at least 100 answers. Logistic regression overestimated success by 7.1 percentage points on open answers and by 6.8 points for learners who gave two to four answers in total. It underestimated success by 6.4 points on fill-in-the-blank exercises. The group intervals are unadjusted for multiple comparisons, so we treat these gaps as signals to check. We tested short-history indicators and group recalibration, but neither met our criterion for adoption. For the first three answers, we recommend starting with the format success rate, since the model offered little benefit from personalization at that stage. For open answers and fill-in-the-blank exercises, we would check calibration separately before relying on the forecasts to time hints.
 
 % ---------------------------------------------------------------------------
 
