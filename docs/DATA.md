@@ -113,8 +113,22 @@ The data stay out of Git: they are large and hold learner-level tables.
 - the large language model's runs: code, configurations, logs and encrypted parts, never their keys, so a reader cannot rerun the checks of their import, only read the forecasts it wrote.
 
 Under the delivery's terms, the archive is shared only with readers covered by Scholé's research NDA, who receive the archive or its address from the authors, through the storage that the NDA allows.
-- `python data_archive.py fetch <file or URL>` ([`data_archive.py`](../data_archive.py)) reads the copy or downloads it, checks its SHA-256 against [`data_archive.json`](../data_archive.json) and unpacks it into `data/`. When `data_archive.json` gives an address, `fetch` with no argument downloads from it.
-- `python data_archive.py make` builds it from `data/` and records its size and SHA-256; the same files always give the same bytes, so the checksum identifies the content.
+
+### Download from the restricted Google Drive folder
+
+1. Follow the folder link provided by the authors. Sign in to Google Drive with the same account that was granted access. If Drive asks you to request access, check the active account and contact the authors.
+2. In the folder, select `first_answers_data.zip` and choose **Download**. Download the file itself so Drive delivers the original ZIP.
+3. Keep the download in the approved local workspace. From the root of the code repository, run the commands below. Use the actual path to the ZIP and continue to the study commands once verification and extraction succeed.
+
+```console
+python data_archive.py fetch "path/to/first_answers_data.zip"
+python run_report_study.py
+python run_report_study.py 8
+```
+
+[`data_archive.py`](../data_archive.py) compares the ZIP's SHA-256 with [`data_archive.json`](../data_archive.json), then extracts the files into `data/`. The [reproduction guide](../README.md#reproduce) gives the environment setup, the supplementary study commands and the report build.
+
+The archive maintainer can run `python data_archive.py make` to rebuild it from `data/` and record its size and SHA-256. Identical inputs produce identical archive bytes.
 
 **Scholé's delivery** is an alternative for steps 1 to 3: copy the folder containing `prod/activities.jsonl` to `data/raw/schole_delivery/` and run `python run_report_study.py 1 2 3`. The later steps also need what only the archive holds: the Azure text vectors (`text_vectors/azure.npz`, step 4) and the language models' forecasts from their GPU runs (steps 5 to 8).
 

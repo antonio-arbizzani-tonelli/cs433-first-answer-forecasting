@@ -51,13 +51,13 @@ Everything except the language-model fits runs on a laptop CPU. The language mod
 
    On Windows, if `python` opens the Microsoft Store, use `py -3.13` instead (on Linux/macOS, `python3`).
 
-2. **Get the data.** The data archive (`first_answers_data.zip`, about 358 MB, 422 files) is shared only with readers covered by Scholé's research NDA, who receive the archive or its address from the authors; its content is in [Data, section 8](docs/DATA.md#8-get-the-data). Trained model checkpoints (logistic regression, DKT, and the language model's LoRA weights) are included in the archive under `data/trained_models/`, outside Git because they derive from learner data. Give `fetch` the file or the URL:
+2. **Get the data.** Open the restricted Google Drive folder supplied by the authors while signed in with the Google account that has been granted access under Scholé's research NDA. Download the file `first_answers_data.zip` (about 358 MB, 422 files) directly from the folder. From the repository root, pass the downloaded ZIP to `fetch`. [Data access and archive contents](docs/DATA.md#download-from-the-restricted-google-drive-folder)
 
    ```powershell
-   python data_archive.py fetch path/to/first_answers_data.zip
+   python data_archive.py fetch "path/to/first_answers_data.zip"
    ```
 
-   This checks its SHA-256 against [`data_archive.json`](data_archive.json) and unpacks it into `data/` (`raw/schole_delivery/`, `prepared/`, `text_vectors/`, `forecasts/`, `trained_models/`, `gpu_exchange/large_language_model_runs/`); nothing has to be moved by hand. When `data_archive.json` gives an address, `fetch` with no argument downloads from it. Without the archive, you can still read all committed tables and figures in `results/`, inspect the code, and recompile `report/report.pdf` with `latexmk`.
+   This checks the ZIP's SHA-256 against [`data_archive.json`](data_archive.json) and unpacks it into `data/`, including the prepared tables, published study forecasts and saved model checkpoints. Without the archive, you can still read the committed aggregate tables and figures in `results/`, inspect the code, and recompile `report/report.pdf` with `latexmk`.
 
 3. **Run** the report study, steps 1 to 7 (about ten minutes with the archive; timings per step in the [report study's README](report_study/README.md#run-it)):
 
