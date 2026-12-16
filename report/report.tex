@@ -33,26 +33,26 @@
 \maketitle
 
 \begin{abstract}
-An AI tutor generates the exercises it shows to each learner and would like to know, before showing it, how likely the learner's first answer is to earn full credit. Because most exercises are worded in a way no earlier learner saw, the forecast cannot rely on how others did on the same exercise. Large language models are increasingly proposed for this kind of problem, since they can read both the exercise and the learner's history as text. On 8,196 first answers of 714 learners, we compare a regularized logistic regression on a few summaries of the learner and the exercise, deep knowledge tracing (DKT), and a 35-billion-parameter language model fine-tuned on the same data. All three are tuned and scored by nested cross-validation over learners. The language model brings no measurable gain over logistic regression, at a cost of hours on four GPUs per fit against seconds on a laptop. On newly worded exercises of 143 held-out learners, only logistic regression is clearly better than predicting the success rate of the exercise's format, and it raises the AUC from 0.61 to 0.68. Learner history contributes most. Adding text embeddings to history and exercise structure yields no measurable gain, though retrieving answers to similar exercises helps slightly. On a dataset of this size, the simple model is the one to deploy.
+An AI tutor generates the exercises it shows to each learner and needs to estimate, before showing each exercise, how likely the learner's first answer is to earn full credit. Because most exercises are worded in a way no earlier learner saw, the forecast cannot rely on how others did on the same exercise. Large language models are increasingly proposed for this kind of problem, since they can read both the exercise and the learner's history as text. On 8,196 first answers from 714 learners, we compare a regularized logistic regression on a few summaries of the learner and the exercise, deep knowledge tracing (DKT), and a 35-billion-parameter language model fine-tuned on the same data. All three are tuned and scored by nested cross-validation over learners. The language model brings no reliable gain over logistic regression, at a cost of hours on four GPUs per fit against seconds on a laptop. On newly worded exercises from 143 held-out learners, only logistic regression clearly beats predicting the success rate of the exercise's format, raising the AUC from 0.61 to 0.68. Learner history drives most of the gain: adding text embeddings to history and exercise structure yields no measurable gain, whereas retrieving answers to similar exercises helps slightly. On a dataset of this size, the simple model is the one to deploy.
 \end{abstract}
 
 % ---------------------------------------------------------------------------
 \section{Introduction}
 \label{sec:introduction}
 
-Schol\'e runs an AI tutor that teaches short online lessons and generates the exercises it shows to each learner. Before showing an exercise, the tutor would like one number: \emph{the probability that this learner's first answer earns full credit}. With it, the tutor can offer help before a likely failure or pick an exercise of suitable difficulty.
+Schol\'e runs an AI tutor that teaches short online lessons and generates the exercises it shows to each learner. Before showing an exercise, the tutor needs to estimate \emph{the probability that this learner's first answer earns full credit}. With it, the tutor can offer help before a likely failure or pick an exercise of suitable difficulty.
 
-Learner models usually learn how hard an exercise is from earlier answers to that same exercise~\cite{corbett1994,rasch1960}. Here this is rarely possible: about 80\% of the answers are to an exercise whose text no learner in the training data has seen, which we call \emph{newly worded}. For these, a forecast can use only the learner's past answers, the kind of exercise (format, topic, length) and its text. This makes the problem a natural test for language models, which can read the exercise and the history together, and which recent work fine-tunes for learner modeling~\cite{neshaei2024,lee2024lkt}.
+Learner models usually learn how hard an exercise is from earlier answers to that same exercise~\cite{corbett1994,rasch1960}. Here this is rarely possible: about 80\% of the answers are to an exercise with no near-identical wording in the training data, which we call \emph{newly worded}. For these, a forecast can use only the learner's past answers, the kind of exercise (format, topic, length) and its text. This makes the problem a natural test for language models, which can read the exercise and the history together, and which recent work fine-tunes for learner modeling~\cite{neshaei2024,lee2024lkt}.
 
 The tutor needs a forecast for every exercise. On the one in five that others have already answered in almost the same words, any model can simply learn how they did; on the newly worded ones it cannot, and this is the hard case. We therefore compare and choose models on newly worded exercises, and check that the chosen model is not worse on all exercises.
 
-We compare three kinds of model: a regularized logistic regression on a few summaries of the learner and the exercise, a neural sequence model (DKT), and a fine-tuned 35-billion-parameter language model. All are tuned by nested cross-validation over learners, chosen by a rule fixed in advance, and scored once on held-out learners. We find:
+We compare three model families: a regularized logistic regression on a few summaries of the learner and the exercise, a neural sequence model (DKT), and a fine-tuned 35-billion-parameter language model. All are tuned by nested cross-validation over learners, chosen by a rule fixed in advance, and scored once on held-out learners. Specifically, we ask whether fine-tuning a large language model pays off on a dataset of this size, which inputs carry the predictive signal, and whether the resulting forecasts are reliable on unseen learners. Our main findings are:
 \begin{itemize}
-\item \textbf{A simple model is enough.} The fine-tuned language model brings no clear gain over logistic regression, at hours of GPU time per fit.
-\item \textbf{Only the simple model holds on new learners.} On held-out learners' newly worded exercises, only logistic regression clearly beats the baseline.
-\item \textbf{Learner history contributes most.} Direct text embeddings add no measurable gain beyond history and exercise structure. Retrieving answers to similar exercises helps slightly.
+\item \textbf{A simple model is enough.} The fine-tuned language model brings no reliable gain over logistic regression, despite requiring hours of GPU time per fit.
+\item \textbf{Only the simple model holds on new learners.} On held-out learners' newly worded exercises, only logistic regression reliably beats the format-rate baseline, while remaining well calibrated across most learner groups.
+\item \textbf{Learner history drives predictability.} Once past performance and basic exercise structure are included, text embeddings add nothing measurable, while similarity-based retrieval from other learners provides only a modest gain.
 \end{itemize}
-Code and results: \url{https://github.com/antonio-arbizzani-tonelli/cs433-first-answer-forecasting}.
+Code and results: \url{https://github.com/schole-ai/knowledge-tracing/tree/submission/cs433-first-answers}.
 
 % ---------------------------------------------------------------------------
 \section{Related work}
@@ -94,6 +94,7 @@ Full credit & 52\% & not read \\
 We split by learner, since the tutor meets new learners and a learner's answers are not independent. 143 learners (20\%) form the test set, whose outcomes stayed unread until all models were fixed; the other 571 form 5 folds for development. An exercise is \emph{newly worded} if no exercise answered by a training learner, or earlier by the same learner, has a near-identical text: cosine similarity of at least 0.93 between their character $n$-gram counts, so a changed number still matches but a rephrasing does not. As repeated exercises are almost always word for word, any threshold from 0.80 to 0.99 gives 80--81\% newly worded answers.
 
 Two facts shape the problem. The format matters most among the exercise's fields: full credit goes from 75\% in multiple choice to 34\% in categorization (Fig.~\ref{fig:format}).
+Histories are short: the median learner has 7 answers, and 22\% of the answers come after at most two earlier ones (Fig.~\ref{fig:history_length}), where a forecast can say little about the learner.
 
 \begin{figure}[H]
 \centering
@@ -101,8 +102,6 @@ Two facts shape the problem. The format matters most among the exercise's fields
 \caption{Full credit by format (development).}
 \label{fig:format}
 \end{figure}
-
-Histories are short: the median learner has 7 answers, and 22\% of the answers come after at most two earlier ones (Fig.~\ref{fig:history_length}), where a forecast can say little about the learner.
 
 \begin{figure}[H]
 \centering
@@ -154,15 +153,13 @@ Answer:}}
 \section{Experimental setup}
 \label{sec:evaluation}
 
-\textit{Score.} The tutor uses the probability itself, so we score with log loss, a proper scoring rule~\cite{gneiting2007,pelanek2015}; a constant 50\% scores 0.693. We also report AUC.
-
-\textit{Baseline.} The forecast to beat is the \emph{format rate}: the share of full credit of the exercise's format among the training answers. It is the best of the simple success rates (overall, per format, per learner, per exercise) on newly worded exercises, with a log loss of 0.673 on development. Throughout, a model's \emph{gain} is the format rate's log loss minus its own: higher is better.
+\textit{Score and baseline.} The tutor uses the probability itself, so we score with log loss, a proper scoring rule~\cite{gneiting2007,pelanek2015} (a constant 50\% scores 0.693), and report AUC alongside it. The baseline to beat is the \emph{format rate}: the share of full credit of the exercise's format among the training answers. It is the best of the simple success rates (overall, per format, per learner, per exercise) on newly worded exercises, with a log loss of 0.673 on development. Throughout, a model's \emph{gain} is the format rate's log loss minus its own: higher is better.
 
 \textit{Nested cross-validation.} Every model chooses its settings (inputs, penalty, size) on four inner splits of the training folds and is then scored on the held-out fold, so that no score is measured on the answers used to choose~\cite{varma2006,cawley2010}.
 
 \textit{Comparisons.} Two models are compared on the same answers, with a 95\% interval from 2,000 bootstrap resamples of learners. A difference is \emph{clear} when its interval excludes zero. The 12 main comparisons (each model against the format rate, and each pair of models, on newly worded and on all exercises) also need a Holm-adjusted $p<0.05$~\cite{holm1979}, separately on development and on the test.
 
-\textit{Choice.} Before any model was compared, we fixed a rule to recommend one: a more complex model replaces a simpler one only if, on the inner splits, it lowers the log loss on newly worded exercises by at least 0.002 with an interval below zero, without raising it on all exercises by more than 0.001. The test is scored once, after the choice.
+\textit{Choice.} Before comparing models, we fixed a complexity-ordered selection rule: a more complex model replaces a simpler one only if, on the inner splits, it lowers the log loss on newly worded exercises by at least 0.002 with an interval below zero, without raising it on all exercises by more than 0.001. The test is scored once, after the choice.
 
 % ---------------------------------------------------------------------------
 \section{Results}
@@ -170,7 +167,11 @@ Answer:}}
 
 \subsection{The learner's history carries the signal}
 
-We add blocks to logistic regression at a fixed penalty (Fig.~\ref{fig:inputs}). History lowers log loss by 0.021 even when added last. Adding structure to history gains 0.015. Text embeddings alone beat the overall success rate by 0.012, but adding them to history and structure changes log loss by 0.000 (95\% interval $-0.003$ to $0.004$). Retrieving answers to similar exercises then lowers it by 0.004 ($0.001$ to $0.007$).
+We add blocks sequentially to logistic regression at a fixed penalty (Fig.~\ref{fig:inputs}). Learner history is the strongest single block (gaining about 0.023 over the base rate when added first), and still lowers log loss by 0.021 even when added last. Adding exercise structure to history gains a further 0.015. Text embeddings alone beat the overall success rate by 0.012, but adding them to history and structure leaves log loss unchanged (0.000). Retrieving answers to similar exercises adds a modest 0.004 gain.
+
+\subsection{No model clearly beats logistic regression}
+
+On development, all three models reliably beat the format rate on newly worded exercises in each of the 5 folds (Table~\ref{tab:results}). Logistic regression gains 0.021 (about 3\% of the baseline's log loss), DKT 0.016 and the language model 0.027. While the language model outperforms DKT (Holm-adjusted $p = 0.015$), its 0.006 edge over logistic regression is not statistically significant ($p = 0.18$) and holds in only 3 of 5 folds (full intervals in Appendix~\ref{app:results}). On all exercises every gain is larger, as the models also learn from exercises others have seen.
 
 \begin{figure}[H]
 \centering
@@ -178,10 +179,6 @@ We add blocks to logistic regression at a fixed penalty (Fig.~\ref{fig:inputs}).
 \caption{Gain as each block is added to those above it (logistic regression, newly worded exercises, development). Green: clear gain; red: clear loss; grey: unclear.}
 \label{fig:inputs}
 \end{figure}
-
-\subsection{No model clearly beats logistic regression}
-
-On development, all three models are clearly better than the format rate on newly worded exercises, in each of the 5 folds (Table~\ref{tab:results}). Logistic regression gains 0.021 (about 3\% of the baseline's log loss), DKT 0.016 and the language model 0.027. The language model is clearly better than DKT (Holm-adjusted $p = 0.015$), but not than logistic regression: it is 0.006 lower ($-0.001$ to $0.013$, $p = 0.18$), and lower in only 3 of 5 folds. On all exercises every gain is larger, as the models also learn from exercises others have seen.
 
 \begin{table}[H]
 \centering
@@ -193,7 +190,7 @@ On development, all three models are clearly better than the format rate on newl
 \par\smallskip\parbox{\linewidth}{\scriptsize Loss: log loss (lower is better); with AUC, on newly worded exercises; ``all'': on all exercises. Development: 5 held-out folds pooled (AUC: fold mean).}
 \end{table}
 
-On the 143 test learners (Fig.~\ref{fig:main}, open squares), logistic regression gains 0.022 over the format rate ($p = 0.048$), as on development, and its AUC rises from 0.61 to 0.68. The gains of DKT (0.008) and of the language model (0.013) are smaller and not clear. On newly worded test answers, no two models are clearly apart, but logistic regression has the lowest log loss. Classic models are close: logistic regression is 0.008 below AFM on development and, on the test, not clearly below BKT (0.011, $-0.003$ to $0.023$; Appendix~\ref{app:complete}). In a wider comparison of 20 model families on the same folds (Appendix~\ref{app:complete}), including gradient-boosted trees, an MLP, six sequence models and three small language models, none is clearly better than logistic regression on newly worded exercises, on development or on the test. The most flexible choose strong penalties and end close to it.
+On the 143 test learners (Fig.~\ref{fig:main}, open squares), logistic regression gains 0.022 over the format rate ($p = 0.048$), as on development, and its AUC rises from 0.61 to 0.68. The gains of DKT (0.008) and of the language model (0.013) are smaller and statistically inconclusive. No pair of models separates reliably on newly worded test answers, though logistic regression achieves the lowest log loss. Classic knowledge-tracing models (AFM on development, BKT on test) remain close (Appendix~\ref{app:results}). In a wider benchmark of 20 model families on the same folds (Appendix~\ref{app:complete}), including gradient-boosted trees, an MLP, six sequence models and three small language models, none is clearly better than logistic regression on newly worded exercises, on development or on the test. The most flexible choose strong penalties and end close to it.
 
 \begin{figure}[H]
 \centering
@@ -208,33 +205,31 @@ The gain comes from learners with a history (Fig.~\ref{fig:history}). On a learn
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\columnwidth]{figures/gain_by_history.png}
+\includegraphics[width=0.85\columnwidth]{figures/gain_by_history.png}
 \caption{Gain over the format rate by the learner's number of earlier answers (newly worded exercises, development).}
 \label{fig:history}
 \end{figure}
 
 \subsection{How the models use text}
 
-On development, shuffling exercise texts raises log loss by 0.030 for the language model and 0.005 for logistic regression. Shuffling changes retrieval neighbours and disrupts cues such as length and format (Fig.~\ref{fig:length}), so it cannot isolate the contribution of meaning. Removing only the embedding block T lowers logistic regression's loss by 0.002. It still uses text through structure and retrieval. DKT never selects exercise features.
+On development, shuffling exercise texts raises log loss by 0.030 for the language model and 0.005 for logistic regression. Shuffling changes retrieval neighbours and disrupts cues such as length and format (Fig.~\ref{fig:length}), so it cannot isolate the contribution of meaning. Removing only the embedding block T lowers logistic regression's loss by 0.002. It still uses text through structure and retrieval. DKT never selects exercise features. Without fine-tuning, on the same prompts, the language model's log loss is 0.54 higher.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\columnwidth]{figures/length_by_format.png}
+\includegraphics[width=0.85\columnwidth]{figures/length_by_format.png}
 \caption{Words in the exercise by format: median, middle half and 10th to 90th percentile (development).}
 \label{fig:length}
 \end{figure}
 
-Without fine-tuning, on the same prompts, the language model's log loss is 0.54 higher.
-
 \subsection{Logistic regression is the model to deploy}
 
-The rule fixed in advance recommends logistic regression in every fold: on the inner splits, where the choice is made, the language model is worse than logistic regression in 4 of 5 folds. Its scores also depend on the random seed: a second seed is 0.007 worse on development, where the two-seed average beats logistic regression by 0.007, but not on the test (0.641 against 0.639). It thus offers no reliable gain, at hours of GPU time per fit and a GPU to serve its forecasts.
+The rule fixed in advance recommends logistic regression in every fold: on the inner splits, where the choice is made, the language model is worse than logistic regression in 4 of 5 folds. Its scores also depend on the random seed: a second seed is 0.007 worse on development, where the two-seed average beats logistic regression by 0.007, but not on the test (0.641 against 0.639). It thus offers no reliable gain, despite requiring hours of GPU training time and dedicated GPU serving.
 
-Two further checks confirm this choice (Fig.~\ref{fig:calibration}). All three models are calibrated: an answer forecast at 70\% earns full credit about 70\% of the time. And logistic regression still improves with data: fitted on a quarter of the training learners, its log loss is 0.659, and on all of them 0.652, while DKT does not improve steadily. The language model is left out, as its curve needs 45 more fits (over 100 hours on four GPUs). 
+Two further checks confirm this choice (Fig.~\ref{fig:calibration}). All three models are calibrated: an answer forecast at 70\% earns full credit about 70\% of the time. Moreover, logistic regression still improves with data: fitted on a quarter of the training learners, its log loss is 0.659, and on all of them 0.652, while DKT does not improve steadily. The language model is left out, as its curve needs 45 more fits (over 100 hours on four GPUs).
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\columnwidth]{figures/calibration_and_learning_curves.png}
+\includegraphics[width=0.92\columnwidth]{figures/calibration_and_learning_curves.png}
 \caption{(a) Forecast against observed share of full credit, in bins of at least 30 answers. (b) Log loss when fitted on part of the training learners (DKT: one seed). Both on newly worded exercises, development.}
 \label{fig:calibration}
 \end{figure}
@@ -243,7 +238,7 @@ Two further checks confirm this choice (Fig.~\ref{fig:calibration}). All three m
 \section{Discussion}
 \label{sec:discussion}
 
-Four findings help explain the results. First, direct embeddings add little once history and structure are known. Second, histories are short, the gain of every model grows with the history, and on long ones the language model only matches logistic regression. Third, its score moves with the random seed by as much as the differences between models. Fourth, logistic regression still improves with more learners, so the bar a larger model must clear rises with the data. Studies where fine-tuned language models match or beat knowledge tracing~\cite{neshaei2024,lee2024lkt} use large public datasets in which exercises recur; ours is small and its exercises are mostly new.
+Several properties explain why the 35B language model fails to pull ahead. Most predictable variance lies in learner history and exercise structure rather than wording, so direct text embeddings add little. Moreover, learner histories are short, and even on the subset of active learners where personalization pays off most, logistic regression already matches the language model. At a scale of a few thousand answers, fine-tuning a large model also faces high variance—changing a single random seed shifts its log loss by as much as the gap between model families—while logistic regression still improves as more learners are added, steadily raising the bar. This contrasts with prior studies where fine-tuned language models match or beat knowledge tracing~\cite{neshaei2024,lee2024lkt}, which evaluate on much larger public datasets where exercises recur heavily.
 
 % ---------------------------------------------------------------------------
 \section{Limitations}
@@ -255,7 +250,7 @@ The language model was tuned on 4 settings with one seed, against about 140 for 
 \section{Conclusion}
 \label{sec:conclusion}
 
-For newly worded exercises, learner history contributes most. Text helps slightly through retrieval. The fine-tuned language model offers no clear gain over logistic regression, which alone clearly beats the format rate on held-out learners. We recommend logistic regression, with the format rate for the first three answers and calibration checks for open answers. Future work should test whether using these forecasts improves learning.
+For newly worded exercises, learner history contributes most, while text helps slightly through retrieval. The fine-tuned language model offers no clear gain over logistic regression, which alone reliably beats the format rate on held-out learners on newly worded exercises. We recommend deploying logistic regression from a learner's fourth answer onward, suggesting a fallback to the format rate on the first three answers, and calibration checks for open answers. Future work should test whether using these forecasts improves learning.
 
 % ---------------------------------------------------------------------------
 \clearpage
@@ -321,7 +316,7 @@ For newly worded exercises, learner history contributes most. Text helps slightl
 \renewcommand{\topfraction}{0.9}
 
 \section{Use of AI tools}
-We used two AI coding assistants, Claude Code (Anthropic) and Codex (OpenAI). They helped us write and check the code, organize the repository and write the comments of its functions, search the literature, and test our proposals for the evaluation protocol; they also helped correct the language of this report. Every decision, from the research question and the protocol to the models, the analyses and the conclusions, was taken by the authors, who wrote and reviewed the code and the text and are responsible for their content.
+We used two AI coding assistants, Claude Code (Anthropic) and Codex (OpenAI). They helped us write and check the code, organize the repository and write the comments of its functions, search the literature, and test our proposals for the evaluation protocol; they also helped correct the language of this report. Every decision, from the research question and the protocol to the models, the analyses and the conclusions, was taken by the authors, who wrote and reviewed the code and the text and are responsible for their content. We also used conversational assistants, Claude (Anthropic) and Gemini (Google), for literature search, language editing, and feedback on report structure and clarity.
 
 \section{Evaluation details}
 \label{app:evaluation}
