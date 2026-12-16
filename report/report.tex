@@ -333,56 +333,63 @@ We used two AI coding assistants, Claude Code (Anthropic) and Codex (OpenAI). Th
 \section{Evaluation details}
 \label{app:evaluation}
 
-\textbf{Data.} The delivery's files that we read, the prepared tables, text vectors and every forecast are in one archive with its SHA-256, shared with readers who have signed Schol\'e's research NDA; the repository's README explains how to fetch and check it.
+\textbf{Data and splits.} The archive contains the delivery files used in the study, prepared tables, text vectors and forecasts. The README explains how readers covered by Schol\'e's NDA can obtain it and verify its SHA-256 checksum. We excluded 18,286 lesson screens, 1,344 exercises with no right answer, 1,345 unanswered exercises and 49 that could not be graded reliably. We drew the folds and test set within bins of learners' answer counts (1, 2--4, 5--10 and 11+). The 111 learners already evaluated by Schol\'e's starting code stayed in development because their outcomes had been read.
 
-\textbf{Rows and draws.} Folds and the test are drawn by bin of the learner's number of answers (1, 2--4, 5--10, 11+). The 111 learners on whom the starting code given by Schol\'e had been evaluated stay in development, since their outcomes had already been read.
+\textbf{Sensitivity of the new-wording definition.} We recompute the new-wording mask in each split using the fitting learners' exercises and the target learner's own earlier exercises. The rule flags a near match at character $n$-gram cosine similarity of 0.93 or higher. Moving that threshold anywhere from 0.80 to 0.99 leaves the share of newly worded development answers between 80\% and 81\%. This check measures how much the evaluation set changes with the threshold.
 
-\textbf{Comparisons.} Intervals use 2,000 bootstrap resamples of learners. The $p$-value of a primary comparison is two-sided, from 20,000 resamples: with 2,000, the smallest possible $p$-value is about 0.001, too coarse for Holm's adjustment over 12 comparisons. The forecasts are held fixed, so the intervals cover the sampling of learners, not refitting.
+\textbf{Comparisons.} We resampled learners 2,000 times for confidence intervals and 20,000 times for two-sided $p$-values. With only 2,000 draws, the smallest attainable two-sided $p$-value would be about 0.001, too coarse for Holm's correction across 12 comparisons. The forecasts stay fixed across draws, so the intervals reflect which learners are sampled.
 
-\textbf{Simple baselines.} On newly worded exercises the format rate (0.673) beats the overall success rate (the \emph{base rate}, 0.691) in every fold; the exercise's own success rate, by far the best on near matches (0.487), has nothing to learn from on newly worded exercises.
+\textbf{How we chose the final model.} The rule considers the format rate, BKT, Rasch, AFM, PFA, logistic regression, DKT and the language model in that order. In each outer fold, it uses forecasts from the four inner splits. The chosen models' combined outer log loss is 0.651. Before scoring the test, we tuned each model on the five development splits and applied the rule again. The language model was 0.002 better than logistic regression on newly worded exercises (interval from $-0.009$ to $0.005$) and 0.002 worse on all exercises. The rule kept logistic regression and each model was then refitted on all 571 development learners.
 
-\textbf{Choice rule.} The rule takes the models in order of complexity: format rate, BKT, Rasch, AFM, PFA (Appendix~\ref{app:results}), logistic regression, DKT, language model. It runs in each outer fold on the forecasts of its four inner splits; the outer log loss of the model it picks, 0.651, is the \emph{nested score} of the whole procedure. For the test, each model repeats its search on the five outer splits (\emph{final tuning}), the rule runs on those forecasts, and every model is refitted on all 571 development learners; there the language model is 0.002 below logistic regression, but not clearly ($-0.009$ to $0.005$), and 0.002 above it on all exercises, so it does not replace it. The three main models were chosen after the complete study (Appendix~\ref{app:complete}) had scored its families by cross-validation, so only the test is blind to that wider comparison. The protocol was written before the main models were compared, later changes are listed with their reasons in the repository, and the test outcomes were read only after the test forecasts were saved with a checksum.
+The complete study's development scores informed our choice of three main models. The repository records changes to the protocol, which we wrote before comparing those models. We opened the test outcomes only after saving the forecasts and their checksums, so the test is independent of the wider model comparison.
 
-\textbf{Rows left out.} 18,286 lesson screens, 1,344 exercises with no right answer, 1,345 never answered, and 49 that cannot be graded reliably.
+\textbf{Baselines and input checks.} On newly worded exercises, the format rate (0.673) beats the overall rate (0.691) in every development fold. The exercise-specific rate works well on near matches (0.487), where earlier answers to nearly identical exercises are available. TF-IDF, OpenAI embeddings, frozen Qwen embeddings and other text-field choices are within 0.002 of E5. Choosing the penalty on the inner splits (C of 0.003 or 0.01) gives the same order of input blocks. Extending the history to 21 features lowers log loss by 0.004 but worsens calibration.
 
-\textbf{Feature study.} Three other text encoders (TF-IDF, OpenAI embeddings, a frozen Qwen model) and other choices of text fields are within 0.002 of E5. A penalty chosen on the inner splits (C = 0.003 or 0.01; the tuned logistic regression later chooses 0.01, Table~\ref{tab:report_settings}) keeps the same order of blocks. An extended history of 21 features is 0.004 lower, with worse calibration.
+\textbf{Tuning and robustness.} We widened grids at most three times. For models with three to six settings, outer log loss is at most 0.002 above inner log loss. The gaps are 0.004 for logistic regression (about 140 settings) and 0.006 for single-seed DKT (about 200). The language model uses four settings, and each extra setting would require 25 fits. Its outer loss is 0.007 lower than its inner loss, and changing the seed increases its development loss by 0.007. We average DKT's seeds on the logit scale.
 
-\textbf{Tuning.} A grid is widened at most three times; the language model's grid is not widened, as each new value would need 25 more fits. Trying many settings flatters the inner score: the outer log loss is at most 0.002 above the inner one for models with 3 to 6 settings, but 0.004 above for logistic regression (about 140 settings) and 0.006 above for single-seed DKT (about 200); the outer score includes this cost. The language model, with 4 settings, is the exception: its outer log loss is 0.007 below the inner one, as if it gained from the extra fold of training data, though its second seed is 0.007 worse (Section~\ref{sec:results}). Among the 20 families of Appendix~\ref{app:complete}, gradient-boosted trees and a one-layer neural network end within 0.003 of logistic regression. DKT's seeds are averaged on the logit scale. The language model is tuned with one seed because of its cost; its outer fits are repeated with a second seed (Section~\ref{sec:results}).
-
-\textbf{What did not help.} Other text encoders and text fields, and an extended history (above); exercise features in DKT, never chosen; the language model without fine-tuning, 0.537 worse; small language models, even with longer prompts (Appendix~\ref{app:complete}); indicators for 0 to 2 earlier answers and a recalibration by group, within 0.001; in the complete study, an input built from the most confident errors, 0.000. A coding error in simpleKT and AKT (every forecast used the code of an unseen exercise) was corrected and both were retuned, with no change in any conclusion.
+DKT consistently leaves out exercise features. The language model's loss rises by 0.537 without fine-tuning, and group recalibration or indicators for very short histories change loss by at most 0.001. The complete study's extra feature based on confident errors changes loss by 0.000. We also corrected and retuned simpleKT and AKT after finding that every forecast used the unseen-exercise code. Their corrected scores support the same conclusions.
 
 \section{Models, inputs and settings}
 \label{app:details}
 
 Every setting below is in \texttt{analysis\_settings.py}; every transformation is fitted on the training rows of each split. Models are fitted with scikit-learn~\cite{pedregosa2011}, PyTorch~\cite{paszke2019}, Transformers~\cite{wolf2020}, PEFT~\cite{mangrulkar2022peft}, bitsandbytes~\cite{dettmers2022int8}, NumPy~\cite{harris2020}, pandas~\cite{mckinney2010}, SciPy~\cite{virtanen2020} and Matplotlib~\cite{hunter2007}; the version of every library is in the repository.
 
-\textbf{Inputs.} H: the log number of earlier answers and their smoothed success rate, $(s + 1.5)/(n + 3) - 0.5$, overall, on the last five answers, on the same format and in the same lesson. S: release fields one-hot (values seen fewer than 10 times share a column) and 7 quantities of the text. T: for each field (stem, context, options), a text vector reduced by principal components; encoders TF-IDF (word 1--2-grams), multilingual E5-small, OpenAI embeddings (\texttt{text-embedding-3-small}) or frozen Qwen2.5-0.5B. R: the $k$ training answers of other learners whose E5 stem vectors, after subtracting their mean, are most similar; each weighs $\max(0, \cos)^p$, and the share is smoothed toward the base rate with a prior weight of 3. L: 13 features of the lesson screens played before the exercise (screens of each kind, time since the last one, screens of the same lesson, word overlap with the text screens seen).
+\textbf{History and exercise structure.} Block H records the log number of earlier answers and their smoothed success rate, $(s+1.5)/(n+3)-0.5$. It uses four views of the history: all answers, the last five, the same format and the same lesson. Block S one-hot encodes the release fields, pools values seen fewer than 10 times and includes seven measurements of the exercise text.
 
-\textbf{Reproduction details.} New wording: character 3--5-grams hashed into $2^{18}$ features, cosine similarity. Calibration error: forecasts in ten equal-width bins, the answer-weighted mean of the gap between mean forecast and share of full credit. Seeds: 2027 for every draw and fit; DKT also 3027 and 4027, the language model's second seed 2028. Final tuning: each model repeats its search on the five outer splits, the rule runs on those forecasts, and each model is refitted at its chosen setting on all development learners. DKT's head: one ReLU layer of width $w$ on the state and the next exercise. Table~\ref{tab:cost} compares the computing resources used by the three main models. Calibration on development: the calibration error of the three models is 0.018 to 0.022, against 0.038 for the format rate; logistic regression is only 0.002 worse when fitted on half of its training learners, so it still improves, but slowly.
+\textbf{Text, retrieval and lessons.} Block T uses reduced text vectors for the stem, context and options. The encoders are word 1--2-gram TF-IDF, multilingual E5-small, OpenAI \texttt{text-embedding-3-small} and frozen Qwen2.5-0.5B. Block R retrieves the $k$ most similar training answers from other learners using centered E5 stem vectors. It weights each answer by $\max(0,\cos)^p$ and smooths the estimated success rate toward the base rate with a prior weight of 3. Block L records 13 features of preceding lesson screens, including screen types, time since the last screen, screens from the same lesson and word overlap.
+
+\textbf{Reproduction details.} For new wording, we hash character 3--5-grams into $2^{18}$ features and compare them by cosine similarity. For calibration error, we divide forecasts into ten equal-width bins and average the absolute gap between the mean forecast and the full-credit rate, weighting by the number of answers. We use seed 2027 for draws and fits, with 3027 and 4027 for the additional DKT fits and 2028 for the language model's second run. DKT's prediction head uses one ReLU layer of width $w$. Table~\ref{tab:cost} gives the computing requirements. On development, the three models' calibration errors range from 0.018 to 0.022, compared with 0.038 for the format rate. Fitting logistic regression on half the training learners raises its loss by 0.002.
 
 \begin{table}[H]
 \centering
-\caption{Report study: grids and chosen settings}
+\caption{Report study: settings selected in the five outer folds}
 \label{tab:report_settings}
-\footnotesize
-\begin{tabular}{p{2.3cm}p{8.4cm}p{5.6cm}}
+\begin{tabular}{@{}lp{0.65\linewidth}@{}}
 \toprule
-Model & Grid and fitting & Chosen in the 5 outer folds \\
+Model & Selected settings \\
 \midrule
-Simple baselines (4) & base, format, learner rate $(s + 1.5)/(n + 3)$, exercise rate $(s + 3\bar{y})/(n + 3)$ & format rate in all 5 \\
-BKT (3) & skill $\in$ \{all, lesson, format\}; start (0.5, 0.1, 0.2, 0.1) for knowledge, learning, guess, slip; guess and slip below 0.5 & format in all 5 \\
-Rasch, AFM, PFA (6 each) & L2 logistic regression; C $\in \{10^{-4}, 10^{-3}, 0.01, 0.1, 1, 10\}$ & Rasch 0.1 (1 in fold 2); AFM 0.1 or 1; PFA 0.1 (0.01 in fold 4) \\
-Logistic (L2, $\approx$140) & coordinate search, two passes, from H+S+T+R, E5, three fields, 8 components, $k = 20$, $p = 4$, C = 0.1: input set; encoder $\times$ fields (whole exercise, stem, three fields); components per field $\in \{2, 4, 8, 16, 32\}$; $k \in \{10, 20, 40, 80, 160\}$ (widened to 5) $\times p \in \{1, \dots, 24\}$; C $\in \{10^{-4}, 3 \cdot 10^{-4}, \dots, 10\}$ & H+S+T+R in 4 folds (H+S+T in fold 4); C = 0.01 in all 5; $k$ = 5 to 20 and $p = 6$ where R is used; encoder and fields vary \\
-DKT ($\approx$200) & LSTM of width $w$ over the answers (exercise vector: format embedding, plus exercise features if chosen; answer: exercise vector plus outcome embedding), then one hidden ReLU layer; AdamW, learning rate 0.01, 16 learners per batch, gradient clip 1. $w \in \{8, 16, 32\}$; weight decay $\in \{0.1, 0.01, 0.001\}$; epochs $\in \{1, 2, 3, 6, 9, 15\}$; exercise features yes/no. The chosen setting is fitted with three seeds, logits averaged & width 16 (8 in fold 2); weight decay 1.0 (grid widened to 10); 2 to 6 epochs; no exercise features \\
-Language model (4) & Prompt: the earlier exercises, most recent first, each with its format, text and ``correct'' or ``wrong'', then the new exercise and ``Answer:''; the oldest are dropped to fit. Qwen4-35B-A3B in 4 bits (NF4, bfloat16 computation); LoRA ($r = 16$, $\alpha = 16$, no dropout) on the 320 linear layers of the attention blocks; AdamW, weight decay 0.01, learning rate decaying linearly to 0, one epoch, batch 16 (micro-batches of 8 or 4, gradient checkpointing); loss on the one answer token. Prompt $\in \{512, 2048\}$ tokens; learning rate $\in \{2 \cdot 10^{-4}, 10^{-4}\}$ & 2,048 tokens and $2 \cdot 10^{-4}$ in all 5 \\
+Simple baselines & Format rate in all five folds. \\
+BKT & One skill per exercise format in all five folds. \\
+Rasch, AFM and PFA & Rasch: $C=0.1$ except fold 2 ($C=1$). AFM: $0.1$ or $1$. PFA: $0.1$ except fold 4 ($0.01$). \\
+Logistic regression & $C=0.01$ in all folds. History, structure and text in all folds, with retrieval in four. Where used, retrieval selected 5 to 20 neighbours and $p=6$. The encoder and text fields varied. \\
+DKT & Width 16 except fold 2 (width 8), weight decay 1.0, and 2 to 6 epochs. No fold selected exercise features. \\
+Language model & A 2,048-token prompt and learning rate $2\cdot10^{-4}$ in all five folds. \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+\subsection{Search spaces and training settings}
+
+\textbf{Baselines and classic models.} The four simple baselines use the overall rate, the format rate, the smoothed learner rate $(s+1.5)/(n+3)$ or the smoothed exercise rate $(s+3\bar y)/(n+3)$. BKT tries three skill definitions: one overall skill, one per lesson and one per format. Its initial knowledge, learning, guess and slip parameters are $(0.5,0.1,0.2,0.1)$, with guess and slip constrained below 0.5. Rasch, AFM and PFA use L2 logistic regression and each try $C\in\{10^{-4},10^{-3},0.01,0.1,1,10\}$.
+
+\textbf{Logistic regression.} The two-pass coordinate search starts with H+S+T+R, E5 embeddings for three text fields, eight components per field, $k=20$, $p=4$ and $C=0.1$. It varies the input blocks and crosses each encoder with the available text representations (whole exercise, stem only or three separate fields). It tries 2, 4, 8, 16 or 32 components per field, $k\in\{10,20,40,80,160\}$ (later extended to 5), $p\in\{1,\ldots,24\}$ and the penalty grid $C\in\{10^{-4},3\cdot10^{-4},\ldots,10\}$. This gives about 140 tried settings.
+
+\textbf{DKT.} The LSTM represents the exercise with a format embedding and, when selected, exercise features. Each past answer also includes an outcome embedding. The search tries widths 8, 16 and 32, weight decay $0.1$, $0.01$ and $0.001$ (later extended up to 10), 1, 2, 3, 6, 9 or 15 epochs, and whether to include exercise features. Training uses AdamW with learning rate 0.01, batches of 16 learners and gradient clipping at 1. The chosen setting is trained with three seeds and averaged on the logit scale.
+
+\textbf{Language model.} The prompt lists earlier exercises in reverse chronological order, with format, text and correctness, then presents the new exercise followed by \texttt{Answer:}. The oldest exercises are dropped if needed. Qwen4-35B-A3B runs in 4-bit NF4 with bfloat16 computation. We apply LoRA ($r=16$, $\alpha=16$, no dropout) to the 320 linear layers of the attention blocks. AdamW uses weight decay 0.01 and decays the learning rate linearly to zero over one epoch. The effective batch size is 16, with micro-batches of 8 or 4 and gradient checkpointing. The loss is on the single answer token. The four settings cross 512 or 2,048 prompt tokens with learning rates $2\cdot10^{-4}$ or $10^{-4}$.
+
 \section{All results of the report study}
 \label{app:results}
-
-Besides the three models, the report study scores two simple success rates and four classic knowledge-tracing models, which the choice rule also considers: BKT~\cite{corbett1994}, which tracks a hidden skill state per format, lesson or overall; the Rasch model~\cite{rasch1960}, an ability per learner and a difficulty per exercise; and AFM and PFA~\cite{cen2006,pavlik2009}, logistic regressions on practice, success and failure counts. Table~\ref{tab:all_results} gives every score.
 
 \begin{table}[H]
 \centering
@@ -394,7 +401,11 @@ Besides the three models, the report study scores two simple success rates and f
 \par\smallskip\parbox{\linewidth}{\scriptsize Log loss on newly worded and on all exercises, and AUC on newly worded exercises. Difference: from the format rate on newly worded exercises, with 95\% interval; folds: number of folds where it is lower. Bottom: first model minus second, with Holm-adjusted $p$, development and test adjusted separately. DKT averages three seeds; the language model is its first seed.}
 \end{table}
 
-On development, AFM is the best of them; logistic regression is clearly below it too, if only by 0.008 ($-0.015$ to $-0.0005$), the language model by 0.014. On the test, BKT (0.649) and PFA (0.651) are lower than AFM, and logistic regression is not clearly below BKT. In logistic regression, the forecasts move by more than 0.1 from the format rate's on 42\% of the newly worded answers (DKT 22\%, the language model 44\%). On the test, the language model's second seed is 0.006 below its first, the opposite of development: the seed moves it by as much as the differences between models. The models also differ by kind of exercise (development, log loss on newly worded exercises). On exercises with several parts to arrange or match, the language model gains most: 0.649 against 0.660 for logistic regression and 0.682 for the format rate. On single-choice questions no model does much better than the format rate (0.558 to 0.563 against 0.566).
+Table~\ref{tab:all_results} puts the three main models alongside two success-rate baselines and four classic knowledge-tracing models. BKT tracks a hidden skill state by format, lesson or overall~\cite{corbett1994}. Rasch estimates learner ability and exercise difficulty~\cite{rasch1960}. AFM and PFA use practice, success or failure counts to estimate the chance of a correct answer~\cite{cen2006,pavlik2009}.
+
+AFM is the strongest classic model on development. Logistic regression improves on it by 0.008 in log loss (difference from $-0.015$ to $-0.0005$), and the language model improves on it by 0.014. On the test, BKT (0.649) and PFA (0.651) both score below AFM. The test comparison between BKT and logistic regression remains uncertain.
+
+On newly worded exercises, logistic regression changes the format-rate forecast by more than 0.1 for 42\% of answers, compared with 22\% for DKT and 44\% for the language model. The language model's second seed improves test loss by 0.006, reversing the ordering of its seeds on development. Its performance also varies by exercise type. On development exercises with several parts to arrange or match, its loss is 0.649, compared with 0.660 for logistic regression and 0.682 for the format rate. On single-choice exercises, the main models score 0.558 to 0.563, close to the format rate's 0.566.
 
 \begin{table}[H]
 \centering
@@ -416,7 +427,7 @@ Qwen4-35B-A3B & 0.648 & 0.667 & $4\times$ A100 40\,GB & $\sim$2.5\,h \\
 \section{The complete study}
 \label{app:complete}
 
-The repository also compares 20 model families, each tuned on the same nested splits: the simple baselines; the four knowledge-tracing baselines; logistic regression, gradient-boosted trees and a one-layer MLP on the input blocks; matrix factorization and a hierarchical item-response model; short reimplementations of six sequence models (DKT~\cite{piech2015}, SAKT~\cite{pandey2019}, simpleKT~\cite{liu2023simplekt}, AKT~\cite{ghosh2020}, EERNN~\cite{su2018}, EKT~\cite{liu2019ekt}); three small language models (SmolLM2-360M~\cite{allal2025}, Qwen2.5-0.5B~\cite{qwen2024}, Llama~3.2~1B~\cite{grattafiori2024}) fine-tuned with one fixed recipe and a 512-token prompt; and the logit average of the two families with the lowest inner loss. Table~\ref{tab:families} gives their scores and Table~\ref{tab:settings} their grids.
+The complete study uses the same nested splits to compare 20 model families. It includes simple and classic knowledge-tracing baselines, logistic regression, boosted trees, a one-layer MLP, matrix factorization and a hierarchical item-response model. It also compares six sequence models~\cite{piech2015,pandey2019,liu2023simplekt,ghosh2020,su2018,liu2019ekt}, three small language models fine-tuned with a common recipe and a 512-token prompt~\cite{allal2025,qwen2024,grattafiori2024}, and a logit average of the two families with the lowest inner loss. Tables~\ref{tab:families} and \ref{tab:settings} give the scores and search grids.
 
 \begin{table}[H]
 \centering
@@ -453,7 +464,9 @@ Average of two & 0.652 & $-0.021$ ($-0.035$, $-0.010$) & 5 & \textbf{0.622} \\
 \par\smallskip\parbox{\linewidth}{\scriptsize Log loss on newly worded (newly w.) and on all exercises; difference from the format rate on newly worded exercises, with 95\% interval and folds where lower. Bold: lowest log loss. DKT here has one seed.}
 \end{table}
 
-The flexible families choose strong penalties in every fold, and mostly small models, and end up close to logistic regression; the small language models do no better than it. With a 2,048-token prompt, which shows more of a long history, Llama~3.2~1B gains 0.009 on newly worded exercises ($-0.017$ to $-0.0001$), a clear gain, mostly on learners with 10 or more earlier answers, and is no longer clearly above logistic regression ($+0.006$, interval $-0.001$ to $0.013$); Qwen2.5-0.5B gains nothing from prompts of 1,024 to 8,192 tokens. On the test, the complete study's final model, logistic regression, is again 0.022 below the format rate (Holm $p = 0.018$ among its six primary comparisons, 0.048 among the report's twelve) and within 0.001 of the MLP; the small language models are 0.012 to 0.040 above it.
+Flexible models tend to select strong penalties and small architectures. On development, boosted trees and the MLP come within 0.003 of logistic regression. A 2,048-token prompt improves Llama~3.2~1B by 0.009 on newly worded exercises (difference from $-0.017$ to $-0.0001$), mostly after ten or more earlier answers. Its difference from logistic regression then becomes uncertain ($+0.006$, interval from $-0.001$ to $0.013$). Longer prompts of 1,024 to 8,192 tokens give Qwen2.5-0.5B little improvement.
+
+On the test, the selected logistic regression improves on the format rate by 0.022 (Holm-adjusted $p=0.018$ for the complete study's six comparisons and $p=0.048$ for the report study's twelve). The MLP finishes within 0.001 of logistic regression, and the small language models finish 0.012 to 0.040 higher in log loss.
 
 \begin{table}[H]
 \centering
@@ -476,6 +489,87 @@ SmolLM2, Qwen2.5, Llama 3.2 & fixed recipe: learning rate $2\cdot10^{-4}$, weigh
 Average of two & the two families with the lowest inner loss, logit average & MLP + logistic in 4 folds; trees + MLP in fold 3 \\
 \bottomrule
 \end{tabular}
+\end{table}
+
+\clearpage
+\section{Performance by learner history and exercise kind}
+\label{app:subgroups}
+
+\subsection{How much history is available?}
+
+Table~\ref{tab:history_test} shows where models improve most over the format rate on newly worded test exercises. On the first three answers, every interval includes zero, which supports the format rate as a practical fallback. With 10 to 49 earlier answers, the point estimates for logistic regression and the language model are close. Only two learners contribute the 14 answers in the longest-history group, so even a narrow bootstrap interval there reflects little independent evidence. These comparisons describe performance across groups of answers from different learners.
+
+\begin{table}[H]
+\centering
+\caption{Test log-loss differences from the format rate on newly worded exercises, by number of earlier answers}
+\label{tab:history_test}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrllll@{}}
+\toprule
+Earlier answers & Answers & Format rate & Logistic regression & DKT & Language model \\
+\midrule
+0--2 & 299 & $0.640$ & $-0.008$ [$-0.032$, $0.016$] & $0.003$ [$-0.006$, $0.011$] & $0.011$ [$-0.013$, $0.036$] \\
+3--9 & 393 & $0.679$ & $-0.024$ [$-0.047$, $0.000$] & $-0.018$ [$-0.034$, $-0.001$] & $-0.011$ [$-0.039$, $0.020$] \\
+10--49 & 434 & $0.655$ & $-0.029$ [$-0.052$, $0.000$] & $-0.007$ [$-0.028$, $0.017$] & $-0.031$ [$-0.057$, $-0.005$] \\
+50+ & 14 & $0.730$ & $-0.056$ [$-0.073$, $-0.047$] & $0.002$ [$-0.032$, $0.064$] & $0.005$ [$-0.017$, $0.045$] \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{The format-rate column gives its raw log loss. The model columns give model minus format-rate loss with unadjusted 95\% learner-bootstrap intervals. Negative differences favour the model.}
+\end{table}
+
+\subsection{Which exercises benefit?}
+
+Table~\ref{tab:kind_test} groups newly worded exercises by what the learner has to do. The largest estimated gain for logistic regression is on exercises with several parts. On exercises that ask the learner to write an answer, the language model has a slightly better point estimate than logistic regression, with considerable uncertainty in both comparisons with the format rate. This grouping describes the task shown to the learner and is broader than any one grading format.
+
+\begin{table}[H]
+\centering
+\caption{Test log-loss differences from the format rate on newly worded exercises, by exercise kind}
+\label{tab:kind_test}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrllll@{}}
+\toprule
+Exercise kind & Answers & Format rate & Logistic regression & DKT & Language model \\
+\midrule
+choose one answer & 138 & $0.495$ & $-0.004$ [$-0.038$, $0.030$] & $-0.007$ [$-0.024$, $0.009$] & $0.013$ [$-0.025$, $0.051$] \\
+several parts & 583 & $0.676$ & $-0.029$ [$-0.053$, $-0.005$] & $-0.020$ [$-0.036$, $-0.004$] & $-0.013$ [$-0.036$, $0.011$] \\
+write the answer & 419 & $0.694$ & $-0.017$ [$-0.039$, $0.003$] & $0.009$ [$-0.011$, $0.028$] & $-0.021$ [$-0.047$, $0.007$] \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{The format-rate column gives its raw log loss. The model columns give model minus format-rate loss with unadjusted 95\% learner-bootstrap intervals.}
+\end{table}
+
+\subsection{Calibration checks for the groups flagged in Ethical risks}
+
+Figure~\ref{fig:calibration_groups_test} shows the three test groups with at least 100 answers whose mean calibration gap had an interval away from zero. The open-answer group gives the clearest positive gap. Outcomes for this format come from the tutor's grading model, so this check compares model forecasts to recorded full credit. The group with two to four answers is defined by the learner's eventual activity. The live tutor can instead tell how many answers the learner has already given, which is why the proposed fallback is based on the number of earlier answers.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\linewidth]{figures/calibration_groups_test.pdf}
+\caption{Mean logistic-regression forecast minus the observed full-credit rate on the held-out test set, in percentage points, with unadjusted 95\% learner-bootstrap intervals. Positive gaps indicate overprediction.}
+\label{fig:calibration_groups_test}
+\end{figure}
+
+\section{Sensitivity to the language-model seed}
+\label{app:llm_seed}
+
+The original language-model seed was used for the main comparisons. The additional seed and the two-seed average give two checks of the test comparison. The average improves the original LLM's point estimate from 0.648 to 0.641 on newly worded exercises. Logistic regression scores 0.639. Both additional comparisons still have intervals spanning zero, as Table~\ref{tab:seed_test} shows.
+
+\begin{table}[H]
+\centering
+\caption{Logistic regression minus the language model on newly worded test exercises, by LLM run}
+\label{tab:seed_test}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Language-model run & Language-model log loss & Difference (95\% interval) \\
+\midrule
+Main seed & 0.648 & $-0.009$ [$-0.021$, $0.003$] \\
+Second seed & 0.642 & $-0.003$ [$-0.015$, $0.008$] \\
+Two-seed average & 0.641 & $-0.002$ [$-0.013$, $0.008$] \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{Differences are logistic regression minus the indicated LLM run. Negative values favour logistic regression. The main row is a primary comparison (Holm-adjusted $p=0.475$). The other rows are secondary checks.}
 \end{table}
 
 \end{document}
