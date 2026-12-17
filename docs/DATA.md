@@ -116,7 +116,7 @@ Under the delivery's terms, the archive is shared only with readers covered by S
 
 ### Download from the restricted Google Drive folder
 
-1. Follow the folder link provided by the authors. Sign in to Google Drive with the same account that was granted access. If Drive asks you to request access, check the active account and contact the authors.
+1. Use the restricted folder link under **Get the data** in the [README](../README.md#reproduce). Sign in to Google Drive with the same account that was granted access. If Drive asks you to request access, check the active account and contact the authors.
 2. In the folder, select `first_answers_data.zip` and choose **Download**. Download the file itself so Drive delivers the original ZIP.
 3. Keep the download in the approved local workspace. From the root of the code repository, run the commands below. Use the actual path to the ZIP and continue to the study commands once verification and extraction succeed.
 

@@ -51,7 +51,7 @@ Everything except the language-model fits runs on a laptop CPU. The language mod
 
    On Windows, if `python` opens the Microsoft Store, use `py -3.13` instead (on Linux/macOS, `python3`).
 
-2. **Get the data.** Open the restricted Google Drive folder supplied by the authors while signed in with the Google account that has been granted access under Scholé's research NDA. Download the file `first_answers_data.zip` (about 358 MB, 422 files) directly from the folder. From the repository root, pass the downloaded ZIP to `fetch`. [Data access and archive contents](docs/DATA.md#download-from-the-restricted-google-drive-folder)
+2. **Get the data.** Open the restricted Google Drive folder while signed in with the Google account that has been granted access under Scholé's research NDA. Download `first_answers_data.zip` (about 358 MB, 422 files) directly from the folder. From the repository root, pass the downloaded ZIP to `fetch`. [Restricted Google Drive folder](https://drive.google.com/drive/folders/1CH3k6qu8W2vCYwWha_YiYyjWD0f_lALr?usp=drive_link) · [Data access and archive contents](docs/DATA.md#download-from-the-restricted-google-drive-folder)
 
    ```powershell
    python data_archive.py fetch "path/to/first_answers_data.zip"
