@@ -56,7 +56,7 @@ Each of the 49 content exclusions has a named reason in the code and the step's 
 
 **Test outcomes apart**: in their own file, read only through [`test_forecasts.py`](../forecasting/evaluation/test_forecasts.py), by step 8 and by the language models' test package (the encrypted file of rows and splits sent to the GPU cluster, [section 9](#9-data-sent-to-the-gpu-cluster)), where, like every outcome, they serve as history for the learner's later answers.
 
-**Folds.** 5 development folds of 114 or 115 learners, by the same bins. Each outer split scores one fold and fits on four; each of its 4 inner splits scores one of those four and fits on three. Settings are chosen on the inner splits, so the outer score includes that choice's optimism.
+**Folds.** 5 development folds of 114 or 115 learners, by the same bins. Each outer split scores one fold and fits on four; each of its 4 inner splits scores one of those four and fits on three. Settings are chosen using the inner splits. The outer score evaluates the tuning procedure on the held-out fold.
 
 ## 4. History: what was known when the exercise was shown
 
