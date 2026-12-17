@@ -203,6 +203,8 @@ On the 143 test learners (Fig.~\ref{fig:main}, open squares), logistic regressio
 
 The gain comes from learners with a history (Fig.~\ref{fig:history}). On a learner's first three answers, no model clearly beats the format rate. The gain then grows with the number of earlier answers, to about 0.055 for logistic regression and the language model after 50 or more. The language model chooses the longer prompt in every fold, yet on long histories it gains no more than logistic regression.
 
+On the held-out test set, no model clearly improves on the format rate over a learner's first three answers. The longest-history group contains only 14 answers from two learners, so the estimated gains for that group are difficult to generalize (Table~\ref{tab:history_test}).
+
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.72\columnwidth]{figures/gain_by_history.png}
