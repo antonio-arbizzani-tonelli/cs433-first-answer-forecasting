@@ -4,7 +4,7 @@ Scholé's AI tutor teaches short online lessons and generates the exercises it s
 
 ## Quick review
 
-[Read the report](report/report.pdf) · [Check the main results](report_study/RESULTS.md) · [Review the protocol](docs/REPORT_STUDY_PROTOCOL.md) · [Compare 20 model families](other_studies/complete_study/RESULTS.md) · [Reproduce the study](#reproduce)
+[Read the report](report/report.pdf) · [View the presentation slides (PDF)](presentation/schole-ml-project-presentation.pdf) · [Check the main results](report_study/RESULTS.md) · [Review the protocol](docs/REPORT_STUDY_PROTOCOL.md) · [Compare 20 model families](other_studies/complete_study/RESULTS.md) · [Reproduce the study](#reproduce)
 
 ## The question
 
